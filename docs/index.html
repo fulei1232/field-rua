@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FieldRUA · When the Camera Moves</title>
+<meta name="description" content="Robot-use agents across 39 simulated tasks. Inspect live control traces and test what happens when a camera rig moves.">
+<meta name="theme-color" content="#f9fbf6"><meta property="og:image" content="https://fulei1232.github.io/field-rua/films/TwoArmHandover.jpg">
+<link rel="stylesheet" href="style.css"><link rel="icon" href="icon.svg">
+</head>
+<body>
+<header><nav><a class="brand" href="#"><img src="icon.svg" width="24" height="24" alt="">FieldRUA</a>
+<a href="#live">Rollouts</a><a href="#experiment">Study</a><a href="FieldRUA.pdf">Paper</a>
+<a class="gh" href="https://github.com/fulei1232/field-rua">GitHub ↗</a></nav></header>
+<main>
+<section id="intro">
+<div class="kicker">ROBOT-USE AGENTS &nbsp; / &nbsp; SIMULATION STUDY</div>
+<h1><span>FieldRUA</span><br>When the Camera Moves</h1>
+<p class="tagline">Can a robot use the same code after its cameras move?</p>
+<div class="links"><a class="paper" href="FieldRUA.pdf">Read the paper <b>↗</b></a><a href="https://github.com/fulei1232/field-rua">Code <b>↗</b></a><a href="#compare">Compare runs <b>↓</b></a></div>
+<div class="hero">
+<a href="#live" data-demo="TwoArmLift"><video src="films/TwoArmLift.mp4" poster="films/TwoArmLift.jpg" autoplay muted loop playsinline></video><span>01 &nbsp; Lift together</span></a>
+<a href="#live" data-demo="TwoArmHandover"><video src="films/TwoArmHandover.mp4" poster="films/TwoArmHandover.jpg" autoplay muted loop playsinline></video><span>02 &nbsp; Pass a hammer</span></a>
+<a href="#live" data-demo="NutAssemblySquare"><video src="films/NutAssemblySquare.mp4" poster="films/NutAssemblySquare.jpg" autoplay muted loop playsinline></video><span>03 &nbsp; Seat a nut</span></a>
+</div>
+<div class="herofoot"><span>GPT-6.3 Astra &nbsp; · &nbsp; MuJoCo &nbsp; · &nbsp; Panda</span><button id="pause">Ⅱ &nbsp; Pause</button></div>
+</section>
+<section class="reading" id="abstract">
+<div class="kicker">THE QUESTION</div><h2>What survives a camera shift?</h2>
+<p>A coding agent can measure objects from an image and write a robot controller. The controller can work on a new layout and still miss a handle when someone moves the cameras. We separated the change in the image from the error in the coordinates that guide the fingers.</p>
+<p id="finding"></p>
+<div class="stats"><div><strong>39</strong>task instructions</div><div><strong>57</strong>live episodes</div><div><strong>6,718</strong>frozen runs</div></div>
+</section>
+<section class="wide" id="compare"><div class="kicker">PAIRED REPLAYS &nbsp; / &nbsp; LIVE AND FROZEN</div>
+<h2>Same scene, different decisions</h2>
+<p>With stale calibration, the live operators finished <strong>9 of 9</strong> tasks and the stored programs finished <strong>0 of 9</strong>. After alignment, the counts were 8 and 9. These are nine new scenes with one attempt per condition. Operators knew the rig might have moved. We added the stored-program comparison after viewing the live outcomes.</p>
+<div class="filters"><label>Task <select id="challenge"></select></label><label>Map <select id="condition"><option value="stale">Stale</option><option value="repair">Refined</option></select></label></div>
+<div class="duo"><div id="leftTag"></div><div id="rightTag"></div></div>
+<video id="comparison" controls muted playsinline preload="metadata"></video>
+<p class="small">Both videos use the same spectator camera and simulation clock. The shorter run holds its last frame. <a id="pairlog">View operator log ↗</a></p>
+</section>
+<section class="wide" id="live">
+<div class="kicker">01 &nbsp; / &nbsp; LIVE OPERATION</div><h2>Follow the hands</h2>
+<p>Explore all 39 initial trials, including failures. The agent received three RGB-D views and robot state. These videos show recorded joint states from a separate viewing angle. Playback follows simulation time, with the pauses between commands removed.</p>
+<div class="filters"><label>Suite <select id="suite"><option value="core">robosuite</option><option value="object">LIBERO Object</option><option value="spatial">LIBERO Spatial</option><option value="goal">LIBERO Goal</option></select></label>
+<label>Task <select id="task"></select></label></div>
+<div class="player"><div><video id="show" muted controls playsinline preload="metadata"></video><div class="playerfoot"><span id="clock"></span><a id="trace">Full log ↗</a></div></div>
+<aside><div class="eyeline"><span id="label"></span><span id="badge"></span></div>
+<h3 id="instruction"></h3><div id="steps"></div></aside></div>
+<p class="small">Select any accepted motion command to jump to its start. Notes describe what the operator reported. The badge uses the simulator predicate over the final ten ticks. The 18 additional paired episodes are listed <a href="#livepairs">below</a>.</p>
+</section>
+<section id="experiment" class="wide">
+<div class="kicker">02 &nbsp; / &nbsp; FROZEN PROGRAMS</div>
+<h2>One controller, six conditions</h2>
+<p>Each program ran on 100 new resets. We moved all three cameras as one rigid unit. The stale and corrected conditions share the same initial images. Only the conversion from depth to world coordinates changes.</p>
+<div class="tabs"><button data-table="0" class="active">All tasks</button><button data-table="1">Single arm</button><button data-table="2">Two arms</button></div>
+<div class="tablewrap"><table><thead><tr><th>Task</th><th>Tape</th><th>Clean</th><th>Stale</th><th>Sparse</th><th>Refined</th><th>Oracle</th></tr></thead><tbody id="bench"></tbody></table></div>
+<p class="small">Success in percent. Tape reuses the initial commands. Clean runs the program with the original rig. Sparse aligns matched RGB-D features. Refined adds surface alignment. Oracle uses the exact new calibration. All use the same motion controller.</p>
+<div class="pair"><div><h3>Why a reference image helps</h3><p>A calibrated view at the home pose records the shape of the raised robot. At a later reset, matching visible features gives an initial rigid transform. Aligning the elevated surfaces refines it. Four reference triplets serve nine tasks.</p></div>
+<div><h3>How precise is precise enough?</h3><p id="precision"></p></div></div>
+<figure><a href="dose.pdf"><img alt="Sensitivity of task success to controlled horizontal calibration residuals" src="dose.png" loading="lazy"></a>
+<figcaption>Exploratory intervention using 25 of the 100 resets per task. The zero point reuses the exact-calibration run. Click for the vector figure.</figcaption></figure>
+</section>
+<section class="wide" id="livepairs">
+<div class="kicker">03 &nbsp; / &nbsp; PAIRED LIVE CONTROL</div>
+<h2>Can the operator compensate?</h2>
+<p>Six fresh operator contexts ran three tasks each. Both members of a pair saw the same initial images and knew that calibration might be wrong. Neither received the condition label. Camera coordinates could reveal it. Open a result to inspect the action record.</p>
+<div class="tablewrap"><table><thead><tr><th>Task</th><th>Stale</th><th>Refined</th><th>Stale steps</th><th>Refined steps</th></tr></thead><tbody id="pairs"></tbody></table></div>
+<p class="small" id="pairsnote"></p>
+</section>
+<section class="reading" id="limits">
+<div class="kicker">04 &nbsp; / &nbsp; LIMITS</div><h2>Where the evidence stops</h2>
+<p>The study uses simulated rigid cameras, metric depth and a repeatable robot home pose. A new pose, independent camera motion or real depth noise could undermine the reference alignment. The nine programs each come from a single development run. The LIBERO trials use one starting state per instruction with a shared context inside each suite.</p>
+<p>Results are specific to this interface. We used a Cartesian servo and paused physics between commands. These data do not establish real-time control, hardware transfer or a ranking against published benchmarks.</p>
+<div class="resources"><a href="FieldRUA.pdf">Paper and supplement ↗</a><a href="https://github.com/fulei1232/field-rua/tree/main/experiments">Data and evaluation ↗</a><a href="https://github.com/fulei1232/field-rua/blob/main/SURVEY.zh.md">中文调研和实验说明 ↗</a></div>
+</section>
+</main><footer><span>FieldRUA &nbsp; / &nbsp; Research preprint</span><a href="#">Back to top ↑</a></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

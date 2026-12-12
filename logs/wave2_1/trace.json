@@ -1,0 +1,732 @@
+{
+ "task": "PickPlaceCan",
+ "seed": 1915,
+ "goal": "Pick up the can in the source bin and place it in the target grid, +x +y quadrant of the grid relative to its center. Release and withdraw.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.04277,
+      -0.1,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.158,
+   "sha256": {
+    "front.png": "e2a4078746450d0544cdd35f099795d70c0d6968b37cba461926aa03bb11fa80",
+    "front_mm.png": "ced1767e42d42f891a85f22d38ee910e50ae0a38e42cdb90627a51c81132252a",
+    "oblique.png": "aa013d3a3c48e19f1e434b671a5e01faf20a96dce69bceed641c031f1a80f2ac",
+    "oblique_mm.png": "9a7c9a275e30bec76653814291865c7529a603f7b9ae468c78730e39a0d4c548",
+    "obs.json": "772d6e72f8f90fd6f85f7a47e171c8051aa113c8e2d8aef6153c9f24c348830f",
+    "top.png": "e3d273ba632381c0a5eb43c5fcf2f6e1b562800b9ec833cf287793596ade451f",
+    "top_mm.png": "d9bb414862f9fd9ceb524beadebfa65896d66a4d8cdf5e5372297ca312417aaf"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      28,
+      [
+       0.02,
+       -0.2,
+       1.016,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The can is upright near the middle of the bin. Position the open hand above it for alignment.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 28,
+   "arms": [
+    {
+     "xyz": [
+      0.01921,
+      -0.19983,
+      1.01549
+     ],
+     "gap": 0.07891,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      -0.0006
+     ],
+     "fingers_point": [
+      0.0025,
+      -0.0006,
+      -1.0
+     ],
+     "joints": [
+      -0.06389,
+      0.34184,
+      -0.11885,
+      -2.29919,
+      0.08245,
+      2.63991,
+      0.53748
+     ]
+    }
+   ],
+   "elapsed_s": 20.018,
+   "sha256": {
+    "front.png": "a29a459c035487a09a481f2c2988613841a43f271ce8ee8509eb0379ba5139b2",
+    "front_mm.png": "9182f00049af21bbe991ce373047dfd820a4b89b116c268b01f6849bd49dc02f",
+    "oblique.png": "0e057c3f9caca6d791494ad6e3718e1b09a2efd8fe8d64b2f2658d9d1324613c",
+    "oblique_mm.png": "f232dc49ef2fcab5b48185efb302732252742a59eb823838aa9490f7351a7da2",
+    "obs.json": "6a5b8da4eb5836af196000810dbf3d6eadc4c4c130ebf8a81413ceb16fc94ea5",
+    "top.png": "8df61bd1cc9b590371e388ff52e24751070b475892aa02f1bc67c227cadd1b1c",
+    "top_mm.png": "459f0fb1a39ae1923ebfcea518066831f7b9c25f62480bb078dabe15cd18b460"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      21,
+      [
+       0.063,
+       -0.254,
+       0.938,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The fingertip depth shows the can offset in both axes. Move the open pads above its lid.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 49,
+   "arms": [
+    {
+     "xyz": [
+      0.06333,
+      -0.25376,
+      0.93816
+     ],
+     "gap": 0.07957,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0009,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.13085,
+      0.63952,
+      -0.12432,
+      -2.05139,
+      0.16657,
+      2.68085,
+      0.40576
+     ]
+    }
+   ],
+   "elapsed_s": 39.943,
+   "sha256": {
+    "front.png": "2f3e2844108182aac350fe68494049c6798accc8e0564597afaf3c8e91882821",
+    "front_mm.png": "e59bffbe0953e38e2a3cc71892b9b5179d57c0f02c8496a6c07e30affcc17cdf",
+    "oblique.png": "c2dbcbc203fe7682d5e9e3dca0e8185685042bae8fb7bb05844024feced0a0d9",
+    "oblique_mm.png": "a7fe7b5ba0a43be17547fbdd197129a3d11ee428cd1f577c277ccbbb843c99f6",
+    "obs.json": "1aee3f62b0b60495f074713bcc19e4086557ab657c65e818ea12dc21719d9a8c",
+    "top.png": "28f1faa30a28a459e39a3d10e27e539646d7c536644fd8a96ad7b98308f0ddce",
+    "top_mm.png": "91c5bf88fde6f61ae49c90baf4726663e758281956d473b95673fab2d75070db"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       0.064,
+       -0.254,
+       0.87,
+       90,
+       -1
+      ]
+     ],
+     [
+      16,
+      [
+       0.064,
+       -0.254,
+       0.87,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The pads are centered over the lid in both side views. Grip the upper half of the can.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 83,
+   "arms": [
+    {
+     "xyz": [
+      0.06389,
+      -0.25413,
+      0.87001
+     ],
+     "gap": 0.04962,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0004,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.16615,
+      0.80905,
+      -0.08453,
+      -1.97637,
+      0.17349,
+      2.779,
+      0.39842
+     ]
+    }
+   ],
+   "elapsed_s": 45.151,
+   "sha256": {
+    "front.png": "650194d0742ae6f2d89374282375f504728a06cfc6a46fbefbd1b402227fbec0",
+    "front_mm.png": "3336e746b7762de5f033ab493a972dc7e03deb58b0b89213ff49673d9f6bd5d7",
+    "oblique.png": "3b6c0cf17ea61bff82b02d0ea8a4ab49905dd23f02e672e384af387c429a0a67",
+    "oblique_mm.png": "9c2d556d2664a27a3bfd59089c1d370b1fceeb5c1123b41f099ff5b23e37efe6",
+    "obs.json": "2f9ec188867c81d6f219436d444f0ed02c26fb468de33347c4cb11687c436d3d",
+    "top.png": "f384f24ab21bbb8de3399e528604eeaacaf72ae00039bd7bbf6cce68a6793d67",
+    "top_mm.png": "362f5ba8837a404e43e6d8be06ac433031b4489dd64ea9d2bf1a5a8679e9d083"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      10,
+      [
+       0.064,
+       -0.254,
+       0.906,
+       90,
+       1
+      ]
+     ],
+     [
+      12,
+      [
+       0.064,
+       -0.254,
+       0.956,
+       90,
+       1
+      ]
+     ],
+     [
+      14,
+      [
+       0.064,
+       -0.254,
+       1,
+       90,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       0.064,
+       -0.187,
+       1,
+       90,
+       1
+      ]
+     ],
+     [
+      14,
+      [
+       0.064,
+       -0.105,
+       1,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The finger gap is 50 mm. Lift above the source walls and start moving toward the grid.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 146,
+   "arms": [
+    {
+     "xyz": [
+      0.06358,
+      -0.10362,
+      0.99973
+     ],
+     "gap": 0.04949,
+     "closing_axis": [
+      0.0021,
+      1.0,
+      -0.0021
+     ],
+     "fingers_point": [
+      0.0012,
+      -0.0021,
+      -1.0
+     ],
+     "joints": [
+      -0.0052,
+      0.44858,
+      -0.00102,
+      -2.16764,
+      -0.00323,
+      2.61746,
+      0.78467
+     ]
+    }
+   ],
+   "elapsed_s": 52.697,
+   "sha256": {
+    "front.png": "d4f48e2b219b807d8b4f1fc19d0d392c569b8c8f83abd016a9c9e48e4c8b8c29",
+    "front_mm.png": "d9f71043b004a35323d4aa01f7daf8aace3e46bfe90b2d3ddd5d261c2d5d1473",
+    "oblique.png": "4a05031430229675a65462aca376195d100f18e7806778ba09f90682cdc9ca8d",
+    "oblique_mm.png": "af054a919aaa465da8266a95cd6e70b92d09df6ebd035b2011cb7cab6e8bbb0e",
+    "obs.json": "25e56e3827c633bb945ccdf887dd925dabf710effa0f540503d9b1df6efcd34a",
+    "top.png": "aba96570da249fe1a010014398182a460263f3c1f2ae765cb3d256044601b40f",
+    "top_mm.png": "8841e6177d4c849494bb8d1d2e5d0a871ec39851bffe9cfc3e1ae53daa1b0a14"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      13,
+      [
+       0.075,
+       -0.026,
+       0.99,
+       90,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       0.087,
+       0.048,
+       0.99,
+       90,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       0.099,
+       0.124,
+       0.99,
+       90,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       0.111,
+       0.2,
+       0.99,
+       90,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       0.123,
+       0.262,
+       0.99,
+       90,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       0.135,
+       0.308,
+       0.99,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The can is upright in the grip. Carry it above the bin walls toward the far positive quadrant.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 224,
+   "arms": [
+    {
+     "xyz": [
+      0.13855,
+      0.31124,
+      0.99362
+     ],
+     "gap": 0.04925,
+     "closing_axis": [
+      -0.0,
+      0.9999,
+      -0.013
+     ],
+     "fingers_point": [
+      -0.0146,
+      -0.013,
+      -0.9998
+     ],
+     "joints": [
+      0.40109,
+      1.02541,
+      0.26633,
+      -1.1534,
+      -0.27216,
+      2.12604,
+      1.47819
+     ]
+    }
+   ],
+   "elapsed_s": 59.736,
+   "sha256": {
+    "front.png": "dce660609ddb4b85ae4a21c443d73510f4037591bb33a6e6dcd00d337d47b52d",
+    "front_mm.png": "4bff2659982ec58a1298802d551a8a72180609d5598eeb61f490b51cffe2b1ec",
+    "oblique.png": "212db8ad4e930852152d48fa935316ce340855e9f4e9a0beacfd9ae085b02cd5",
+    "oblique_mm.png": "80646c73859b9b8fec2485cd34629389840a7804dc517061ccb7ec569101c47d",
+    "obs.json": "a76a0b9fd0ad2488e44457353f5382e1038e067f64d6e8f20a2ec9827eae14ee",
+    "top.png": "023e82d98cb5fcbd38f151066b42876d8549a380f59f2572585861c9ebae40bb",
+    "top_mm.png": "39ffc96deec2d32a7df5ee103376b3e72f28b9a778f419432882a0e5e64836c5"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       0.163,
+       0.354,
+       0.976,
+       90,
+       1
+      ]
+     ],
+     [
+      17,
+      [
+       0.163,
+       0.354,
+       0.925,
+       90,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       0.163,
+       0.354,
+       0.892,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The can clears the cross divider. Move further into the cell and lower just above the floor.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 276,
+   "arms": [
+    {
+     "xyz": [
+      0.15607,
+      0.34968,
+      0.88545
+     ],
+     "gap": 0.04925,
+     "closing_axis": [
+      -0.0004,
+      0.9998,
+      0.0207
+     ],
+     "fingers_point": [
+      0.0292,
+      0.0207,
+      -0.9994
+     ],
+     "joints": [
+      0.54752,
+      1.47849,
+      0.14978,
+      -0.58472,
+      -0.16977,
+      2.09207,
+      1.42708
+     ]
+    }
+   ],
+   "elapsed_s": 65.673,
+   "sha256": {
+    "front.png": "e44da2184622ce18efce849d8cdf6fad10e272b6b790e16624c097d611927e87",
+    "front_mm.png": "21e62c6a76133838cede9d1bb44493770123f74eaee05708dac7cc9d59742087",
+    "oblique.png": "95526a88ad86650a3568f5bc60ede1128747e249cab1882d3336fdce78f79bc0",
+    "oblique_mm.png": "61e0f9b1c76a4d033abb3b9a79f64ecb9fb5afd1fc9a339f2b0f2183e759cf97",
+    "obs.json": "c409aa076bc81764323e7ec030ef9448bbabc4acb6d7f057ec3a07dbbdb14885",
+    "top.png": "b08f39bd2d56b64e49623a61eb91dd29fc5a899ab7973a71cd857ca593e61060",
+    "top_mm.png": "fd1d1c7d903cb7b922e5ae260c1c064de9c114016f2752eed4c8c0c14e424aaa"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      9,
+      [
+       0.156,
+       0.349,
+       0.878,
+       90,
+       1
+      ]
+     ],
+     [
+      18,
+      [
+       0.156,
+       0.349,
+       0.878,
+       90,
+       -1
+      ]
+     ],
+     [
+      19,
+      [
+       0.155,
+       0.349,
+       0.965,
+       90,
+       -1
+      ]
+     ],
+     [
+      24,
+      [
+       0.095,
+       0.26,
+       1.015,
+       90,
+       -1
+      ]
+     ],
+     [
+      32,
+      [
+       0.04,
+       0.04,
+       1.015,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The can is inside the positive x and y cell. Set it down, open, lift and withdraw.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 378,
+   "arms": [
+    {
+     "xyz": [
+      0.20539,
+      0.14199,
+      1.13098
+     ],
+     "gap": 0.07984,
+     "closing_axis": [
+      -0.0057,
+      0.9979,
+      -0.065
+     ],
+     "fingers_point": [
+      -0.1777,
+      -0.065,
+      -0.9819
+     ],
+     "joints": [
+      0.33067,
+      1.38689,
+      0.01877,
+      -0.0695,
+      -0.02223,
+      1.26605,
+      1.11722
+     ]
+    }
+   ],
+   "elapsed_s": 73.737,
+   "sha256": {
+    "front.png": "c8dde3f362aa66d661c6b4513f4da47629fb729a86a25fb5148b0c613efba8f0",
+    "front_mm.png": "24e48298aa9be30a32a17d7cb7c64f736e50cff336514c5d55fb9cc49308b8f9",
+    "oblique.png": "72c0d1f7d5882c2ab543a9704ce4ef5697b679579b33bc2b23f52586836d0c66",
+    "oblique_mm.png": "f9215c56532fd52ba01e51b399638eed570c86c9da1deccfa5b5b052fda3e64d",
+    "obs.json": "7e55444e9577285457e82972358ca1f45ece4bead22a3568c4ec5d4c0873fdf1",
+    "top.png": "2c05ecb9a1f6fcc67853445acc6e38680f78ff8679ed947a2a38ed3bdff4e8ef",
+    "top_mm.png": "e6d0069ba3078b3fc5d91874d0bbf2868a79f1850cbe06db423f66862d5975bd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      22,
+      [
+       0.205,
+       0.142,
+       1.131,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The open hand is high and clear of the grid. Hold its measured position and check stability.",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 400,
+   "arms": [
+    {
+     "xyz": [
+      0.22192,
+      0.14793,
+      1.14516
+     ],
+     "gap": 0.07992,
+     "closing_axis": [
+      -0.0021,
+      0.9994,
+      -0.034
+     ],
+     "fingers_point": [
+      -0.0958,
+      -0.0341,
+      -0.9948
+     ],
+     "joints": [
+      0.33041,
+      1.37381,
+      0.01712,
+      -0.06962,
+      -0.01801,
+      1.34162,
+      1.11684
+     ]
+    }
+   ],
+   "elapsed_s": 78.264,
+   "sha256": {
+    "front.png": "0a08cdcad4cc381a0dbdba4990f9c6fe7c758438f1ddc6018dd46f936779a5cc",
+    "front_mm.png": "23ca1e25bc3b18a55f729313db13241b856f81c658d5b7fa2b46c134ce417771",
+    "oblique.png": "a510de881e362647fe4658539db27fd6d51ee56510d4d5839ab7c97b11d2d416",
+    "oblique_mm.png": "c3b7c1d28708034464e1cd54476538843fae49a2bebd9734eb71bb03a7b60220",
+    "obs.json": "5e3aeb32074d2ee0664da99258fec00707488d9f3220b0b6b4c77848ed12a451",
+    "top.png": "271a41ae39c979b4a2e6479271786cc8da11864687f1f26b0d11412ee7c6a4a9",
+    "top_mm.png": "d744207433b30fbaaf3137d01b09f44b585db77dcdf10e91d0a4ab826da16ee9"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "The can remains upright in the positive x and y quadrant. The open hand is clear.",
+    "seq": 8
+   },
+   "frame": "f09",
+   "step": 400,
+   "arms": [
+    {
+     "xyz": [
+      0.22192,
+      0.14793,
+      1.14516
+     ],
+     "gap": 0.07992,
+     "closing_axis": [
+      -0.0021,
+      0.9994,
+      -0.034
+     ],
+     "fingers_point": [
+      -0.0958,
+      -0.0341,
+      -0.9948
+     ],
+     "joints": [
+      0.33041,
+      1.37381,
+      0.01712,
+      -0.06962,
+      -0.01801,
+      1.34162,
+      1.11684
+     ]
+    }
+   ],
+   "elapsed_s": 82.148,
+   "sha256": {
+    "front.png": "0a08cdcad4cc381a0dbdba4990f9c6fe7c758438f1ddc6018dd46f936779a5cc",
+    "front_mm.png": "23ca1e25bc3b18a55f729313db13241b856f81c658d5b7fa2b46c134ce417771",
+    "oblique.png": "a510de881e362647fe4658539db27fd6d51ee56510d4d5839ab7c97b11d2d416",
+    "oblique_mm.png": "c3b7c1d28708034464e1cd54476538843fae49a2bebd9734eb71bb03a7b60220",
+    "obs.json": "4afd8437d1cab6f99dba31bcba2cdfc1f8b123728b37953bfd5f7a2659059982",
+    "top.png": "271a41ae39c979b4a2e6479271786cc8da11864687f1f26b0d11412ee7c6a4a9",
+    "top_mm.png": "d744207433b30fbaaf3137d01b09f44b585db77dcdf10e91d0a4ab826da16ee9"
+   }
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,1012 @@
+{
+ "task": "goal5",
+ "seed": 0,
+ "goal": "push the plate to the front of the stove. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.21816,
+      -0.00513,
+      1.1674
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0128,
+      0.9997,
+      0.0215
+     ],
+     "fingers_point": [
+      -0.1111,
+      0.0228,
+      -0.9935
+     ],
+     "joints": [
+      -0.00609,
+      -0.15234,
+      -0.01209,
+      -2.44095,
+      0.02307,
+      2.17676,
+      0.76535
+     ]
+    }
+   ],
+   "elapsed_s": 0.26,
+   "sha256": {
+    "front.png": "0c5922b9c031af843d565f322dc84489b4d54698bb318012821238953ad24ad4",
+    "front_mm.png": "694a67e4a1e47b215289efcbec2149e8d0ce8fe2cb5abdba43b5df5726445484",
+    "oblique.png": "53f7faad309ada99e4c301eaad9511f09ada714e789d58c37f0e3c1fe2399985",
+    "oblique_mm.png": "189f72bfe3089acd86819f0337215fbd74878633a743d52d6c94243a8327c75b",
+    "obs.json": "ecb1228f5d9648eb5d15287e5fde9c846538024e1839ab46a3fe022057e72ad7",
+    "top.png": "7f7cc41074ef6a150395aa2ef4afbc0577beac67410a35bc5619828b05cbbc40",
+    "top_mm.png": "42e095ad75ee80bed9b705c344371a9a467816f75cb0d2dd30b7c4a34a0ea2c8"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      27,
+      [
+       -0.04,
+       0.131,
+       1.081,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The blue box lies along the path toward the stove. Approach above it to measure clearance.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 27,
+   "arms": [
+    {
+     "xyz": [
+      -0.03514,
+      0.13251,
+      1.0848
+     ],
+     "gap": 0.07888,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0054
+     ],
+     "fingers_point": [
+      -0.0181,
+      -0.0054,
+      -0.9998
+     ],
+     "joints": [
+      0.07983,
+      0.47308,
+      0.1413,
+      -1.84651,
+      -0.08784,
+      2.2949,
+      1.05159
+     ]
+    }
+   ],
+   "elapsed_s": 8.342,
+   "sha256": {
+    "front.png": "dee137c191c154ff1eb84078242db397d9073b5bdd5267b7fdaa50b600cb378f",
+    "front_mm.png": "1c1bd35fe97b03cfa122dd37bf5c41e75c28ddf4b5a9ff67ec5edaea7c00ef19",
+    "oblique.png": "65007660025203278af37aca5167442f226a46adebe238bc2fe4b8096f2c06ad",
+    "oblique_mm.png": "ded833a56916d05daf51c730b4a089549f7b74ab3909f9326b1f9f79503ee3fc",
+    "obs.json": "60b23ef987ebd919b21ce7610054ece51f4d1ab9780096c04eb37fe01128b1a4",
+    "top.png": "e15f8c7b5738cfcb804555f0ffd6477d40074426ec413281c6690f0a15690bef",
+    "top_mm.png": "b4d7fe1c3811462ea2702feddfffb21d1ea967e5852c560df3b6d7cd48d2f3ad"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       -0.039,
+       0.13,
+       0.911,
+       90,
+       -1
+      ]
+     ],
+     [
+      14,
+      [
+       -0.039,
+       0.13,
+       0.911,
+       90,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       -0.039,
+       0.13,
+       0.988,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The box blocks the plate at y 0.13. Grip it across the short side and lift clear.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 82,
+   "arms": [
+    {
+     "xyz": [
+      -0.03964,
+      0.12956,
+      0.98747
+     ],
+     "gap": 0.04222,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.001
+     ],
+     "fingers_point": [
+      0.0022,
+      0.001,
+      -1.0
+     ],
+     "joints": [
+      0.10858,
+      0.63052,
+      0.10012,
+      -1.88299,
+      -0.09917,
+      2.51114,
+      1.05517
+     ]
+    }
+   ],
+   "elapsed_s": 19.519,
+   "sha256": {
+    "front.png": "212cc3dd39836378d32dd90a6b71daceef231afb070b590e962e61d84dd369f7",
+    "front_mm.png": "be9b7e94e7bffd7a7baacbecd889de0053116a17c682e0ae7d5926b3781a77b5",
+    "oblique.png": "d948ce472e28e30c403580fe5b196c301d7192b5f46201369ce417af69ed42f9",
+    "oblique_mm.png": "f1fd90934cb6dade502266e90537fe2801a600bce67f8c702cee01460d481169",
+    "obs.json": "1381ab25db6b83fec071ccd6f20ebd000d06409990071bbe43c286efa533c9ed",
+    "top.png": "408227895afe45a5ae4c26d34ef2a1392680047a5ce0429ed09ea9cf069834c6",
+    "top_mm.png": "19b6f46f7e3436d3c3562c817b9c4657237ea83a65ba0b24e422221fcc5f662f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       0.084,
+       0.288,
+       0.991,
+       90,
+       1
+      ]
+     ],
+     [
+      19,
+      [
+       0.084,
+       0.288,
+       0.912,
+       90,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       0.084,
+       0.288,
+       0.912,
+       90,
+       -1
+      ]
+     ],
+     [
+      26,
+      [
+       0.062,
+       0.206,
+       1.124,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Box lifted. Set it to the side of the travel path, then close the pads for pushing.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 166,
+   "arms": [
+    {
+     "xyz": [
+      0.0529,
+      0.20287,
+      1.11548
+     ],
+     "gap": 0.0014,
+     "closing_axis": [
+      -0.0004,
+      0.9999,
+      0.0131
+     ],
+     "fingers_point": [
+      0.0378,
+      0.0131,
+      -0.9992
+     ],
+     "joints": [
+      0.18252,
+      0.7189,
+      0.12812,
+      -1.36206,
+      -0.09589,
+      2.11479,
+      1.11133
+     ]
+    }
+   ],
+   "elapsed_s": 27.748,
+   "sha256": {
+    "front.png": "b2d8d7869cfc2c30b8f0de38960c3fe3f41b0cfdbf1e716b293e150219b0cdfc",
+    "front_mm.png": "bf78e56d608abffd61dd97845183279dee0c3ba429c62b7b39eb41037519b5e4",
+    "oblique.png": "d1278f3cba7fc07a2844b3a9882cd5cf6e86ba64060e4d8e0af5d4a3c3b83246",
+    "oblique_mm.png": "5c5ddd875867ecb8ac715c6d54c7403d4dfb118de340811a9fc0fcfc5153b9f3",
+    "obs.json": "76ccf18ec8d381744739742804c60c98f6559f9b766ff01870127c3f5796472e",
+    "top.png": "5324112ea4073583707fe98269817d77a2c0e65ec1abddfc7289bd93db167122",
+    "top_mm.png": "86bf2bbc01455212411bac89186e78f31de7ec0bf56fe119a5f6d4f5ea2ee17c"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      33,
+      [
+       0.054,
+       -0.083,
+       1.075,
+       0,
+       1
+      ]
+     ],
+     [
+      22,
+      [
+       0.054,
+       -0.118,
+       0.941,
+       0,
+       1
+      ]
+     ],
+     [
+      12,
+      [
+       0.054,
+       -0.118,
+       0.912,
+       0,
+       1
+      ]
+     ]
+    ],
+    "note": "Plate center is at x 0.053, y \u22120.028. Place closed pads just outside its negative y edge.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 233,
+   "arms": [
+    {
+     "xyz": [
+      0.05832,
+      -0.09188,
+      0.92476
+     ],
+     "gap": 0.001,
+     "closing_axis": [
+      -0.9997,
+      -0.0051,
+      -0.0241
+     ],
+     "fingers_point": [
+      0.0242,
+      -0.0195,
+      -0.9995
+     ],
+     "joints": [
+      -0.12418,
+      0.98517,
+      -0.00088,
+      -1.40741,
+      -0.02354,
+      2.4189,
+      -0.89698
+     ]
+    }
+   ],
+   "elapsed_s": 36.335,
+   "sha256": {
+    "front.png": "b46e40b1481a4de4601721765f54ab885d0ae447c3694466b12f22656af735c4",
+    "front_mm.png": "bfc684d7bf83297c73d74ff6305cb49afd7f9cb0576bac5537ddbd116abc6997",
+    "oblique.png": "3b88389b36822f67ae50dcdfcc67bdecd4c2d3a1caa63e4a32f9bf51d356327b",
+    "oblique_mm.png": "b458dad725d08bc841cb1ea1b9c8a30e45a7304d55d44cd2bd43b0c900ef047d",
+    "obs.json": "d0f40abd4dc62c837cf5f4f6c9b942909142f27219e17e04e52dee0832aecff4",
+    "top.png": "32086a3edc694f1e14b2dc1aa52977bb1061d2916ac1e65ae717d21d7b1114d9",
+    "top_mm.png": "c60ee795f37bb52f047c5ca4f89453d50fcb0a034a25703dd37cd57c6434d5ff"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.054,
+       -0.08,
+       0.972,
+       90,
+       1,
+       25,
+       0
+      ]
+     ],
+     [
+      18,
+      [
+       0.054,
+       -0.123,
+       0.911,
+       90,
+       1,
+       28,
+       0
+      ]
+     ]
+    ],
+    "note": "The cabinet restricted the vertical descent. Incline the wrist away from it and align the fingertips behind the plate.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 265,
+   "arms": [
+    {
+     "xyz": [
+      0.03571,
+      -0.11385,
+      0.96093
+     ],
+     "gap": 0.00101,
+     "closing_axis": [
+      -0.3357,
+      0.5194,
+      -0.7859
+     ],
+     "fingers_point": [
+      0.5693,
+      -0.5528,
+      -0.6085
+     ],
+     "joints": [
+      0.49992,
+      1.21725,
+      -0.53306,
+      -1.40489,
+      2.00393,
+      3.50213,
+      -1.56584
+     ]
+    }
+   ],
+   "elapsed_s": 43.377,
+   "sha256": {
+    "front.png": "6b49f83a2fc512d300f3529e61d4a60f64cb05550368b5d6ee8d393801ec658b",
+    "front_mm.png": "76b8f7c78c6d10168ce63e1c46c1537faab71d8674c4d8a3203167cb661c4209",
+    "oblique.png": "14794376634210fb05d612d3f38472ba5546c47e72c7bf9d40f4bb4ac6337182",
+    "oblique_mm.png": "420e3a0886c77aa61cd975d61015412c070802f4e991e704c2d1cd70534a456f",
+    "obs.json": "3055733d50c9e535ae550666e3031b1d5a5467918132e52c04871efd7968a2ca",
+    "top.png": "25cedc7240e25bf4a233fc35d2fb4798a0c56b7036a9fb36d27c0da8bed2b22d",
+    "top_mm.png": "cc159cdeceec10a16748bd75de87543bad3e41dde88c261814f32bb7c15ebac4"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       0.057,
+       -0.023,
+       1.061,
+       90,
+       1,
+       16,
+       0
+      ]
+     ],
+     [
+      21,
+      [
+       0.054,
+       -0.115,
+       0.918,
+       90,
+       1,
+       22,
+       0
+      ]
+     ]
+    ],
+    "note": "Reorient above the plate before approaching from behind. Check measured fingertip height.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 312,
+   "arms": [
+    {
+     "xyz": [
+      -0.07538,
+      -0.06695,
+      0.91342
+     ],
+     "gap": 0.00332,
+     "closing_axis": [
+      0.0064,
+      0.9064,
+      -0.4223
+     ],
+     "fingers_point": [
+      0.0465,
+      -0.4221,
+      -0.9054
+     ],
+     "joints": [
+      0.33532,
+      0.76169,
+      -0.39612,
+      -2.02382,
+      -0.44069,
+      2.73815,
+      1.23465
+     ]
+    }
+   ],
+   "elapsed_s": 48.886,
+   "sha256": {
+    "front.png": "65a568204ac40282529f2f6d9d71ecd47ad54f9e729070d359c63b3f8bd3476c",
+    "front_mm.png": "ff0dfa8a23cac996d5f05ae8f89d51f1b522ada61980a9d5b9964d9001c9ef21",
+    "oblique.png": "253ba4da522357026329635e584e4aac3048f018f266b9dd76d0e5ca9e7b14e3",
+    "oblique_mm.png": "6cf3f12250965a81e9839b8eeb51c24d2825ef78aff5d8bcc78d09b3eab18ec2",
+    "obs.json": "c0fb2fa4266e47aee5bf4d8c29ad084fde67e3a4b541fadb240a00c401683641",
+    "top.png": "79c5e4c84fba25695b288a5fb14efd6cdbd23475c6c4f3cb90d936e42342db82",
+    "top_mm.png": "59219c21ac856fa3104bea8039cbac47d33093fe87ee87a4a8626b0e92ccb0cd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.065,
+       0.025,
+       1.121,
+       90,
+       1
+      ]
+     ],
+     [
+      21,
+      [
+       0.063,
+       0.035,
+       1.068,
+       90,
+       1,
+       15,
+       0
+      ]
+     ]
+    ],
+    "note": "Fingertips are next to the bowl. Lift clear and reposition above the plate.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 358,
+   "arms": [
+    {
+     "xyz": [
+      0.07391,
+      0.03878,
+      1.07612
+     ],
+     "gap": 0.001,
+     "closing_axis": [
+      -0.0019,
+      0.9636,
+      -0.2675
+     ],
+     "fingers_point": [
+      -0.0448,
+      -0.2673,
+      -0.9626
+     ],
+     "joints": [
+      0.09698,
+      0.82096,
+      0.02017,
+      -1.2677,
+      -0.30614,
+      1.99344,
+      1.04112
+     ]
+    }
+   ],
+   "elapsed_s": 56.131,
+   "sha256": {
+    "front.png": "2393c5be9c38275872bdc734d97cf72cd7e0ebb5929f9e2b4746dd4a1794ace3",
+    "front_mm.png": "2db7f351032b6eeb054a8d209c252eabb71acb3f993ccb0f034126c550346d1b",
+    "oblique.png": "2f16cd4ff41b37ae5ef0feed7d414ebf61cb7f364ca9c0af243a6f19adb1fe9c",
+    "oblique_mm.png": "13196a7c4dbaa6890fef9bdcb4a8ef86c62eb510299cb7cd023064ecf1f23e96",
+    "obs.json": "37b72a3c2bba8bff768b2db69eb2f9411b4f001602a1e68219ffbabf8d6faa56",
+    "top.png": "59f5aa6246e98c1c41d3a7c0a40be4fca1ecbbc64fc0e911ae40785024bea7eb",
+    "top_mm.png": "310fd6098d92acbc637851b0c7e94a7aabcb63122d1b6680d352b299076d1e01"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      21,
+      [
+       0.045,
+       0.18,
+       0.975,
+       90,
+       1
+      ]
+     ],
+     [
+      12,
+      [
+       0.025,
+       0.18,
+       0.919,
+       90,
+       1
+      ]
+     ],
+     [
+      18,
+      [
+       -0.054,
+       0.202,
+       0.919,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The bowl slid into the destination area. Push it toward the far side to make room.",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 409,
+   "arms": [
+    {
+     "xyz": [
+      -0.05216,
+      0.20158,
+      0.92018
+     ],
+     "gap": 0.001,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      0.0006
+     ],
+     "fingers_point": [
+      0.0014,
+      0.0006,
+      -1.0
+     ],
+     "joints": [
+      0.19115,
+      0.79567,
+      0.12943,
+      -1.80419,
+      -0.17662,
+      2.59005,
+      1.21809
+     ]
+    }
+   ],
+   "elapsed_s": 63.456,
+   "sha256": {
+    "front.png": "2fb71969d7eb28f690bed925dac9194e9ced767131d43472840dd327d84994d1",
+    "front_mm.png": "8d31fe5678d916d8672bdc827d45a19af70a952dc523b10799785f2ba9da8e3c",
+    "oblique.png": "699833cd003d521ab4df5d555a14e039e8f7f4cf100935a905842efebe97d7a6",
+    "oblique_mm.png": "5f8258f35e1ff40598f9a2cd441e4d517bff7db0612b2671190f4562831122ce",
+    "obs.json": "7ef325fac0af4314b1d0dbb8f5c46eda28bb8fdf41dddbeb5c7ea8a2ed91bc77",
+    "top.png": "b72291422488fbaab8a34206b1968ea12085d3941fd96894ca951e84e5d7cee6",
+    "top_mm.png": "99d4cb37f372d882d640ad73bb98862ed39b12401adea65d1f77a8ce117e8c9a"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       -0.055,
+       0.25,
+       1.066,
+       90,
+       1
+      ]
+     ],
+     [
+      23,
+      [
+       0.056,
+       -0.07,
+       0.98,
+       90,
+       1,
+       17,
+       0
+      ]
+     ],
+     [
+      16,
+      [
+       0.056,
+       -0.123,
+       0.915,
+       90,
+       1,
+       22,
+       0
+      ]
+     ]
+    ],
+    "note": "Return to the measured plate centerline at x 0.056 m with the wrist inclined.",
+    "seq": 8
+   },
+   "frame": "f09",
+   "step": 464,
+   "arms": [
+    {
+     "xyz": [
+      0.082,
+      -0.0797,
+      0.9632
+     ],
+     "gap": 0.001,
+     "closing_axis": [
+      0.0285,
+      0.9134,
+      -0.4061
+     ],
+     "fingers_point": [
+      -0.087,
+      -0.4025,
+      -0.9113
+     ],
+     "joints": [
+      0.02325,
+      1.06829,
+      -0.07223,
+      -1.14013,
+      -0.4067,
+      2.08254,
+      1.04204
+     ]
+    }
+   ],
+   "elapsed_s": 70.2,
+   "sha256": {
+    "front.png": "7b39b4f67bef41ab3a4f332b7a23b2e9407b8ca76f602efa324cef30e6992381",
+    "front_mm.png": "2a55dd8f94ab813864b4f0a9a706a4247e579b07290f9bcd7479bd31ae5517e0",
+    "oblique.png": "f1d46f7da4b053d8a7abcba3b535415c00b1ffd82b78f435e4f32ac37e367181",
+    "oblique_mm.png": "8b067878969055e05e000fdea9e73ed7b3244688156b373f2a8de6f83c684bc9",
+    "obs.json": "9e7063bfbb55df20e47fb6446b2fdfb49c86b99c18317590a4826e15eddda1e5",
+    "top.png": "816b26f68d220c9a2da663115017e48d11876248ba7d2bb94db90a4441db4c82",
+    "top_mm.png": "5c80b27779dd35369cb4690416aa1368b27efb9174abd3e1cd43ee970b7d996e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       0.057,
+       -0.039,
+       0.914,
+       90,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       0.056,
+       0.024,
+       0.91,
+       90,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       0.038,
+       0.093,
+       0.91,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The cabinet limits access behind the plate. Contact the inner rim and push in positive y.",
+    "seq": 9
+   },
+   "frame": "f10",
+   "step": 509,
+   "arms": [
+    {
+     "xyz": [
+      0.08815,
+      0.08369,
+      0.95493
+     ],
+     "gap": 0.001,
+     "closing_axis": [
+      -0.0436,
+      0.999,
+      -0.0079
+     ],
+     "fingers_point": [
+      -0.0209,
+      -0.0088,
+      -0.9997
+     ],
+     "joints": [
+      0.07818,
+      1.05176,
+      0.05137,
+      -1.17908,
+      -0.06374,
+      2.20767,
+      0.88497
+     ]
+    }
+   ],
+   "elapsed_s": 76.441,
+   "sha256": {
+    "front.png": "67f9d6d232575d676eec81df488dcfc97f4058bb0401563295cc4334e068df3c",
+    "front_mm.png": "7ef3796faf0c2725c4acebefbebf3da0383ccc5fd1b1e426cd6fbd72851fac48",
+    "oblique.png": "88577b36ae88bfaa7aea94e6774bd0ca005237bbf0959bd2c2a047d180cc56fc",
+    "oblique_mm.png": "582ac4264524ee39bbae94c48cb16d009a524e330efb0e0caed3513b87082702",
+    "obs.json": "aa43148a9dcc7ec73414331a2d4ed691ef467f18d304e90a7fbeb973e004bd73",
+    "top.png": "72f849d178d4985804bdf019389131b7bac067b2f86a3996e88f88df751c5df8",
+    "top_mm.png": "5605d5b9fc7b932d3edec2fe7d22257f3492a35d9276b99aa7914d2262b49814"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      21,
+      [
+       0.045,
+       -0.106,
+       1.003,
+       90,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       0.057,
+       -0.113,
+       0.912,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The middle drawer extended into the path. Press it back and descend to rim height.",
+    "seq": 10
+   },
+   "frame": "f11",
+   "step": 543,
+   "arms": [
+    {
+     "xyz": [
+      0.09834,
+      -0.06749,
+      0.96238
+     ],
+     "gap": 0.001,
+     "closing_axis": [
+      -0.0219,
+      0.9997,
+      -0.0138
+     ],
+     "fingers_point": [
+      -0.0272,
+      -0.0144,
+      -0.9995
+     ],
+     "joints": [
+      -0.05901,
+      1.07748,
+      -0.04203,
+      -1.10849,
+      0.02469,
+      2.15948,
+      0.67088
+     ]
+    }
+   ],
+   "elapsed_s": 82.379,
+   "sha256": {
+    "front.png": "ab98a12aab5ab963e3818a6de004ba04202f0edf751101da07e0e1b607b3a1e7",
+    "front_mm.png": "602c9c9706d1e5427dafe28ccc49ab2a65eedeea561dec7bc2a8829be0d3bea9",
+    "oblique.png": "5cdf91135bbdd92cd18841e0c40dcd0b55e9e196612e4fcbd5519e0d78f14fb3",
+    "oblique_mm.png": "362b7add31109e144d6451734898172fc4855b3b4da18b186453de35207e6de0",
+    "obs.json": "bfeedb424ff25d8cf6a195f7511fd351022ed9d46f31f80a751dbc552ef2265a",
+    "top.png": "7437ed571f5d07bc49d1181d349b5535aff6487af416949f52817be5e9d76a10",
+    "top_mm.png": "f50f4ef053d14c8ccead19f8e42b40c3b05a3ca0a5c1c7c5eae02a292fd3da94"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      13,
+      [
+       0.049,
+       -0.044,
+       0.91,
+       90,
+       1
+      ]
+     ],
+     [
+      14,
+      [
+       0.035,
+       0.081,
+       0.91,
+       90,
+       1
+      ]
+     ],
+     [
+      21,
+      [
+       -0.024,
+       0.201,
+       0.91,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Sweep through the inner edge toward the stove and hold for a final check.",
+    "seq": 11
+   },
+   "frame": "f12",
+   "step": 591,
+   "arms": [
+    {
+     "xyz": [
+      0.09247,
+      0.09847,
+      0.96335
+     ],
+     "gap": 0.001,
+     "closing_axis": [
+      -0.0528,
+      0.9985,
+      0.0113
+     ],
+     "fingers_point": [
+      -0.0576,
+      0.0082,
+      -0.9983
+     ],
+     "joints": [
+      0.09014,
+      1.08959,
+      0.06004,
+      -1.07733,
+      -0.0445,
+      2.10944,
+      0.8761
+     ]
+    }
+   ],
+   "elapsed_s": 89.086,
+   "sha256": {
+    "front.png": "878a3f78e6cc237d146b727605a9e7d54e7dcd29332580453a1ed4077794795b",
+    "front_mm.png": "d6a602a5b4cd437116c9d80d04cc97e8de086eccabbb97bd1fb195f94d1758e4",
+    "oblique.png": "df0335c974873330250191d0c94c4dcc6b9f26844ef5040063fa5ce77b4fd55c",
+    "oblique_mm.png": "800f99173ab1335a12798050ece7108dcc138a5efad7de5e3386f3da765b29f2",
+    "obs.json": "b0d9c7f4d5f7f67cc0047b118847d9ac1eaf68a3bdf5049e918af31b5bd1f0ef",
+    "top.png": "eb07d6dfe40d6301aff8b6420b44d4100eba416b178a8e4c96d93e03fe5ad06e",
+    "top_mm.png": "467dfab0780035cb078eef3cf1512634164163078d024f9ed805ee284e770ad7"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Plate remains near its start. Wrist contacted the drawer and disturbed neighboring objects. Push incomplete.",
+    "seq": 12
+   },
+   "frame": "f13",
+   "step": 591,
+   "arms": [
+    {
+     "xyz": [
+      0.09247,
+      0.09847,
+      0.96335
+     ],
+     "gap": 0.001,
+     "closing_axis": [
+      -0.0528,
+      0.9985,
+      0.0113
+     ],
+     "fingers_point": [
+      -0.0576,
+      0.0082,
+      -0.9983
+     ],
+     "joints": [
+      0.09014,
+      1.08959,
+      0.06004,
+      -1.07733,
+      -0.0445,
+      2.10944,
+      0.8761
+     ]
+    }
+   ],
+   "elapsed_s": 93.549,
+   "sha256": {
+    "front.png": "878a3f78e6cc237d146b727605a9e7d54e7dcd29332580453a1ed4077794795b",
+    "front_mm.png": "d6a602a5b4cd437116c9d80d04cc97e8de086eccabbb97bd1fb195f94d1758e4",
+    "oblique.png": "df0335c974873330250191d0c94c4dcc6b9f26844ef5040063fa5ce77b4fd55c",
+    "oblique_mm.png": "800f99173ab1335a12798050ece7108dcc138a5efad7de5e3386f3da765b29f2",
+    "obs.json": "2b7c70792b7a3a1e3286c554c82196ffcd0d6d8366dd24f40a9061651d96152e",
+    "top.png": "eb07d6dfe40d6301aff8b6420b44d4100eba416b178a8e4c96d93e03fe5ad06e",
+    "top_mm.png": "467dfab0780035cb078eef3cf1512634164163078d024f9ed805ee284e770ad7"
+   }
+  }
+ ],
+ "done": true
+}

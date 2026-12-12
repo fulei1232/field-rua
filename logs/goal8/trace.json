@@ -1,0 +1,460 @@
+{
+ "task": "goal8",
+ "seed": 0,
+ "goal": "put the bowl on the plate. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.20556,
+      0.00233,
+      1.18134
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0208,
+      0.9997,
+      0.0147
+     ],
+     "fingers_point": [
+      -0.0449,
+      0.0156,
+      -0.9989
+     ],
+     "joints": [
+      0.01544,
+      -0.17095,
+      -0.01484,
+      -2.43474,
+      0.01647,
+      2.2188,
+      0.79704
+     ]
+    }
+   ],
+   "elapsed_s": 0.309,
+   "sha256": {
+    "front.png": "9f1d25e34432d6e4d0442be744650dcf9cf7a6757356e1b2ecc2c24465c72257",
+    "front_mm.png": "5f3ef004268a6e3a4272dcc1bb66f081c9ff8db83b778043c76f551c2b3cae8b",
+    "oblique.png": "35903c66d692b63f5d465c9f3b80816349ca15f700e33655645d8e656b1ef5d2",
+    "oblique_mm.png": "84a711239c9b0fd2d2f9aa3c5780d36fb5073e6598bd0f8dc3407df232940400",
+    "obs.json": "ef59d9dbc767a4366140d46c02de7f5b9508213f8b4227d621b8729495e13c20",
+    "top.png": "d9f92c9220afb0a8ceb08d91159d9b88d0ebbb73a8172d782e5bf02f37f31158",
+    "top_mm.png": "b4fa48b4aeb507e4c6d8f48e641475a8b0ba33d3950b957f2e6e6dc0b7acf537"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       -0.097,
+       0.042,
+       1.046,
+       90,
+       -1,
+       12,
+       0
+      ]
+     ]
+    ],
+    "note": "Approach the positive y rim of the bowl and check the position of the plate.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 24,
+   "arms": [
+    {
+     "xyz": [
+      -0.0953,
+      0.04256,
+      1.04716
+     ],
+     "gap": 0.07872,
+     "closing_axis": [
+      -0.0001,
+      0.9778,
+      -0.2094
+     ],
+     "fingers_point": [
+      -0.0059,
+      -0.2094,
+      -0.9778
+     ],
+     "joints": [
+      0.05499,
+      0.36681,
+      0.05729,
+      -2.12916,
+      -0.35775,
+      2.43413,
+      1.17541
+     ]
+    }
+   ],
+   "elapsed_s": 7.86,
+   "sha256": {
+    "front.png": "ad94c23ae091a91f7d671e14960aadc757f500b522fbe9ce83d244227f21db98",
+    "front_mm.png": "edbb484235859a4d5f470b9eb67a5b01e59e870ce13b85f88d2dfc33f1cbcf77",
+    "oblique.png": "3cd34a4c1108e28642cb192919b85addcd353b49ec871856209c7ce80f9974bb",
+    "oblique_mm.png": "c7f5dae9a59980b32e1cf2957e8fc380421c56f0ef19d11938e1cd692319dfe3",
+    "obs.json": "56d1781efcf8cc9def68843bc3daf15103425ac4fd6ad6ecf33e0a05d12e154b",
+    "top.png": "3953e5df0ff3edf514fc663f578d97e0ab828128c52992a176883f58b6af8ce2",
+    "top_mm.png": "28805481f028fdd6a2f5adf1bb1cbd6e33a3aad8cc5501772a469bd589f3da85"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      22,
+      [
+       -0.096,
+       0.04,
+       0.937,
+       90,
+       -1,
+       12,
+       0
+      ]
+     ],
+     [
+      15,
+      [
+       -0.096,
+       0.04,
+       0.937,
+       90,
+       1,
+       12,
+       0
+      ]
+     ],
+     [
+      15,
+      [
+       -0.096,
+       0.04,
+       0.988,
+       90,
+       1,
+       12,
+       0
+      ]
+     ]
+    ],
+    "note": "The rim is near y 0.044, z 0.951. Pinch just below it and lift.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 76,
+   "arms": [
+    {
+     "xyz": [
+      -0.09588,
+      0.0398,
+      0.98805
+     ],
+     "gap": 0.00415,
+     "closing_axis": [
+      -0.0004,
+      0.9782,
+      -0.2075
+     ],
+     "fingers_point": [
+      0.0,
+      -0.2075,
+      -0.9782
+     ],
+     "joints": [
+      0.09838,
+      0.49028,
+      -0.00239,
+      -2.12394,
+      -0.38318,
+      2.55982,
+      1.20875
+     ]
+    }
+   ],
+   "elapsed_s": 13.994,
+   "sha256": {
+    "front.png": "f5100feebe8d1f7eb8d59e4f9fe89b0a097fbef0a15f2919535fe7acf333264e",
+    "front_mm.png": "451e9522224e61e1058982a7015488d1d37c4f2c291ad69452658e9cf62ced5e",
+    "oblique.png": "618ac3b91ed8a4fce6dd43f377c404003a2fd119cdf650b052002a2c8c127c80",
+    "oblique_mm.png": "477d63455b5990a9da4de221cd87f3f295f3e5ae22eedddd02e3865ffbb92b62",
+    "obs.json": "a25be1d9d1c4d520645cc1459e2457ab4c7cf309c9d7a495d5d37ec6795d8410",
+    "top.png": "9eaf9ed748317c837d485ce880e360561ca09ce4ea53373b91abb666944dc8fb",
+    "top_mm.png": "eeb20fc7b9c94be51f44370d2c590176ef09822e507767798fbf87fd0c2669ed"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      11,
+      [
+       -0.0644,
+       0.04,
+       0.995,
+       90,
+       1,
+       10,
+       0
+      ]
+     ],
+     [
+      11,
+      [
+       -0.032799999999999996,
+       0.04,
+       0.995,
+       90,
+       1,
+       8,
+       0
+      ]
+     ],
+     [
+      11,
+      [
+       -0.0011999999999999927,
+       0.04,
+       0.995,
+       90,
+       1,
+       6,
+       0
+      ]
+     ],
+     [
+      11,
+      [
+       0.03040000000000001,
+       0.04,
+       0.995,
+       90,
+       1,
+       4,
+       0
+      ]
+     ],
+     [
+      11,
+      [
+       0.06200000000000003,
+       0.04,
+       0.995,
+       90,
+       1,
+       2,
+       0
+      ]
+     ]
+    ],
+    "note": "The bowl cleared the table. Carry it to x 0.062 above the plate center.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 131,
+   "arms": [
+    {
+     "xyz": [
+      0.06548,
+      0.03966,
+      0.99762
+     ],
+     "gap": 0.0041,
+     "closing_axis": [
+      -0.0007,
+      0.9994,
+      -0.0351
+     ],
+     "fingers_point": [
+      -0.0137,
+      -0.0352,
+      -0.9993
+     ],
+     "joints": [
+      0.04433,
+      0.86921,
+      0.02157,
+      -1.39942,
+      -0.06538,
+      2.25169,
+      0.88545
+     ]
+    }
+   ],
+   "elapsed_s": 19.758,
+   "sha256": {
+    "front.png": "19a47e4052f449ad0fbf766c10ba04fb420e1408f5b254bfb8046e14027b32b0",
+    "front_mm.png": "a43df928cdf7e8335999ec5e9261db5be97c45d098db1435b8ba8dadb658327c",
+    "oblique.png": "906e26c1153a3bc4fdedcd8910daeca74ba808d88dbd5f030a8ea5b4ba1d3a46",
+    "oblique_mm.png": "4cb261655c8a3fe3ce78ba1f3a238a94fac05563517ab39ddad827d860184b48",
+    "obs.json": "7df5779205d8c3e7bd2244eedfa0e50afe0f446bd41e86a4693f31f17d059953",
+    "top.png": "5bb6c22e6ece915961e534a867c758997e83cc5b0113ababab097309d99bfea5",
+    "top_mm.png": "b18d064f22e15928b11289a602907e424bbf6ad7ccf51794b3deaab6321a286f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.062,
+       0.041,
+       0.971,
+       90,
+       1,
+       -5,
+       0
+      ]
+     ],
+     [
+      13,
+      [
+       0.062,
+       0.041,
+       0.952,
+       90,
+       1,
+       -7,
+       0
+      ]
+     ],
+     [
+      16,
+      [
+       0.062,
+       0.041,
+       0.952,
+       90,
+       -1,
+       -7,
+       0
+      ]
+     ],
+     [
+      23,
+      [
+       0.062,
+       0.041,
+       1.102,
+       90,
+       -1
+      ]
+     ],
+     [
+      26,
+      [
+       -0.155,
+       0.104,
+       1.152,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Both views show the bowl centered above the plate. Lower, release and retract.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 223,
+   "arms": [
+    {
+     "xyz": [
+      -0.15906,
+      0.10308,
+      1.14858
+     ],
+     "gap": 0.07976,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      0.0033
+     ],
+     "fingers_point": [
+      0.0158,
+      0.0033,
+      -0.9999
+     ],
+     "joints": [
+      0.05549,
+      0.01658,
+      0.14755,
+      -2.32686,
+      -0.00339,
+      2.35915,
+      0.99162
+     ]
+    }
+   ],
+   "elapsed_s": 28.223,
+   "sha256": {
+    "front.png": "e3ff5f15411b5fb606687412260ae20f5816435cbae1af347b02376a60a7d3c1",
+    "front_mm.png": "57dac9d4e52a5bcf3de5b60607e0e02e79bdddfad6f0b48199cc728db04667b6",
+    "oblique.png": "a8064c2d49593ddee7264e95d1469165ce4fbd8fc4b6a3da71c2458633db8d8e",
+    "oblique_mm.png": "a77405535c61ccaa9ce87fde83166fb724ab62c6e491e953de6d08c12f5c6c5a",
+    "obs.json": "09f61aff3491c11207516e509eb44b01c1327aff190ba23bbe5b6bc70ed0b6b5",
+    "top.png": "7c6ee1cac5093f712ca96dc5ff491376051acbc79762cee099984f62cd86abff",
+    "top_mm.png": "c48fd45ff011365fbbf0910eaf811a0637c7d3f9be465c2cb3ccd132cb23c85f"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Bowl rests upright on the plate with the red rim visible around it.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 223,
+   "arms": [
+    {
+     "xyz": [
+      -0.15906,
+      0.10308,
+      1.14858
+     ],
+     "gap": 0.07976,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      0.0033
+     ],
+     "fingers_point": [
+      0.0158,
+      0.0033,
+      -0.9999
+     ],
+     "joints": [
+      0.05549,
+      0.01658,
+      0.14755,
+      -2.32686,
+      -0.00339,
+      2.35915,
+      0.99162
+     ]
+    }
+   ],
+   "elapsed_s": 32.639,
+   "sha256": {
+    "front.png": "e3ff5f15411b5fb606687412260ae20f5816435cbae1af347b02376a60a7d3c1",
+    "front_mm.png": "57dac9d4e52a5bcf3de5b60607e0e02e79bdddfad6f0b48199cc728db04667b6",
+    "oblique.png": "a8064c2d49593ddee7264e95d1469165ce4fbd8fc4b6a3da71c2458633db8d8e",
+    "oblique_mm.png": "a77405535c61ccaa9ce87fde83166fb724ab62c6e491e953de6d08c12f5c6c5a",
+    "obs.json": "05d5258c8d52fea1c31d22e756ba0ae2a568d05137f6011ec937ad27fbb9e71e",
+    "top.png": "7c6ee1cac5093f712ca96dc5ff491376051acbc79762cee099984f62cd86abff",
+    "top_mm.png": "c48fd45ff011365fbbf0910eaf811a0637c7d3f9be465c2cb3ccd132cb23c85f"
+   }
+  }
+ ],
+ "done": true
+}

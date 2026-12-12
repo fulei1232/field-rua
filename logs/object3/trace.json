@@ -1,0 +1,455 @@
+{
+ "task": "object3",
+ "seed": 0,
+ "goal": "pick up the bbq sauce and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.16623,
+      0.00234,
+      0.24514
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0111,
+      0.9999,
+      0.0017
+     ],
+     "fingers_point": [
+      -0.1125,
+      0.0029,
+      -0.9936
+     ],
+     "joints": [
+      0.02636,
+      -0.15825,
+      -0.02194,
+      -2.47729,
+      4e-05,
+      2.20634,
+      0.80178
+     ]
+    }
+   ],
+   "elapsed_s": 0.268,
+   "sha256": {
+    "front.png": "fc0e0ded7d98b473872fcfa8976cc0a3acc576e98cb956febff266cceeef1a57",
+    "front_mm.png": "7c2958040e943dac643a8ea8ea2f96b50373ddb93158970adff46befcf931336",
+    "oblique.png": "70c3f24cea6e0d0c51e85c01c0ba3d92e49846a1ce54cc2638843c1985a7fdbe",
+    "oblique_mm.png": "d92b7081f95a42446e5ee5300b82a82b859d116fcebf31f40df6d4324af9d777",
+    "obs.json": "df9b19eb62e896447fbd5e8187d226f3a8a98182d2751c2658058dd257994d3e",
+    "top.png": "4f2e805c8972b2e241cb21de3906e06822ba1352eb76b6145e4dfca47753988e",
+    "top_mm.png": "e64d86d8c4f20e9dc60ce12dbd5a7038b2b08e9d3a1055701184e01d96575c9d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      38,
+      [
+       0.044,
+       -0.091,
+       0.17,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the small brown bottle with orange cap",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 38,
+   "arms": [
+    {
+     "xyz": [
+      0.04222,
+      -0.09087,
+      0.16863
+     ],
+     "gap": 0.07931,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      -0.0008
+     ],
+     "fingers_point": [
+      0.0063,
+      -0.0008,
+      -1.0
+     ],
+     "joints": [
+      -0.05951,
+      0.49348,
+      -0.08879,
+      -1.82776,
+      0.05782,
+      2.32512,
+      0.60842
+     ]
+    }
+   ],
+   "elapsed_s": 8.284,
+   "sha256": {
+    "front.png": "6081330a748fbb7450278e2b368eb14e7d1c3f528f8ec945b072893e9a71f99b",
+    "front_mm.png": "34d26191285af9f8f5b24fc0e54117f2545a16eced9c5aa5e263431527e28a22",
+    "oblique.png": "7a5046a5ffc7515b1fb3230fe06a4bc529cca0a69b765e2279451546a602ba7b",
+    "oblique_mm.png": "d3295555ba6b95378242a9f2443e1b85351ecedce0bb17d29c9ba8cdefd0e064",
+    "obs.json": "9f2bf45ba2f23b8db9a6b07615f87ee795b92ecdc97546750f7e3af0746f84e6",
+    "top.png": "2175c8e900a94980240a7aeea1382686791b215477e95aacefae90e77739c9bf",
+    "top_mm.png": "2c67543066bb95e00adbc14b7b13fc09ad44e03aa63cd1e28e3430287b0b579e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      23,
+      [
+       0.044,
+       -0.091,
+       0.084,
+       90,
+       -1
+      ]
+     ],
+     [
+      17,
+      [
+       0.044,
+       -0.091,
+       0.084,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Close around the neck above the BBQ label",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 78,
+   "arms": [
+    {
+     "xyz": [
+      0.0439,
+      -0.09106,
+      0.08411
+     ],
+     "gap": 0.03622,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      0.0007,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.0712,
+      0.65153,
+      -0.07378,
+      -1.81257,
+      0.0716,
+      2.46221,
+      0.59997
+     ]
+    }
+   ],
+   "elapsed_s": 12.491,
+   "sha256": {
+    "front.png": "930ea97d757ec4938707c2ac410a147f02772a71368263e02a3dfba3e6ba512f",
+    "front_mm.png": "81082330cf92f9af397eb18def829185b74e16eca74a9dc57515bd131773d6ff",
+    "oblique.png": "dc3d0ef0082e1ad11483e29544d65bcb43adc030773fcf1375bf30cc4012216d",
+    "oblique_mm.png": "890fdfe71e283df185b9476df12682cb353e73bc86336fe891e4d1a84e5a583d",
+    "obs.json": "19c6fa2ba5267058baf11d6936aae983cd791cbe4746c025b0983fe7f7b5d6a0",
+    "top.png": "0d695a5bc5ac36f0191fd641316e597d6e08f2e5a0d1b0590578bce0aeb02c47",
+    "top_mm.png": "46db2207369b18cd03ab7e5d6b74867625ff9539a3cd3fd0118bd8580664c19f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       0.044,
+       -0.091,
+       0.153,
+       90,
+       1
+      ]
+     ],
+     [
+      33,
+      [
+       0.044,
+       -0.091,
+       0.284,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift sauce bottle to check the grip",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 127,
+   "arms": [
+    {
+     "xyz": [
+      0.04401,
+      -0.09089,
+      0.28398
+     ],
+     "gap": 0.03621,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0002,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.05797,
+      0.35363,
+      -0.09318,
+      -1.72353,
+      0.03661,
+      2.07529,
+      0.62302
+     ]
+    }
+   ],
+   "elapsed_s": 16.817,
+   "sha256": {
+    "front.png": "ec7bfd421b0eb3b69edaa538d437580bc0758690fc09312c933491fc0f217710",
+    "front_mm.png": "da99ac2ab2b51c495b72950fbbcf5b1e71b3d08eff4a732922c0269783887ec0",
+    "oblique.png": "ddcb1d930dedb471878d44445633c779682a1fe81202b0d1dbf8366a8d318c8e",
+    "oblique_mm.png": "e82727d1d73ea0e1424cb5718c3e2b0c32a6922b24596fa189aee4540006a821",
+    "obs.json": "d3d301c048edc23ec8873a06e94ab6560591d668fb04373da8fd5abd5edb4bc9",
+    "top.png": "3071fe2e07076a7cc1dc449210481ebb9fffa38ceeadd15dfa7289ca245e4a69",
+    "top_mm.png": "9a74ff37bea20a2638f905d8bcb32931bda0558e2fc7f467fb8bc2cceed95066"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       0.022,
+       0.08,
+       0.285,
+       90,
+       1
+      ]
+     ],
+     [
+      35,
+      [
+       -0.005,
+       0.254,
+       0.28,
+       90,
+       1
+      ]
+     ],
+     [
+      24,
+      [
+       -0.005,
+       0.254,
+       0.138,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Carry the BBQ bottle to the basket and lower it inside",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 210,
+   "arms": [
+    {
+     "xyz": [
+      -0.00495,
+      0.25418,
+      0.13806
+     ],
+     "gap": 0.03633,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0004
+     ],
+     "fingers_point": [
+      -0.0002,
+      -0.0004,
+      -1.0
+     ],
+     "joints": [
+      0.18915,
+      0.55518,
+      0.23323,
+      -1.83174,
+      -0.17541,
+      2.36657,
+      1.30051
+     ]
+    }
+   ],
+   "elapsed_s": 21.819,
+   "sha256": {
+    "front.png": "6207b433b4910b0029b7ef7546bf16369e2461575df5860ed941e6788a6f6aff",
+    "front_mm.png": "974f312693e9bc3693bca5a78eb44bc913f58304dd796b0ead8b6ba0dba03941",
+    "oblique.png": "8b67a1522ee2d19f29b163108b52931ede5e6516f052d6c1a559ac17e48b7635",
+    "oblique_mm.png": "c187f5a31e28c5348389b6c0325ca49beab3b2b4d6669ee2c2f39bd528471994",
+    "obs.json": "3fe79773b837150717f89af627482a99b1c031f667fd7675b6de2c06689ea5e4",
+    "top.png": "9e58770e5aabb67876d8062f932541f9305c50ad7c0d1b264e8cd468910d6378",
+    "top_mm.png": "6cabd2e164508e5263d9c1e83e587c86b433b253540728500e19049924af634c"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      19,
+      [
+       -0.005,
+       0.254,
+       0.135,
+       90,
+       -1
+      ]
+     ],
+     [
+      25,
+      [
+       -0.005,
+       0.254,
+       0.28,
+       90,
+       -1
+      ]
+     ],
+     [
+      42,
+      [
+       -0.143,
+       0.0,
+       0.26,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Release upright and move away from basket",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 296,
+   "arms": [
+    {
+     "xyz": [
+      -0.14263,
+      -8e-05,
+      0.26031
+     ],
+     "gap": 0.0799,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0014,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.0021,
+      -0.16833,
+      -0.00233,
+      -2.4686,
+      -0.0002,
+      2.29885,
+      0.78557
+     ]
+    }
+   ],
+   "elapsed_s": 27.209,
+   "sha256": {
+    "front.png": "026ddeaa0e48f4fe2790622bde0eef9d3eb894054cc26950c9242b40ebc7ff4e",
+    "front_mm.png": "54a5b4e8b4d4c2abfa0e29be7e694e19f7989164a405318d0144c36985cf5416",
+    "oblique.png": "51694388dda337146eb8e9c69c3a905e5c6f00ae74e996c67ca23d4075cae1e5",
+    "oblique_mm.png": "380fadaf5358e01cd407056f52a53018a4ef5fd04242fd36d2616a2b9435d672",
+    "obs.json": "816af5fe6a0b37aac460d341450914e564c0e53e27321e59f7db52fe24233d38",
+    "top.png": "270be627dd3918b28a79e57470714410df6c4f039ee28a88c30405f2de9d840e",
+    "top_mm.png": "a50280666675ecb9d9af8986a0020b2f8aff645aa7ebf42f5792ecf028c20335"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Orange cap visible above upright BBQ sauce inside basket",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 296,
+   "arms": [
+    {
+     "xyz": [
+      -0.14263,
+      -8e-05,
+      0.26031
+     ],
+     "gap": 0.0799,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0014,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.0021,
+      -0.16833,
+      -0.00233,
+      -2.4686,
+      -0.0002,
+      2.29885,
+      0.78557
+     ]
+    }
+   ],
+   "elapsed_s": 31.921,
+   "sha256": {
+    "front.png": "026ddeaa0e48f4fe2790622bde0eef9d3eb894054cc26950c9242b40ebc7ff4e",
+    "front_mm.png": "54a5b4e8b4d4c2abfa0e29be7e694e19f7989164a405318d0144c36985cf5416",
+    "oblique.png": "51694388dda337146eb8e9c69c3a905e5c6f00ae74e996c67ca23d4075cae1e5",
+    "oblique_mm.png": "380fadaf5358e01cd407056f52a53018a4ef5fd04242fd36d2616a2b9435d672",
+    "obs.json": "ef9c3bd192f40aa65421afabd5cfaca56036f8d6a1533d5684ccc3e80406d478",
+    "top.png": "270be627dd3918b28a79e57470714410df6c4f039ee28a88c30405f2de9d840e",
+    "top_mm.png": "a50280666675ecb9d9af8986a0020b2f8aff645aa7ebf42f5792ecf028c20335"
+   }
+  }
+ ],
+ "done": true
+}

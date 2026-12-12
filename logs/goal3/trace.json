@@ -1,0 +1,1022 @@
+{
+ "task": "goal3",
+ "seed": 0,
+ "goal": "open the top drawer and put the bowl inside. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.19827,
+      -0.01197,
+      1.17823
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.082,
+      0.9965,
+      0.0141
+     ],
+     "fingers_point": [
+      -0.0316,
+      0.0168,
+      -0.9994
+     ],
+     "joints": [
+      -0.01948,
+      -0.1505,
+      -0.0109,
+      -2.42441,
+      0.01808,
+      2.24176,
+      0.82603
+     ]
+    }
+   ],
+   "elapsed_s": 0.223,
+   "sha256": {
+    "front.png": "57f2821c3dc79b803ee19d7ae8ace8107eecb39e2f12f4342e48abdeaeb0bd8b",
+    "front_mm.png": "acedf0d0b5ea29de2a6cecbbb77d447df01e2c56538a99e4e7c6b82bb8bea3f5",
+    "oblique.png": "45b86468d3665cb012049a9d8ee59dfad207a0c29f29a279c19f33c94ad5fac6",
+    "oblique_mm.png": "4f8ce9c898c08cdbb8c3af760d2dab9e3053e37278fac42346af00093061d6a1",
+    "obs.json": "6eef9ba117472252f4641cdd3ca984a766b489068545a90338756f2109a264d0",
+    "top.png": "1ecb5099eacd3c56c8322f9bdd2341450d447b92077de210d01fcf23d5aab3ca",
+    "top_mm.png": "376d03acbc77c917ebd8031b07a53a8d22429d66fad6b6e373df929403d2bb11"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      29,
+      [
+       -0.046,
+       0.005,
+       1.187,
+       90,
+       -1,
+       62,
+       0
+      ]
+     ],
+     [
+      22,
+      [
+       0.023,
+       -0.056,
+       1.096,
+       90,
+       -1,
+       89,
+       0
+      ]
+     ]
+    ],
+    "note": "Approach top drawer handle with the gripper horizontal and check the bowl clearance.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 51,
+   "arms": [
+    {
+     "xyz": [
+      0.02888,
+      -0.05013,
+      1.09319
+     ],
+     "gap": 0.07885,
+     "closing_axis": [
+      -0.0043,
+      0.0005,
+      -1.0
+     ],
+     "fingers_point": [
+      -0.028,
+      -0.9996,
+      -0.0004
+     ],
+     "joints": [
+      0.26608,
+      0.98739,
+      -0.03728,
+      -1.32059,
+      -1.36198,
+      1.39048,
+      1.53326
+     ]
+    }
+   ],
+   "elapsed_s": 14.116,
+   "sha256": {
+    "front.png": "9562b3cb162415de250f53bd76941bf76e70a2e4699701d01bfa695ce8542400",
+    "front_mm.png": "dc1fd3b4ae8dbbf2fcadc43292deb57bb8d7b9a10b5f465015a93f4c0f14580d",
+    "oblique.png": "949d0cd8dc6a661f7487dcaf6256e52cbe211702afcb9b6bdb4ccd0c35f72538",
+    "oblique_mm.png": "83b53306c8d0c045cffb0318187ec32bacbd1813b16082889329da3caa7ec78d",
+    "obs.json": "a82b1284e2d3d3d108c4dbe54030df796791098423860feb3cfc205ded0c7fd5",
+    "top.png": "47a5a29ca2f88505f1009a4e5ea8007140e3b530a336b3cb6d222bbcfa7c2523",
+    "top_mm.png": "a5114fdf6313a544a0bac95e01d260f44f0efeec8c9c1989dbe10ac36c7beb1d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       0.022,
+       -0.145,
+       1.09,
+       90,
+       -1,
+       89,
+       0
+      ]
+     ],
+     [
+      15,
+      [
+       0.022,
+       -0.145,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ]
+    ],
+    "note": "The top bar spans z 1.082 to 1.097. Clamp at its midpoint.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 86,
+   "arms": [
+    {
+     "xyz": [
+      0.02264,
+      -0.14463,
+      1.09003
+     ],
+     "gap": 0.01757,
+     "closing_axis": [
+      0.0001,
+      0.0167,
+      -0.9999
+     ],
+     "fingers_point": [
+      -0.0012,
+      -0.9999,
+      -0.0167
+     ],
+     "joints": [
+      0.17647,
+      0.90466,
+      -0.11447,
+      -1.47561,
+      -1.41998,
+      1.5735,
+      1.58814
+     ]
+    }
+   ],
+   "elapsed_s": 19.176,
+   "sha256": {
+    "front.png": "493e40c9fb036357071e45e9799044016a2758ab5e1445db158fb83621a5899e",
+    "front_mm.png": "90f613b78e9fce4a5641cad5c60a0d9773d08db5a1710a7477207b5c2f824011",
+    "oblique.png": "e80d353740e6121b1c3d8988ff6cb9c166c0c7ee3160cda51611c838862e526b",
+    "oblique_mm.png": "06942e07dd02771115176ce7f7e89e8fe822fbbc5ed57b4ddf2c9f57f1f3d40a",
+    "obs.json": "3b7d2082a7e3e54faa70f5733cf068805bab8b5ac74e8be529edfa808586e093",
+    "top.png": "631cfb84ca1d761cf879944b0d92fa8dd2bae24fe7cfba5cd6a6be6588295513",
+    "top_mm.png": "38bd752a67738dae63b836dc509ca3f9d192bbcfcc4920d2ee1511242515c0d8"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      9,
+      [
+       0.022,
+       -0.126,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.022,
+       -0.10699999999999998,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.022,
+       -0.088,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.022,
+       -0.06899999999999999,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.022,
+       -0.04999999999999999,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.022,
+       -0.031,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.022,
+       -0.011999999999999983,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.022,
+       0.007000000000000006,
+       1.09,
+       90,
+       1,
+       89,
+       0
+      ]
+     ]
+    ],
+    "note": "An 18 mm gap indicates contact. Pull the drawer outward to expose its interior.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 158,
+   "arms": [
+    {
+     "xyz": [
+      0.02248,
+      0.00702,
+      1.09019
+     ],
+     "gap": 0.01756,
+     "closing_axis": [
+      -0.0005,
+      0.0154,
+      -0.9999
+     ],
+     "fingers_point": [
+      -0.0014,
+      -0.9999,
+      -0.0154
+     ],
+     "joints": [
+      0.32642,
+      1.00173,
+      0.0006,
+      -1.29222,
+      -1.33796,
+      1.33696,
+      1.53864
+     ]
+    }
+   ],
+   "elapsed_s": 24.096,
+   "sha256": {
+    "front.png": "77ef78d794bd4d391d65d56d80dc81de73a67583ba0103acac8adc4c2895e625",
+    "front_mm.png": "dca2d41f98a65b0e1fa65cdeb266a8cbfeb15710c17fd060a8c57dfe5a674bce",
+    "oblique.png": "43b0999ea8f56a7ce18f3fb27b85752072dfb8051026df8a510fa8647d31e6d4",
+    "oblique_mm.png": "729cc3651d36f43a2519c42b70469bf3985eef7a94d3182c683e075cdeccd61f",
+    "obs.json": "667f32187ae52dc62d12501233aaaa98cd03f3b2e04cf4dc08ab14969c2713ca",
+    "top.png": "ecdf931e641aac18ad28fcf1e76c160b8120e612c0cf7ded4b6caf02e58d153d",
+    "top_mm.png": "3f7b1049642fb7dab8e7383fff01cc73f63dea05ed8543f31300630d8aa40e86"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.022,
+       0.007,
+       1.09,
+       90,
+       -1,
+       89,
+       0
+      ]
+     ],
+     [
+      21,
+      [
+       0.02,
+       0.125,
+       1.11,
+       90,
+       -1,
+       89,
+       0
+      ]
+     ],
+     [
+      32,
+      [
+       -0.092,
+       0.15,
+       1.16,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Drawer is visibly extended. Release the handle and rotate to a vertical approach.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 225,
+   "arms": [
+    {
+     "xyz": [
+      -0.06021,
+      0.16227,
+      1.18108
+     ],
+     "gap": 0.0794,
+     "closing_axis": [
+      0.0012,
+      1.0,
+      0.0047
+     ],
+     "fingers_point": [
+      0.0189,
+      0.0047,
+      -0.9998
+     ],
+     "joints": [
+      0.15862,
+      0.27148,
+      0.11356,
+      -1.89113,
+      -0.03761,
+      2.18064,
+      1.07615
+     ]
+    }
+   ],
+   "elapsed_s": 33.591,
+   "sha256": {
+    "front.png": "fd17971599b61b5475b78f0cee8cbc59e1e25e6af74dc60474075ae9c91d8852",
+    "front_mm.png": "40982d96e04cab0ac6d81a8fb9be8ca90c53ce951fba43a2b7820335779c392b",
+    "oblique.png": "f4dec1921e08ffd16ab310d90e808b1b33e173f308279ff87504b847ab30e5fd",
+    "oblique_mm.png": "79c902a211496b7cfd3e6b021054ca0710d40420606aa9a02e83a5e22c4bca52",
+    "obs.json": "d5e46ccf457933088be7e258293b54d43d21726410716bf4245c0311d061606e",
+    "top.png": "769341deffe8f7ceea2c4164c67e86e123a16928cab7a4ddfb926fa40bc08c15",
+    "top_mm.png": "954f1c5d73b00d335e499509a09a10fa95673bbdb94074da5ead2181690b543f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       -0.081,
+       0.064,
+       1.105,
+       90,
+       -1
+      ]
+     ],
+     [
+      25,
+      [
+       -0.081,
+       0.064,
+       0.971,
+       90,
+       -1
+      ]
+     ],
+     [
+      16,
+      [
+       -0.081,
+       0.064,
+       0.937,
+       90,
+       -1
+      ]
+     ],
+     [
+      14,
+      [
+       -0.081,
+       0.064,
+       0.937,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Drawer floor is at 1.063 m. Pinch the exposed near rim of the bowl.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 300,
+   "arms": [
+    {
+     "xyz": [
+      -0.0739,
+      0.07202,
+      1.09005
+     ],
+     "gap": 0.00261,
+     "closing_axis": [
+      0.0457,
+      0.9989,
+      -0.0142
+     ],
+     "fingers_point": [
+      0.0063,
+      -0.0145,
+      -0.9999
+     ],
+     "joints": [
+      0.04921,
+      0.32744,
+      0.07799,
+      -2.0648,
+      -0.05926,
+      2.39494,
+      0.99795
+     ]
+    }
+   ],
+   "elapsed_s": 41.757,
+   "sha256": {
+    "front.png": "45e07057d1f19db606222204615345a961a88f742e662512a557d7e8343ff966",
+    "front_mm.png": "c2b585636788dc14fe11638d911b2d104ae7be7e3f99109b557c9e4e732074ea",
+    "oblique.png": "fb5661065c97cc02bcccfc3b1c3dc6b455a0b51d22cc1c15c25854694d261813",
+    "oblique_mm.png": "4eaf7020ea2bdcdd0de70af4c31849bfe78ab9f07f2e375e03ac740bc88f9dde",
+    "obs.json": "587514e2d3604e216332af2e5089c86660ec37d8991f99c01b69fc8ca8138857",
+    "top.png": "6cabfd9fa91a83b5a9a34554cc0428da6abeb4e26b293ed131727bdebbcd6c4e",
+    "top_mm.png": "047260c91e42675615781b5a602d3184919cd90222f542e42de2473d085f77d0"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       -0.09,
+       0.122,
+       1.116,
+       90,
+       -1,
+       26,
+       0
+      ]
+     ],
+     [
+      19,
+      [
+       -0.084,
+       0.088,
+       1.003,
+       90,
+       -1,
+       26,
+       0
+      ]
+     ],
+     [
+      19,
+      [
+       -0.081,
+       0.066,
+       0.937,
+       90,
+       -1,
+       26,
+       0
+      ]
+     ]
+    ],
+    "note": "The housing stopped above the drawer edge. Incline the wrist to keep it clear.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 358,
+   "arms": [
+    {
+     "xyz": [
+      -0.08115,
+      0.06601,
+      0.93697
+     ],
+     "gap": 0.07937,
+     "closing_axis": [
+      0.0002,
+      0.8988,
+      -0.4384
+     ],
+     "fingers_point": [
+      0.0002,
+      -0.4384,
+      -0.8988
+     ],
+     "joints": [
+      0.1713,
+      0.68004,
+      0.02243,
+      -1.94094,
+      -0.71049,
+      2.39425,
+      1.55982
+     ]
+    }
+   ],
+   "elapsed_s": 49.931,
+   "sha256": {
+    "front.png": "981f52fb1a1a5bea787415b69a1a00a59450f0f1039168d742557402743ac272",
+    "front_mm.png": "46009c7395f7c565e9986937d61bfe42a675139907f3b50c2f5468ef456b900e",
+    "oblique.png": "868279c4403f054e515b549710d4a42fbd884866f1c4b4404662d5b0c5c918e2",
+    "oblique_mm.png": "ab34f0f38fef58a650084567d52f0c8441e72fcd685c28cf7ab3560a21350d32",
+    "obs.json": "5be79e1fad0a76c1f6da6f06e3b5b8e3ef422be27b98ed22db580022621d6526",
+    "top.png": "1d9a450fea57ce68df3a9df5ccea2bfd57e2ce5e547836ef4f752550a7e47877",
+    "top_mm.png": "7aeaf8d3c56ec15da50190de14209bfe2e2a799f883431272bd698f27a8b605e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       -0.081,
+       0.066,
+       0.937,
+       90,
+       1,
+       26,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.081,
+       0.093,
+       0.961,
+       90,
+       1,
+       26,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.081,
+       0.135,
+       1.012,
+       90,
+       1,
+       26,
+       0
+      ]
+     ]
+    ],
+    "note": "Pads at rim height. Clamp and raise while drawing the bowl clear of the drawer.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 402,
+   "arms": [
+    {
+     "xyz": [
+      -0.08024,
+      0.13571,
+      1.01238
+     ],
+     "gap": 0.00352,
+     "closing_axis": [
+      0.0001,
+      0.8979,
+      -0.4402
+     ],
+     "fingers_point": [
+      -0.0028,
+      -0.4402,
+      -0.8979
+     ],
+     "joints": [
+      0.2058,
+      0.56646,
+      0.13002,
+      -1.89727,
+      -0.63194,
+      2.19592,
+      1.553
+     ]
+    }
+   ],
+   "elapsed_s": 55.329,
+   "sha256": {
+    "front.png": "32f68de7931c0ab9f45197060c384ac0dff5f16d6138edfeb4a7cd38b953ae4b",
+    "front_mm.png": "8d35b03f414aeaf73dabeddec51cbea8d349fb442cb9e02c80ef83547f88fe71",
+    "oblique.png": "2375ef3cc9470b4cfbb3d82007e301ad20422a113b4eb4f6021ee58379793b89",
+    "oblique_mm.png": "59aa586afbfa56c8df13ecf795782fc03a472011d4e69af7187b218ddaa5183f",
+    "obs.json": "63991345afc097d4723225c3f87568646d99f0d7bc3696042d5e7a31cbab2d41",
+    "top.png": "9e8c4af8e505d52e804c93be76ae7efe18b021858d64836bf3a3459bb1c9a01f",
+    "top_mm.png": "b43beb3fbecf2214b6e32b5d87ba2f65d5197b4ec246344459407df6062f5995"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      13,
+      [
+       -0.081,
+       0.131,
+       1.07,
+       90,
+       1,
+       19,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.08,
+       0.127,
+       1.142,
+       90,
+       1,
+       16,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.06,
+       0.114,
+       1.216,
+       90,
+       1,
+       14,
+       0
+      ]
+     ]
+    ],
+    "note": "Bowl has followed the grasp. Lift above the front panel and reduce inclination.",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 443,
+   "arms": [
+    {
+     "xyz": [
+      -0.05807,
+      0.11471,
+      1.21764
+     ],
+     "gap": 0.00352,
+     "closing_axis": [
+      -0.001,
+      0.9698,
+      -0.2439
+     ],
+     "fingers_point": [
+      -0.0084,
+      -0.2439,
+      -0.9698
+     ],
+     "joints": [
+      0.10531,
+      0.26104,
+      0.16117,
+      -1.79662,
+      -0.3005,
+      1.96401,
+      1.17706
+     ]
+    }
+   ],
+   "elapsed_s": 62.37,
+   "sha256": {
+    "front.png": "4174e620ab7dda271ae33a6c4eb5bead06aeadd7b7ee8d434680ba931f16eeb5",
+    "front_mm.png": "53df8e7020818c0b632d8f8cea7347758460f53292b8141c93c0254fe3defd08",
+    "oblique.png": "bf4b088dc5a6c3111df9adc1baf27b2a252dde703c72c539712f0eaf693963fd",
+    "oblique_mm.png": "84eb77715bcdefd5998c97927b7dace1a7181b20dbfaba571ecd0380e523f399",
+    "obs.json": "94cb3697175962ac8f9d91fa07e5242f69aa1d9ceadc649faa1986c2921bcd97",
+    "top.png": "3ba5d094e7bbc5cd221829aca5e03f301ac1059d02f7f6d8f014960f783f7777",
+    "top_mm.png": "3e1373876e05332c1121f433a2e20b9eb4f1ca62306af0d02494fa1e3c29b9ca"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      11,
+      [
+       -0.032,
+       0.078,
+       1.218,
+       90,
+       1,
+       14,
+       0
+      ]
+     ],
+     [
+      11,
+      [
+       -0.004,
+       0.033,
+       1.218,
+       90,
+       1,
+       14,
+       0
+      ]
+     ],
+     [
+      11,
+      [
+       0.017,
+       -0.012,
+       1.217,
+       90,
+       1,
+       14,
+       0
+      ]
+     ],
+     [
+      12,
+      [
+       0.019,
+       -0.047,
+       1.209,
+       90,
+       1,
+       14,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       0.019,
+       -0.047,
+       1.155,
+       90,
+       1,
+       14,
+       0
+      ]
+     ]
+    ],
+    "note": "The bowl looks level. Center it above the open drawer and lower toward the floor.",
+    "seq": 8
+   },
+   "frame": "f09",
+   "step": 502,
+   "arms": [
+    {
+     "xyz": [
+      0.018,
+      -0.04708,
+      1.15416
+     ],
+     "gap": 0.00353,
+     "closing_axis": [
+      0.0004,
+      0.9703,
+      -0.242
+     ],
+     "fingers_point": [
+      0.004,
+      -0.242,
+      -0.9703
+     ],
+     "joints": [
+      0.02033,
+      0.48461,
+      -0.04285,
+      -1.64203,
+      -0.26372,
+      2.1189,
+      0.90715
+     ]
+    }
+   ],
+   "elapsed_s": 70.342,
+   "sha256": {
+    "front.png": "632dbd4254b243df79f476e302c35fb40e47c13bf00bcada691dd78fa83e42f7",
+    "front_mm.png": "c6bbd37ece01de3f8b93fb7d847bdceefa608d94bc9f6e7b3e75627d012fdd02",
+    "oblique.png": "acd49a99681431b4c608cacf6da2695aaa4f3b7e5702bbd282698515c1b5164b",
+    "oblique_mm.png": "1ddfb1f7bf441efb0a76d802d7b2631e527db1769f8a2aeff3e67c879cd46d52",
+    "obs.json": "df4e2437492be0c9ce119f68074d8d30efdedc793ae980a95e4e27ca93c7795d",
+    "top.png": "6c3ceb64d3d63ea7e9550c26f613a081731765b75244f07f585c7eed39996243",
+    "top_mm.png": "00232abd0f50a720b458ef148299b1ede611117ccfccb9331d59e3c5137581ec"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       0.019,
+       -0.045,
+       1.128,
+       90,
+       1,
+       13,
+       0
+      ]
+     ],
+     [
+      12,
+      [
+       0.019,
+       -0.045,
+       1.121,
+       90,
+       -1,
+       13,
+       0
+      ]
+     ],
+     [
+      19,
+      [
+       0.019,
+       -0.045,
+       1.237,
+       90,
+       -1,
+       13,
+       0
+      ]
+     ],
+     [
+      23,
+      [
+       -0.065,
+       0.14,
+       1.214,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Bowl is centered over the opening. Release just above the floor to clear the drawer front and retract.",
+    "seq": 9
+   },
+   "frame": "f10",
+   "step": 571,
+   "arms": [
+    {
+     "xyz": [
+      -0.06792,
+      0.1397,
+      1.21132
+     ],
+     "gap": 0.07958,
+     "closing_axis": [
+      0.0013,
+      1.0,
+      0.0017
+     ],
+     "fingers_point": [
+      0.0121,
+      0.0017,
+      -0.9999
+     ],
+     "joints": [
+      0.07381,
+      0.208,
+      0.16837,
+      -1.89767,
+      -0.04181,
+      2.11452,
+      1.04696
+     ]
+    }
+   ],
+   "elapsed_s": 77.015,
+   "sha256": {
+    "front.png": "57d675019fc6c0c165753eb2f99fac26d54bf56f8db78f047a524d9bae4c7226",
+    "front_mm.png": "4d65375db0dd3e813884e74f72616260e43a374c44de4605430fe95828197d0a",
+    "oblique.png": "114af90436951cac7de8240cddddc2b5f2d6b41ad2c5950c2e5c0a47addedc96",
+    "oblique_mm.png": "9bf4046a2895fb3260c04526fb81ee80c01582892c0e9bb2bffdc4f150272300",
+    "obs.json": "9248aa21389b0d6c547a72b8bcb6dfd3675f94801c396e856818b5817f615c2c",
+    "top.png": "6eef67fa30e750a94c15db48aaed08e9ce8295be437b623624d26ed771ae4895",
+    "top_mm.png": "6e2add603d0d5a24ae078edd8446c4935d908684744d2c9982a3efb39d5d2cd9"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Bowl upright inside the open top drawer. Gripper withdrawn.",
+    "seq": 10
+   },
+   "frame": "f11",
+   "step": 571,
+   "arms": [
+    {
+     "xyz": [
+      -0.06792,
+      0.1397,
+      1.21132
+     ],
+     "gap": 0.07958,
+     "closing_axis": [
+      0.0013,
+      1.0,
+      0.0017
+     ],
+     "fingers_point": [
+      0.0121,
+      0.0017,
+      -0.9999
+     ],
+     "joints": [
+      0.07381,
+      0.208,
+      0.16837,
+      -1.89767,
+      -0.04181,
+      2.11452,
+      1.04696
+     ]
+    }
+   ],
+   "elapsed_s": 80.443,
+   "sha256": {
+    "front.png": "57d675019fc6c0c165753eb2f99fac26d54bf56f8db78f047a524d9bae4c7226",
+    "front_mm.png": "4d65375db0dd3e813884e74f72616260e43a374c44de4605430fe95828197d0a",
+    "oblique.png": "114af90436951cac7de8240cddddc2b5f2d6b41ad2c5950c2e5c0a47addedc96",
+    "oblique_mm.png": "9bf4046a2895fb3260c04526fb81ee80c01582892c0e9bb2bffdc4f150272300",
+    "obs.json": "dd216ae051d71709a1eb7f6378ea2c635e244154c512969bd164b7fdb4992391",
+    "top.png": "6eef67fa30e750a94c15db48aaed08e9ce8295be437b623624d26ed771ae4895",
+    "top_mm.png": "6e2add603d0d5a24ae078edd8446c4935d908684744d2c9982a3efb39d5d2cd9"
+   }
+  }
+ ],
+ "done": true
+}

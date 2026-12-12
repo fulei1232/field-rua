@@ -1,0 +1,704 @@
+{
+ "task": "TwoArmLift",
+ "seed": 1916,
+ "goal": "Use both arms to lift the pot by its handles. Keep it level, with its bottom over 10 cm above the table. Hold it there.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.0,
+      -0.10277,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -1.0,
+      -0.0005,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.0,
+      0.1269,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    },
+    {
+     "xyz": [
+      -0.0,
+      0.10277,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      1.0,
+      0.0005,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0,
+      -0.1269,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.193,
+   "sha256": {
+    "front.png": "e17bd5ee343f5ad54ecdf9fe04014e123cee923cfb2a80d9ee0e2ffd61e8e754",
+    "front_mm.png": "39a72ac94fe6c1735936688f09e1920999adb7f544d838b3199fcbce575c03c6",
+    "oblique.png": "f86052d533461b594d1fe88cdf468966bf4723d0e63629ab3b750f8954c867be",
+    "oblique_mm.png": "b0d103f5ff37133e54f33c0d420299fa78d803d23009dfc9e5e8bba9726fc58d",
+    "obs.json": "d3a45d5c1792fbc3ca8bb03d74d93fecbd3810e7ec980cdb7b57a11a82e0a26b",
+    "top.png": "1cacebe63e6e25259c6dc8c6275a880a5f869dee615d84dd6bc1c6d9ca816307",
+    "top_mm.png": "d703228c17e97cca882d8a6af579d8ee3192dfce85e7dec6dc44d09707412ef6"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       0.115,
+       -0.125,
+       1.08,
+       137,
+       -1
+      ],
+      [
+       -0.115,
+       0.125,
+       1.08,
+       -43,
+       -1
+      ]
+     ]
+    ],
+    "note": "The pot is diagonal. Turn the closing axes across the outer handle bars and separate the arms.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 26,
+   "arms": [
+    {
+     "xyz": [
+      0.11502,
+      -0.1251,
+      1.07993
+     ],
+     "gap": 0.07887,
+     "closing_axis": [
+      -0.7313,
+      0.6821,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.03952,
+      0.00374,
+      -0.21887,
+      -2.56262,
+      0.00157,
+      2.56647,
+      1.27679
+     ]
+    },
+    {
+     "xyz": [
+      -0.11502,
+      0.1251,
+      1.07993
+     ],
+     "gap": 0.07887,
+     "closing_axis": [
+      0.7313,
+      -0.6821,
+      0.0001
+     ],
+     "fingers_point": [
+      -0.0,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.03952,
+      0.00374,
+      -0.21887,
+      -2.56262,
+      0.00157,
+      2.56647,
+      1.27679
+     ]
+    }
+   ],
+   "elapsed_s": 15.25,
+   "sha256": {
+    "front.png": "05c216fd3a71c4dbd7dc62e81738b15cd5c75ea9ffedadd75b1bf0e87ace6527",
+    "front_mm.png": "d4a6099775275ed2551cc25264ca0e1a60b82f0c933f0f7fb93d89ddef6f81a3",
+    "oblique.png": "f2ea677d8e11057032c3e741bc9a71af386b683ea88de296a61a90804834fd38",
+    "oblique_mm.png": "165d5d5744d2194bee33eab6149eff83207d716562b8a80b4f52ab697acd3bfa",
+    "obs.json": "b9a6ad20ba5d385a8bae25d0c4171e89194de94e676af09b930b642d5f7cde87",
+    "top.png": "f7cd3c640ba29b1e1cf487dc4f876abc31ee154af53a35508391975795260444",
+    "top_mm.png": "a6722e28b1265c2e6b4c03c744c761c00c9bd4d87c4257148c335eb540829f69"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       0.1413,
+       -0.1077,
+       0.977,
+       137,
+       -1
+      ],
+      [
+       -0.092,
+       0.111,
+       0.977,
+       -43,
+       -1
+      ]
+     ],
+     [
+      17,
+      [
+       0.1413,
+       -0.1077,
+       0.928,
+       137,
+       -1
+      ],
+      [
+       -0.092,
+       0.111,
+       0.928,
+       -43,
+       -1
+      ]
+     ]
+    ],
+    "note": "The two outer bars are aligned at about 137 degrees. Lower both open grippers to straddle the bars.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 63,
+   "arms": [
+    {
+     "xyz": [
+      0.14158,
+      -0.10948,
+      0.92702
+     ],
+     "gap": 0.07978,
+     "closing_axis": [
+      -0.7321,
+      0.6812,
+      0.0025
+     ],
+     "fingers_point": [
+      0.0006,
+      0.0043,
+      -1.0
+     ],
+     "joints": [
+      -0.10614,
+      0.48963,
+      -0.14438,
+      -2.4325,
+      0.30359,
+      2.91189,
+      1.0057
+     ]
+    },
+    {
+     "xyz": [
+      -0.09242,
+      0.11244,
+      0.92722
+     ],
+     "gap": 0.07978,
+     "closing_axis": [
+      0.7321,
+      -0.6812,
+      0.0024
+     ],
+     "fingers_point": [
+      -0.0001,
+      -0.0036,
+      -1.0
+     ],
+     "joints": [
+      -0.05653,
+      0.46413,
+      -0.10203,
+      -2.48477,
+      0.23775,
+      2.94494,
+      1.15429
+     ]
+    }
+   ],
+   "elapsed_s": 33.561,
+   "sha256": {
+    "front.png": "44ce7a48ac20f419ce04ed84107d43b2f384cf3bba114b06d76b79bea705fa58",
+    "front_mm.png": "1bf4aea4674f16422a516e21f8bd560adceb723417b00f174d01d811ae24b5de",
+    "oblique.png": "18ed2a7a631d2129000057dd316d84b1e0a017c6d06d418174b2456e01ecdfc9",
+    "oblique_mm.png": "c674ebd2ff22b73cc1b82a5a6956fc0cdb307b3ef2866ea393e7af807cfc7926",
+    "obs.json": "d791af329401bbffccb373fb14376928ae5f57ab3bc071aec50738aa0d4a2582",
+    "top.png": "d2fbd4340b46299a536e499fc84e84b7378e6d67e7a55c489f44af134da17cb3",
+    "top_mm.png": "5fb372555341e2d551964512e635624edcaeabd4633640e4f09e9ce65c29b9fe"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       0.1413,
+       -0.1077,
+       0.928,
+       137,
+       1
+      ],
+      [
+       -0.092,
+       0.111,
+       0.928,
+       -43,
+       1
+      ]
+     ]
+    ],
+    "note": "Both bars sit between the pads. Close the two grippers simultaneously.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 81,
+   "arms": [
+    {
+     "xyz": [
+      0.14122,
+      -0.10725,
+      0.92823
+     ],
+     "gap": 0.02083,
+     "closing_axis": [
+      -0.731,
+      0.6824,
+      -0.0004
+     ],
+     "fingers_point": [
+      -0.0003,
+      -0.0009,
+      -1.0
+     ],
+     "joints": [
+      -0.10622,
+      0.48866,
+      -0.14548,
+      -2.4251,
+      0.28743,
+      2.89883,
+      1.02259
+     ]
+    },
+    {
+     "xyz": [
+      -0.09219,
+      0.11093,
+      0.92817
+     ],
+     "gap": 0.02083,
+     "closing_axis": [
+      0.731,
+      -0.6824,
+      -0.0005
+     ],
+     "fingers_point": [
+      0.0001,
+      0.0009,
+      -1.0
+     ],
+     "joints": [
+      -0.05462,
+      0.4631,
+      -0.10467,
+      -2.47913,
+      0.22821,
+      2.9339,
+      1.16512
+     ]
+    }
+   ],
+   "elapsed_s": 40.184,
+   "sha256": {
+    "front.png": "acaa87a86c3073fa96b593e974141ab8f8f2955647759ca58df514526251c92b",
+    "front_mm.png": "1fa9d394f2ed3a7aaf63a49eedc3a4ac8a340ffbf83e755b5472ee3ddbc59245",
+    "oblique.png": "913b7acbb82caed4baf7da7249eaebaed863c253e6e5e2ee46dc3d95462e8147",
+    "oblique_mm.png": "699b71155abde4bbd512a83280827520902bd99bf854224a4db5c9e8f6ad8fde",
+    "obs.json": "a10e4bf63c8fc83dcfc377fe3b22ed1b74da7975ee976f9cfb91e958c5dbd9ac",
+    "top.png": "eec605174c41b91ca08cfa59ce901e4433320875822453741f8ee1f36dd72135",
+    "top_mm.png": "690a253dd13334fdec7d01434db62e7f0749a0351646e73baee5581e224954bd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      8,
+      [
+       0.1413,
+       -0.1077,
+       0.952,
+       137,
+       1
+      ],
+      [
+       -0.092,
+       0.111,
+       0.952,
+       -43,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0.1413,
+       -0.1077,
+       0.982,
+       137,
+       1
+      ],
+      [
+       -0.092,
+       0.111,
+       0.982,
+       -43,
+       1
+      ]
+     ],
+     [
+      9,
+      [
+       0.1413,
+       -0.1077,
+       1.012,
+       137,
+       1
+      ],
+      [
+       -0.092,
+       0.111,
+       1.012,
+       -43,
+       1
+      ]
+     ]
+    ],
+    "note": "Both gaps read 20.8 mm. Lift in small equal increments and check the rim.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 106,
+   "arms": [
+    {
+     "xyz": [
+      0.14068,
+      -0.10846,
+      1.01088
+     ],
+     "gap": 0.02084,
+     "closing_axis": [
+      -0.7306,
+      0.6828,
+      -0.002
+     ],
+     "fingers_point": [
+      0.0007,
+      -0.0021,
+      -1.0
+     ],
+     "joints": [
+      -0.06061,
+      0.24537,
+      -0.2221,
+      -2.486,
+      0.12827,
+      2.72065,
+      1.14387
+     ]
+    },
+    {
+     "xyz": [
+      -0.09165,
+      0.11186,
+      1.01086
+     ],
+     "gap": 0.02084,
+     "closing_axis": [
+      0.7307,
+      -0.6827,
+      -0.0018
+     ],
+     "fingers_point": [
+      -0.0005,
+      0.0021,
+      -1.0
+     ],
+     "joints": [
+      -0.02291,
+      0.21092,
+      -0.16445,
+      -2.53813,
+      0.0861,
+      2.74296,
+      1.27407
+     ]
+    }
+   ],
+   "elapsed_s": 44.86,
+   "sha256": {
+    "front.png": "1cffb4d32d97821d0e6d7c37ed2a2b49f948c4e753e590ef89e75499ff2583ad",
+    "front_mm.png": "cf4408191242e73d27404fe52f90d88b17b69aec5039c95246f9331bf0e71a52",
+    "oblique.png": "2c00f90bc38027eb969497da8227c2f228e0a00990f63f47075a2b6415c7fb43",
+    "oblique_mm.png": "fc19721540004f1370b60af1b836786568c3af0aca83a5f61a2d3b58bd0fdde2",
+    "obs.json": "99e4ece9ae079fde15dd78e25688be4738b26669893f365e71745d8e759da984",
+    "top.png": "92e4526c83acd02bcdade941dcb2965fb885ae44cb8933824eac0448dc0a1585",
+    "top_mm.png": "562140ec48f41014d200619ae2227f3044809af3f1cd63779a9c85083b298c18"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      9,
+      [
+       0.1413,
+       -0.1077,
+       1.041,
+       137,
+       1
+      ],
+      [
+       -0.092,
+       0.111,
+       1.041,
+       -43,
+       1
+      ]
+     ],
+     [
+      9,
+      [
+       0.1413,
+       -0.1077,
+       1.077,
+       137,
+       1
+      ],
+      [
+       -0.092,
+       0.111,
+       1.077,
+       -43,
+       1
+      ]
+     ],
+     [
+      24,
+      [
+       0.1413,
+       -0.1077,
+       1.09,
+       137,
+       1
+      ],
+      [
+       -0.092,
+       0.111,
+       1.09,
+       -43,
+       1
+      ]
+     ]
+    ],
+    "note": "Both handles rose together by 83 mm. Continue upward and hold both hands level.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 148,
+   "arms": [
+    {
+     "xyz": [
+      0.14094,
+      -0.10875,
+      1.08848
+     ],
+     "gap": 0.02083,
+     "closing_axis": [
+      -0.7308,
+      0.6825,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0001,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.06257,
+      0.04166,
+      -0.23877,
+      -2.48405,
+      0.0173,
+      2.52471,
+      1.22188
+     ]
+    },
+    {
+     "xyz": [
+      -0.09178,
+      0.11208,
+      1.08851
+     ],
+     "gap": 0.02083,
+     "closing_axis": [
+      0.7309,
+      -0.6825,
+      0.0002
+     ],
+     "fingers_point": [
+      0.0001,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.04231,
+      0.00131,
+      -0.15978,
+      -2.53525,
+      0.00057,
+      2.53677,
+      1.33447
+     ]
+    }
+   ],
+   "elapsed_s": 51.577,
+   "sha256": {
+    "front.png": "5afa78671c56327b80665d2b47b0ad75e46df75c8acee54c0a0362e92bd02c89",
+    "front_mm.png": "92e66162135aaed1faa0fb09d85cbba112ab301f57ed0b60ff24ca4666175bbe",
+    "oblique.png": "5fb7db923d71512109b3a3da1273098a37ce4f6e8eff5767535a50660e02efe1",
+    "oblique_mm.png": "7230b4827bbd43af05ae72ab65caafcc3e6191fccac67dba0500a45b207a033c",
+    "obs.json": "560fbcecf1993b3239cce5be23f08583141077786e746332b30d185dcb71b589",
+    "top.png": "c93e963dd4d9d7e64fcfcbeba02068eb81583f5c3f14a4cc363fddaa0b857c3c",
+    "top_mm.png": "d9624b6e1753fb98b8234ef32df704a294482c06041bfa65d72a3a1dbd8a46f2"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Both handles remain grasped and level. Depth shows a rise of roughly 16 cm from the tabletop.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 148,
+   "arms": [
+    {
+     "xyz": [
+      0.14094,
+      -0.10875,
+      1.08848
+     ],
+     "gap": 0.02083,
+     "closing_axis": [
+      -0.7308,
+      0.6825,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0001,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.06257,
+      0.04166,
+      -0.23877,
+      -2.48405,
+      0.0173,
+      2.52471,
+      1.22188
+     ]
+    },
+    {
+     "xyz": [
+      -0.09178,
+      0.11208,
+      1.08851
+     ],
+     "gap": 0.02083,
+     "closing_axis": [
+      0.7309,
+      -0.6825,
+      0.0002
+     ],
+     "fingers_point": [
+      0.0001,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.04231,
+      0.00131,
+      -0.15978,
+      -2.53525,
+      0.00057,
+      2.53677,
+      1.33447
+     ]
+    }
+   ],
+   "elapsed_s": 55.76,
+   "sha256": {
+    "front.png": "5afa78671c56327b80665d2b47b0ad75e46df75c8acee54c0a0362e92bd02c89",
+    "front_mm.png": "92e66162135aaed1faa0fb09d85cbba112ab301f57ed0b60ff24ca4666175bbe",
+    "oblique.png": "5fb7db923d71512109b3a3da1273098a37ce4f6e8eff5767535a50660e02efe1",
+    "oblique_mm.png": "7230b4827bbd43af05ae72ab65caafcc3e6191fccac67dba0500a45b207a033c",
+    "obs.json": "e676f2345263cf9a9b432bbbb5876564c01457f849f7d92b1fd5020de9b673e0",
+    "top.png": "c93e963dd4d9d7e64fcfcbeba02068eb81583f5c3f14a4cc363fddaa0b857c3c",
+    "top_mm.png": "d9624b6e1753fb98b8234ef32df704a294482c06041bfa65d72a3a1dbd8a46f2"
+   }
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,18 @@
+# Tested interpreter for simulations: CPython 3.10, Linux x86-64
+# See REPRODUCE.md for the exact source checkouts (the PyPI distributions differ).
+numpy==1.26.4
+scipy==1.15.3
+mujoco==3.2.6
+numba==0.66.0
+opencv-python==4.11.0.86
+PyOpenGL==3.1.10
+pillow==12.2.0
+qpsolvers==4.13.0
+termcolor==3.3.0
+tqdm
+pyyaml==6.0.3
+matplotlib==3.10.9
+gym==0.25.2
+bddl==1.0.1
+easydict==1.9
+torch==2.8.0

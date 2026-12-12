@@ -1,0 +1,386 @@
+{
+ "task": "goal6",
+ "seed": 0,
+ "goal": "put the cream cheese in the bowl. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.20369,
+      -0.01835,
+      1.17306
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.031,
+      0.9994,
+      0.0123
+     ],
+     "fingers_point": [
+      -0.0793,
+      0.0148,
+      -0.9967
+     ],
+     "joints": [
+      -0.03452,
+      -0.13436,
+      -0.00903,
+      -2.4109,
+      0.01246,
+      2.19659,
+      0.76529
+     ]
+    }
+   ],
+   "elapsed_s": 0.281,
+   "sha256": {
+    "front.png": "aa478d72562e4d98f9f897916ce805bf3ebc94fb27cc508555148bae777014e3",
+    "front_mm.png": "7f71f37319c001b92cf80011554137396edcefb7e802ee97ae984c263f05051f",
+    "oblique.png": "5d8e0669abdd59b795abf40c4c58d25b3bd47627ed6dddda08531ae4adebe50f",
+    "oblique_mm.png": "a201bc5e7adc90ab209a853834b78cde09fa5d6c3bdf3cfdba6e19f69ecf9abd",
+    "obs.json": "e575d1194011fee3aaa8605f23a13038f73dc0bd159a3ec21552ed7204fbe95c",
+    "top.png": "17afb2a182a3cd695f248b97c700a8f6fde3fceb93fa49f160fec2b0d94f2409",
+    "top_mm.png": "562bcea843d689d5faf0a6257d618d21aa65891061b04fda4da08b6ca0ad9a43"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      27,
+      [
+       -0.029,
+       0.144,
+       1.042,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach above the blue cream cheese package with the pads across its short side.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 27,
+   "arms": [
+    {
+     "xyz": [
+      -0.02287,
+      0.14658,
+      1.04683
+     ],
+     "gap": 0.07888,
+     "closing_axis": [
+      0.0009,
+      1.0,
+      -0.0086
+     ],
+     "fingers_point": [
+      -0.0233,
+      -0.0086,
+      -0.9997
+     ],
+     "joints": [
+      0.09514,
+      0.57957,
+      0.14562,
+      -1.78069,
+      -0.11407,
+      2.32748,
+      1.08459
+     ]
+    }
+   ],
+   "elapsed_s": 11.645,
+   "sha256": {
+    "front.png": "bfd68094e4b5d834a04b12d95d208db89a8327cf519ca7226c53954661a4d592",
+    "front_mm.png": "64bcd249777639fa9d48c8b03ad7678dbe24ad5c3b4fb35c12045d789426a99d",
+    "oblique.png": "5943237a19cab8e5a84a1705ec9d7af0920a72e56d411dfe00fd325d9556867c",
+    "oblique_mm.png": "fa75ac1f5164ec80e245b8075fd70c43297c239195d9a3590e096fc63477e998",
+    "obs.json": "1ed6cc9f616cfafb14173ba896c59ba12537c6ca3256aa1dfdb319d21a135086",
+    "top.png": "bafd983385d004c464d3b2ff738d4277c24c7892cb4dc1abb701bd79b493d5f3",
+    "top_mm.png": "a4c9b18597005dd367a639ac3ef2c1cf4cf7928d270fe452a4aa6b6f370c063c"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      23,
+      [
+       -0.03,
+       0.143,
+       0.911,
+       90,
+       -1
+      ]
+     ],
+     [
+      15,
+      [
+       -0.03,
+       0.143,
+       0.911,
+       90,
+       1
+      ]
+     ],
+     [
+      17,
+      [
+       -0.03,
+       0.143,
+       0.999,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Package width measures 42 mm. Grip near mid-height and lift above the bowl rim.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 82,
+   "arms": [
+    {
+     "xyz": [
+      -0.03055,
+      0.14263,
+      0.99855
+     ],
+     "gap": 0.04222,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0009
+     ],
+     "fingers_point": [
+      0.002,
+      0.0009,
+      -1.0
+     ],
+     "joints": [
+      0.11861,
+      0.63629,
+      0.11001,
+      -1.83602,
+      -0.10411,
+      2.46886,
+      1.0742
+     ]
+    }
+   ],
+   "elapsed_s": 17.03,
+   "sha256": {
+    "front.png": "52fb70b6a79cc0eed16e5cf88c7ef9b62d00c1e12aa2e84b333303ec92161fef",
+    "front_mm.png": "032ce1874bbb31f0875fe4af49aa2090267c964ddd13ff3b2756175a7c4745c9",
+    "oblique.png": "847b11d9518e4ca6b391e63f3848bb37c816d8564ae81afdf1592e6feb5e8e02",
+    "oblique_mm.png": "a562135e896d0c15f88a541c033a3a5223be702cfd653a3719696b85072d5649",
+    "obs.json": "e2b93152299e72aae477e383fd1914d4b3e19de505efda8729cec08e014836b8",
+    "top.png": "9ab63fb3028206fe1a65e031221b372b1a9ac9f34c593b42dd992ca0dfb1272e",
+    "top_mm.png": "d3e660cf12f71454c013ad819026c95c8f778b4b7e7b9a13704cb15b7c6ebe69"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      21,
+      [
+       -0.09,
+       0.011,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       -0.09,
+       0.011,
+       0.968,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The 42 mm grasp is holding. Center the package at the observed bowl coordinates.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 118,
+   "arms": [
+    {
+     "xyz": [
+      -0.09011,
+      0.01092,
+      0.96797
+     ],
+     "gap": 0.04222,
+     "closing_axis": [
+      0.0001,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0002,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.01206,
+      0.53573,
+      0.00657,
+      -2.12847,
+      -0.007,
+      2.66436,
+      0.80991
+     ]
+    }
+   ],
+   "elapsed_s": 22.076,
+   "sha256": {
+    "front.png": "bf5086d883d4601aa992ffe01b6fa666e503ec8d7ab63239a00e142e3722304d",
+    "front_mm.png": "96711d99f17fab93aed224edf5204070502fcfd24c309af22cd75467044f727f",
+    "oblique.png": "f05666dd1d2cefaa8f5fee95f076e63362b76f2a3db9749fae8d0556687a4a22",
+    "oblique_mm.png": "d3a2e57dbb724055b24ef87ba77521cbb7aa6088e48a4ee25b13152eed9dd933",
+    "obs.json": "f8f40be5d80a458d35cd4018fbdbf339d56b669fe2511ee06ee4ca073a48c9cf",
+    "top.png": "9148d036e2a668126e6f2e3961d3bb6bf270c38b88ff2963bae6d09af1de9c30",
+    "top_mm.png": "7cb838f29aec04336e6640055d1a85d7d2262d367a0b3d901c10b6b88e59bdf9"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      13,
+      [
+       -0.09,
+       0.011,
+       0.963,
+       90,
+       -1
+      ]
+     ],
+     [
+      23,
+      [
+       -0.098,
+       0.011,
+       1.121,
+       90,
+       -1
+      ]
+     ],
+     [
+      25,
+      [
+       -0.2,
+       0.141,
+       1.165,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The package is aligned above the opening. Release it and retract for an overhead check.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 179,
+   "arms": [
+    {
+     "xyz": [
+      -0.1998,
+      0.141,
+      1.16516
+     ],
+     "gap": 0.0797,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      0.0
+     ],
+     "fingers_point": [
+      -0.0006,
+      0.0,
+      -1.0
+     ],
+     "joints": [
+      0.06833,
+      -0.09028,
+      0.22799,
+      -2.39958,
+      0.02784,
+      2.31085,
+      1.06267
+     ]
+    }
+   ],
+   "elapsed_s": 28.283,
+   "sha256": {
+    "front.png": "ee5bf25e803ba5f16172245a3a94a39f971bd469d90ec99b1002c0bc1077f3a2",
+    "front_mm.png": "32d3b6f5d88adfcc429c64408bce7fc1939bf9f53bdf8df1c1a977a71820b2c8",
+    "oblique.png": "33c287de4a8115709174b06f91daa0101e612b7a40b1bf7e14ac632f7543fc25",
+    "oblique_mm.png": "7b4f5788c217956a64bdd6e9bfe821a9abc52657b7135fc205cf6eb74000c8dc",
+    "obs.json": "840d606c2078dfa3ae29ccea595d9892453826f56636cf56a664e3c394145754",
+    "top.png": "a9de0abe240232ed6d49adda8f0a8e49ea2c76c53e16373e88093fb1c7754153",
+    "top_mm.png": "4eae969a9058692aeeb0b83439582120384937f08ce102f2b0b69b8e70e93db4"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Cream cheese rests inside the bowl, centered under the rim in the top view.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 179,
+   "arms": [
+    {
+     "xyz": [
+      -0.1998,
+      0.141,
+      1.16516
+     ],
+     "gap": 0.0797,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      0.0
+     ],
+     "fingers_point": [
+      -0.0006,
+      0.0,
+      -1.0
+     ],
+     "joints": [
+      0.06833,
+      -0.09028,
+      0.22799,
+      -2.39958,
+      0.02784,
+      2.31085,
+      1.06267
+     ]
+    }
+   ],
+   "elapsed_s": 32.104,
+   "sha256": {
+    "front.png": "ee5bf25e803ba5f16172245a3a94a39f971bd469d90ec99b1002c0bc1077f3a2",
+    "front_mm.png": "32d3b6f5d88adfcc429c64408bce7fc1939bf9f53bdf8df1c1a977a71820b2c8",
+    "oblique.png": "33c287de4a8115709174b06f91daa0101e612b7a40b1bf7e14ac632f7543fc25",
+    "oblique_mm.png": "7b4f5788c217956a64bdd6e9bfe821a9abc52657b7135fc205cf6eb74000c8dc",
+    "obs.json": "bf6020067903927f3bf55db334f7a016c98f68146f0a4336cd6f3cab0d3b26dc",
+    "top.png": "a9de0abe240232ed6d49adda8f0a8e49ea2c76c53e16373e88093fb1c7754153",
+    "top_mm.png": "4eae969a9058692aeeb0b83439582120384937f08ce102f2b0b69b8e70e93db4"
+   }
+  }
+ ],
+ "done": true
+}

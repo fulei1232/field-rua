@@ -1,0 +1,465 @@
+{
+ "task": "object7",
+ "seed": 0,
+ "goal": "pick up the milk and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.15637,
+      -0.0115,
+      0.2534
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0242,
+      0.9995,
+      0.0227
+     ],
+     "fingers_point": [
+      -0.085,
+      0.0246,
+      -0.9961
+     ],
+     "joints": [
+      -0.02229,
+      -0.15655,
+      -0.01031,
+      -2.45651,
+      0.02532,
+      2.21396,
+      0.76064
+     ]
+    }
+   ],
+   "elapsed_s": 0.4,
+   "sha256": {
+    "front.png": "766db920d5d7bb10c266c3a07bc4f53aadd5a359b9644a8b2d0bda997e201fd3",
+    "front_mm.png": "379e9ac5eac4634742ecc7b5bc850ca153fe945c5a5cfe915d2967a570986b65",
+    "oblique.png": "446952b729fcfff118c15df1ad40eeff71505cae3438623d3b6d0508dd5defd2",
+    "oblique_mm.png": "e9cc5784f9ff6950f62f723e92a327a27da91684ae8b46697fed4707deb7857d",
+    "obs.json": "c87271a8ec8c15b09407c4ea6079e31bb35ed98dc58b30fe652ec64d8a43772d",
+    "top.png": "218311555bdcb421ff99e19253306220c4397060f1d30936c1408f5d25e6c5cb",
+    "top_mm.png": "02a1e4b1e38462aed020195738399f318b01b2d605ebfbb781651834ae662a78"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      41,
+      [
+       -0.117,
+       -0.244,
+       0.182,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the red and white milk carton",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 41,
+   "arms": [
+    {
+     "xyz": [
+      -0.11741,
+      -0.24394,
+      0.18169
+     ],
+     "gap": 0.0794,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      -0.0004
+     ],
+     "fingers_point": [
+      0.0014,
+      -0.0004,
+      -1.0
+     ],
+     "joints": [
+      -0.13422,
+      0.20892,
+      -0.33395,
+      -2.2468,
+      0.10626,
+      2.44311,
+      0.2428
+     ]
+    }
+   ],
+   "elapsed_s": 4.84,
+   "sha256": {
+    "front.png": "bad7bdccf5981dbaffe42355c0e869731ae7a7e9877a4558ac0c6907119f0729",
+    "front_mm.png": "59b3b8d0b1f757e7f486caff41d5fde3a7fc105b8f91350fc248c80ff071b98b",
+    "oblique.png": "fc0dfed22d6e9c71edaa3b8299b56cd99ea42a1a9378bfd254e4c61760062b1d",
+    "oblique_mm.png": "fa1633256cf3d1e323c71a5e2ed39b7b68f5457ceeb226f76ec46aabde0883db",
+    "obs.json": "8c29dd8b7cb6c9d2d6bffe3e0f2eaca86fa7e8c4aad88b79826a3191394468e0",
+    "top.png": "c31b1ba07f9a3ea222c31b987c370f4cda47306a46f3d065356011a32659fd51",
+    "top_mm.png": "1ea2ace8b04fe9e08d14b43536305040795e486978893c30d3c04fa947310332"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      23,
+      [
+       -0.117,
+       -0.244,
+       0.084,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       -0.117,
+       -0.244,
+       0.084,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lower to the straight sides below the folded top and close",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 82,
+   "arms": [
+    {
+     "xyz": [
+      -0.10971,
+      -0.2462,
+      0.09544
+     ],
+     "gap": 0.05293,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      0.0018
+     ],
+     "fingers_point": [
+      -0.0012,
+      0.0018,
+      -1.0
+     ],
+     "joints": [
+      -0.18522,
+      0.41637,
+      -0.26623,
+      -2.21871,
+      0.21387,
+      2.61007,
+      0.17051
+     ]
+    }
+   ],
+   "elapsed_s": 11.035,
+   "sha256": {
+    "front.png": "78f47f79e81f333a0c933df9e3c564b4ecf66947a5e1b4176291fe9f518646f8",
+    "front_mm.png": "65f758988efed1cecc0ade19b834da3fe8511f4c73dacea7f59e379152ac7c89",
+    "oblique.png": "1f61eac26032f065b2da7ab899221efaed4871a7b551d11019c84c68985e087f",
+    "oblique_mm.png": "08330d62087826ec4848e167362fff02467ad9df674a0f95eb2aef83ef704abb",
+    "obs.json": "523f577672f61929c7a999d2e23944bf72e1b26d1461555135dfe8227b4ddffc",
+    "top.png": "45b3db17f126aebba7993c8383f97b315fd3452b64ded4c103e36aeaa8902b5c",
+    "top_mm.png": "f021137c2d2e7919d36ddc4ee41cac48349cfabcd16c2feacf60b6b431dd5899"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       -0.11,
+       -0.246,
+       0.166,
+       90,
+       1
+      ]
+     ],
+     [
+      30,
+      [
+       -0.11,
+       -0.246,
+       0.295,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift the gripped milk carton above the table",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 128,
+   "arms": [
+    {
+     "xyz": [
+      -0.10995,
+      -0.24599,
+      0.29497
+     ],
+     "gap": 0.05302,
+     "closing_axis": [
+      0.0,
+      1.0,
+      0.0004
+     ],
+     "fingers_point": [
+      -0.0003,
+      0.0004,
+      -1.0
+     ],
+     "joints": [
+      -0.11731,
+      0.04595,
+      -0.35137,
+      -2.12183,
+      0.0193,
+      2.16441,
+      0.30676
+     ]
+    }
+   ],
+   "elapsed_s": 16.065,
+   "sha256": {
+    "front.png": "2950abc579118e6b4fb6e320d41492035642d736b38254e6c5b6f27f92c7aac8",
+    "front_mm.png": "21a8f6600b434acfe69c766cee262d05353c4c22511ed166590d1ca40056aba1",
+    "oblique.png": "3ce946cddc9cd4cbe5f14667000093647dfc9e09ecc4df6039e930ddf362e0b4",
+    "oblique_mm.png": "96d1be4df2ac81a85b3934b98020ca137db901f5434bff4318f096c1282c955a",
+    "obs.json": "1adcacbb28b1147f232ac07a97eafd2bdfe8bbe23aff177b6140c4be0ddecb4e",
+    "top.png": "e7ffa17d7eff35059f23d0f61cf145113d08a5358365066587b16d7ea017084f",
+    "top_mm.png": "6cc81b120cded488de3fb970a558038c7b782f9f70dcac1ecdf7e56a794c56ae"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.07,
+       -0.071,
+       0.295,
+       90,
+       1
+      ]
+     ],
+     [
+      25,
+      [
+       -0.028,
+       0.094,
+       0.295,
+       90,
+       1
+      ]
+     ],
+     [
+      35,
+      [
+       0.011,
+       0.269,
+       0.295,
+       90,
+       1
+      ]
+     ],
+     [
+      25,
+      [
+       0.011,
+       0.269,
+       0.146,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Transport the upright carton over the basket, then descend",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 238,
+   "arms": [
+    {
+     "xyz": [
+      0.01098,
+      0.26917,
+      0.14597
+     ],
+     "gap": 0.05302,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0004
+     ],
+     "fingers_point": [
+      -0.0002,
+      -0.0004,
+      -1.0
+     ],
+     "joints": [
+      0.20674,
+      0.59722,
+      0.23516,
+      -1.73659,
+      -0.1791,
+      2.31254,
+      1.31027
+     ]
+    }
+   ],
+   "elapsed_s": 21.617,
+   "sha256": {
+    "front.png": "2d6a71ce70e191ea7777adbf3940b9deabecbe5f34f64c3712d635cf732f8d72",
+    "front_mm.png": "ddf72bc287e3dbdaad72ec4f7a0763de98589da3d2baf97b174c86a05ff15a2f",
+    "oblique.png": "7c6ee5c50be3c66031327717dfd557aa04f38529bbff478a0eae21c8eb56b5e6",
+    "oblique_mm.png": "c2da7aa9f7cf96056eccf6217fdd8922ed733011ed347e0e2be913c35bed15b6",
+    "obs.json": "049cac8d06a8d6875c4decd045df29afe1ee220dbee9df15a7709495b6d9390d",
+    "top.png": "78c4bf7e442524e48ef7721c628632ab489313e5b62d36258f1d99ee368f81ef",
+    "top_mm.png": "7e73458e5533ba3adf0779aecee2e7f7cc8cf44b5e0bde655f52c3b4ca481cbc"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       0.011,
+       0.269,
+       0.145,
+       90,
+       -1
+      ]
+     ],
+     [
+      24,
+      [
+       0.011,
+       0.269,
+       0.277,
+       90,
+       -1
+      ]
+     ],
+     [
+      43,
+      [
+       -0.149,
+       0.0,
+       0.265,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Release the carton and lift fingers clear of the folded top",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 323,
+   "arms": [
+    {
+     "xyz": [
+      -0.14855,
+      -8e-05,
+      0.26537
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0017,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00217,
+      -0.19405,
+      -0.00239,
+      -2.48129,
+      -0.00034,
+      2.28555,
+      0.78566
+     ]
+    }
+   ],
+   "elapsed_s": 26.923,
+   "sha256": {
+    "front.png": "1acc42246715273afa02482e551c6a15c54ca4b80065bbc9c1b714b5d9cd8e31",
+    "front_mm.png": "ac4ac2a1b87a0555bf37630f9b00f021aea51bb3836303dd6856522ab089190d",
+    "oblique.png": "ecb8ca868068f508bd5e8e794c70941a0bc8977faf40d570b9d7cb98a389c9fd",
+    "oblique_mm.png": "b8eb1afa70394b9ac68202e71ca39c80b10971d6acf641c33cf4c3c2afa76e17",
+    "obs.json": "d4f4520e94947bd667e09ea63a09632ed7fafd7dc18a6a20ec5018c3f2407781",
+    "top.png": "e7c5adf5e33b1503031be9f4759a66df13b0a960ae3f13d3b99ba34b2c6d2c10",
+    "top_mm.png": "b5e8c0e88dce371f336a4b6586bc66930e323120aa065f40c6f317926137c96f"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Milk carton remains upright in the basket",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 323,
+   "arms": [
+    {
+     "xyz": [
+      -0.14855,
+      -8e-05,
+      0.26537
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0017,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00217,
+      -0.19405,
+      -0.00239,
+      -2.48129,
+      -0.00034,
+      2.28555,
+      0.78566
+     ]
+    }
+   ],
+   "elapsed_s": 30.981,
+   "sha256": {
+    "front.png": "1acc42246715273afa02482e551c6a15c54ca4b80065bbc9c1b714b5d9cd8e31",
+    "front_mm.png": "ac4ac2a1b87a0555bf37630f9b00f021aea51bb3836303dd6856522ab089190d",
+    "oblique.png": "ecb8ca868068f508bd5e8e794c70941a0bc8977faf40d570b9d7cb98a389c9fd",
+    "oblique_mm.png": "b8eb1afa70394b9ac68202e71ca39c80b10971d6acf641c33cf4c3c2afa76e17",
+    "obs.json": "b78aa2bd2fde35684abe8d655d6c12ad55fe2c32566d2b34e069be68a7add493",
+    "top.png": "e7c5adf5e33b1503031be9f4759a66df13b0a960ae3f13d3b99ba34b2c6d2c10",
+    "top_mm.png": "b5e8c0e88dce371f336a4b6586bc66930e323120aa065f40c6f317926137c96f"
+   }
+  }
+ ],
+ "done": true
+}

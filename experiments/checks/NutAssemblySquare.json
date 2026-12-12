@@ -1,0 +1,1 @@
+{"task": "NutAssemblySquare", "goal": "Pick up the square nut and seat it on the matching square peg. Release and withdraw.", "moves": 10, "requests": 11, "steps": 412, "ever": 1, "final": 1, "hold": 1, "positive_ticks": 94, "files_verified": 84, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

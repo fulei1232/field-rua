@@ -1,0 +1,455 @@
+{
+ "task": "object0",
+ "seed": 0,
+ "goal": "pick up the alphabet soup and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.15644,
+      -0.0088,
+      0.24219
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.023,
+      0.9997,
+      0.0097
+     ],
+     "fingers_point": [
+      -0.0981,
+      0.0119,
+      -0.9951
+     ],
+     "joints": [
+      -0.01724,
+      -0.13168,
+      -0.00552,
+      -2.45948,
+      0.0113,
+      2.22927,
+      0.77835
+     ]
+    }
+   ],
+   "elapsed_s": 0.401,
+   "sha256": {
+    "front.png": "2117677c3d7dd42c0d0fbb695be3172f45cc95b675e65ee43bdc69f42dbe7069",
+    "front_mm.png": "4b6324e0675020695b832d234701949eb1e02e4fae5d816127d63c5bc2ea1bc3",
+    "oblique.png": "c73d47344e459838bf1bcc46702c2be7095ec4d5068c99ed0ca672c2e448d576",
+    "oblique_mm.png": "ab860ebb2e88eae15184e2c57a930f6b62fb18392927f10fcb22d35fe11e2394",
+    "obs.json": "1b76611c112ce5731962a4cd9acae4f0686477c38c71375b330544cd15a52861",
+    "top.png": "f4a030b63e1c8d03ff7fa14d4207e4147b8a11f5308995a90adc53852233a725",
+    "top_mm.png": "da43c552fe907a02b90dc097d54d61dcc61e807f00b169d4d675d1bb9dc17217"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      50,
+      [
+       0.15,
+       0.03,
+       0.128,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the orange and green can above its lid",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 50,
+   "arms": [
+    {
+     "xyz": [
+      0.14513,
+      0.02991,
+      0.12415
+     ],
+     "gap": 0.07959,
+     "closing_axis": [
+      -0.0001,
+      1.0,
+      0.0006
+     ],
+     "fingers_point": [
+      0.0188,
+      0.0006,
+      -0.9998
+     ],
+     "joints": [
+      0.02553,
+      0.85228,
+      0.02006,
+      -1.33036,
+      -0.01885,
+      2.20129,
+      0.83539
+     ]
+    }
+   ],
+   "elapsed_s": 169.849,
+   "sha256": {
+    "front.png": "9f503c5c832c023b8309c04188ee51813d9efa20f3bb377d276ce20376ccac6c",
+    "front_mm.png": "7e44916cdd74e7184e23b38e91110cf8a3cf83e534652c6f37f46eb8bc7bb6be",
+    "oblique.png": "7703bf83f0adc678d3f9baf373a2ed4eb383d68642ab9607e3594065c7a9f46c",
+    "oblique_mm.png": "dcb1afb95aafd9cd5a13dc3c78faffcb500310cca2a3f3868f85dbb2428b0fae",
+    "obs.json": "919f28962b39e9b61fe9c7f34c86bfe9fc7e535406ab6aca6b142f2e7a160fdf",
+    "top.png": "4fd1997d722dbc6079c0a308525aa0d738684397042c5c584b9329bcb7e96f88",
+    "top_mm.png": "040e6b2e0339e35acd6a490637895c0a011ff8b62eb805799df8e610fd6a2f81"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       0.154,
+       0.03,
+       0.043,
+       90,
+       -1
+      ]
+     ],
+     [
+      19,
+      [
+       0.154,
+       0.03,
+       0.043,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Center pads around the can and close",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 93,
+   "arms": [
+    {
+     "xyz": [
+      0.15481,
+      0.02975,
+      0.04622
+     ],
+     "gap": 0.06223,
+     "closing_axis": [
+      0.0001,
+      1.0,
+      -0.0003
+     ],
+     "fingers_point": [
+      0.0013,
+      -0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.02776,
+      1.03948,
+      0.01719,
+      -1.19745,
+      -0.01934,
+      2.2381,
+      0.83443
+     ]
+    }
+   ],
+   "elapsed_s": 173.759,
+   "sha256": {
+    "front.png": "b19f39934e38c56a9c4be3c71d92e107057f34d32a606cbcf3cb77a5e9ae15df",
+    "front_mm.png": "4a3b4d4c89be56b8da3df2fa146bef4426b8e121cb8f49fd695eadbb91995474",
+    "oblique.png": "63dbf665a17f890268797916dfca1631a7bc5401bde1b14cf7d0bccdfaa4c472",
+    "oblique_mm.png": "2197cc87c9aabe91caaf1066cf1efadd251a7cc8aef5c850ad7d60d02b0c5dcb",
+    "obs.json": "3bd9c993f0076afdc3db8e3523389682024abfaa69d6b8f6c1ddb00a51f98581",
+    "top.png": "78d5266c853d0040f22ac3bb9993993e60beb31924532bbeefe53bea863e7ef9",
+    "top_mm.png": "cc08b058a86c323ef6e3771b50c229e7f4fb528438f4c40ff9ab61816ae32985"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       0.154,
+       0.03,
+       0.108,
+       90,
+       1
+      ]
+     ],
+     [
+      35,
+      [
+       0.154,
+       0.03,
+       0.273,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift the can clear of the rim",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 143,
+   "arms": [
+    {
+     "xyz": [
+      0.15486,
+      0.0301,
+      0.27375
+     ],
+     "gap": 0.06221,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0043,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.02688,
+      0.75512,
+      0.0209,
+      -1.10121,
+      -0.01487,
+      1.8519,
+      0.83252
+     ]
+    }
+   ],
+   "elapsed_s": 178.075,
+   "sha256": {
+    "front.png": "2528791ee6d7969d4a1a90c20004c571f1559d2800e3a7bd7e88069afb8b9239",
+    "front_mm.png": "23684fd4313d823cba02e0a4934f94a2527f91cf7e4a18c44e4d6a7235738097",
+    "oblique.png": "23f77dee4530607cc71b909995efcb9a7fb4bc9f68f9de8bb0e5d1205d753a36",
+    "oblique_mm.png": "111ac0c3c5528b28b538a2f2e0c7eede5d9b7ced88ef1d87ca0a7bd3bf56f1c2",
+    "obs.json": "c5f57dafd618a7099b1e45a97004d4598b6bf31bedf4904f265a5023e508552b",
+    "top.png": "c6d11118a83922fb639f3771ba0365b03e6014ddd74f9cffee6b782babfaa565",
+    "top_mm.png": "d8f364c6b77eb2434ec9e562ad88a92ee17c4f1ea2c8c0eded120b904b4461b3"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       0.09,
+       0.14,
+       0.274,
+       90,
+       1
+      ]
+     ],
+     [
+      33,
+      [
+       0.019,
+       0.252,
+       0.267,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Carry the suspended can above the basket",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 196,
+   "arms": [
+    {
+     "xyz": [
+      0.01919,
+      0.25207,
+      0.2671
+     ],
+     "gap": 0.06219,
+     "closing_axis": [
+      -0.0,
+      1.0,
+      -0.0002
+     ],
+     "fingers_point": [
+      -0.0009,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.17091,
+      0.43702,
+      0.25268,
+      -1.65602,
+      -0.12101,
+      2.07674,
+      1.24554
+     ]
+    }
+   ],
+   "elapsed_s": 183.206,
+   "sha256": {
+    "front.png": "39a0d69dc41c99ea39bf39f2b628baddacc412041fb119131f13effbe2584258",
+    "front_mm.png": "1bd777a4017dbef27a736a7e418586bb1c6245d0957075227dda13c72cd992d9",
+    "oblique.png": "8d2ad96629d7e7c18b76ee465d574d7bc8fb539d36798220b385fc6af8781a7a",
+    "oblique_mm.png": "1fd570c05f527f527b0370a9a0400a3a31919b383b4a68ec388d11c69bc1a1a6",
+    "obs.json": "94e42e45635a421fd03679cdccbeef726064a72b1e4af3871eed6eccd492cfb5",
+    "top.png": "5dccc079446980e004d6299330770c55d2ca6958a7634fc72902aaaf4dfd93fa",
+    "top_mm.png": "14a127849c3bd0f899d767d77defa32420e250675ca48342623e0458da248987"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      30,
+      [
+       0.019,
+       0.252,
+       0.137,
+       90,
+       1
+      ]
+     ],
+     [
+      20,
+      [
+       0.019,
+       0.252,
+       0.138,
+       90,
+       -1
+      ]
+     ],
+     [
+      27,
+      [
+       0.019,
+       0.252,
+       0.285,
+       90,
+       -1
+      ]
+     ],
+     [
+      38,
+      [
+       -0.13,
+       0.0,
+       0.257,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Lower the can inside the basket, release and retreat",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 311,
+   "arms": [
+    {
+     "xyz": [
+      -0.12926,
+      -8e-05,
+      0.25758
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0026,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00244,
+      -0.12456,
+      -0.00267,
+      -2.42797,
+      -0.00011,
+      2.30085,
+      0.78549
+     ]
+    }
+   ],
+   "elapsed_s": 188.916,
+   "sha256": {
+    "front.png": "bb3e362ecffdd5cfab31aa74d2bbf0cd336136729fee22aea40541358e7844b4",
+    "front_mm.png": "24c76eb4d09e706ed58b52618a39033a763008ed15207cceb89560c11ef69205",
+    "oblique.png": "a21a2fdf6b4b68be83ab28ab3aa43a8501a47d69ac7cd0a1a4416a16a357d54d",
+    "oblique_mm.png": "91350d103f758024cab29aa1b7cb685a2e731da475ffe2728321aec9b3c93613",
+    "obs.json": "c25ccc4835bcb39684ee0c417e27260f790fdef773e572a3e52c6221d593725e",
+    "top.png": "efe1a030b29e0a7a66aa39c3393bf9cdcaf509fc1948251e41340c2165f89687",
+    "top_mm.png": "df5a4aa3fc5593423439f5bc22fd1fda40b6642c930cd51a9f90a8c52c1a6c06"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Orange and green can visible upright in basket with arm clear",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 311,
+   "arms": [
+    {
+     "xyz": [
+      -0.12926,
+      -8e-05,
+      0.25758
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0026,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00244,
+      -0.12456,
+      -0.00267,
+      -2.42797,
+      -0.00011,
+      2.30085,
+      0.78549
+     ]
+    }
+   ],
+   "elapsed_s": 196.462,
+   "sha256": {
+    "front.png": "bb3e362ecffdd5cfab31aa74d2bbf0cd336136729fee22aea40541358e7844b4",
+    "front_mm.png": "24c76eb4d09e706ed58b52618a39033a763008ed15207cceb89560c11ef69205",
+    "oblique.png": "a21a2fdf6b4b68be83ab28ab3aa43a8501a47d69ac7cd0a1a4416a16a357d54d",
+    "oblique_mm.png": "91350d103f758024cab29aa1b7cb685a2e731da475ffe2728321aec9b3c93613",
+    "obs.json": "8617bfd477ce89797d53db4a143a136510fc59a5da984712bcc4ef594caaa0f0",
+    "top.png": "efe1a030b29e0a7a66aa39c3393bf9cdcaf509fc1948251e41340c2165f89687",
+    "top_mm.png": "df5a4aa3fc5593423439f5bc22fd1fda40b6642c930cd51a9f90a8c52c1a6c06"
+   }
+  }
+ ],
+ "done": true
+}

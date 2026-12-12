@@ -1,0 +1,484 @@
+{
+ "task": "Lift",
+ "seed": 17,
+ "goal": "Lift the red block at least 10 cm off the table and hold it.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.10277,
+      0.0,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.226,
+   "sha256": {
+    "front.png": "c70ef6e3c7fd13f75681c79e21d21a92ca8330579a4e8483be3b804f4e2838f1",
+    "front_mm.png": "3edc8a8f0e144d14bf4eb9c21e8bf726cb85db1d41c8e99385ca6b42327dddaa",
+    "oblique.png": "5e187df1b9574783273289b1d151b27cd30674aaf225f4234f1bf4d9a4e0be45",
+    "oblique_mm.png": "50f21caacc6ec36251dff2d3100669c180b3b231f521c8bee45d23aea78fff05",
+    "obs.json": "c25222243d42eaa3aa57e87548a548504b90fb9915b6531e0a298f07590945a9",
+    "top.png": "0e7d7933f130c4cfb730c4478295940bb10c363167794505fc6084c1243e20f6",
+    "top_mm.png": "c8c51616b0b1e8d0b349218a246fe81e33313130ccdd8906d3d63a94bb8754cb"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       -0.0207,
+       -0.0267,
+       0.935,
+       78.4,
+       -1
+      ]
+     ]
+    ],
+    "note": "The top view shows a 41 mm red square near the center. Open the gripper and align it above the block at 78 degrees.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 24,
+   "arms": [
+    {
+     "xyz": [
+      -0.02177,
+      -0.02666,
+      0.93436
+     ],
+     "gap": 0.07871,
+     "closing_axis": [
+      0.2007,
+      0.9797,
+      0.0003
+     ],
+     "fingers_point": [
+      0.003,
+      -0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.0116,
+      0.56305,
+      -0.03195,
+      -2.22041,
+      0.04832,
+      2.7859,
+      0.90408
+     ]
+    }
+   ],
+   "elapsed_s": 577.216,
+   "sha256": {
+    "front.png": "eb78735a334fe82a40e5887e42b85ba8ae945894c06081d1def6466d5ec2d1ff",
+    "front_mm.png": "48678499124033f952f83413d8b0a69b7cd2bb30ed2995d5ca9369b1dae227fc",
+    "oblique.png": "6e11c15de357c99eb3b3177b3cdcb7238d3a8ba50bc685313a838ca2ec378087",
+    "oblique_mm.png": "d78c0dc7eb06585117396979d6d839418c98e6c3968fc6ee32b6bfa883e5c5e3",
+    "obs.json": "39aacae769e0427c143bdaf71bda2e2636c48df1cf6a9333078481ff15a72f76",
+    "top.png": "626347293fa09a73c431f75ce18a8771f891007e70dc26a49eb7f7928dcf112e",
+    "top_mm.png": "3df1b7f9c73122422535fc982f02db7e8dd2d82037702fa7f58b412a82a00b89"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       -0.0201,
+       -0.0268,
+       0.862,
+       78.5,
+       -1
+      ]
+     ],
+     [
+      13,
+      [
+       -0.0201,
+       -0.0268,
+       0.82,
+       78.5,
+       -1
+      ]
+     ]
+    ],
+    "note": "The side views show the settled block spans 0.800 to 0.841 m. Lower the open pads to its mid-height.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 49,
+   "arms": [
+    {
+     "xyz": [
+      -0.02038,
+      -0.02674,
+      0.81992
+     ],
+     "gap": 0.07957,
+     "closing_axis": [
+      0.1999,
+      0.9798,
+      0.0
+     ],
+     "fingers_point": [
+      0.0008,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.02326,
+      0.8773,
+      -0.01665,
+      -2.06617,
+      0.0646,
+      2.94381,
+      0.88989
+     ]
+    }
+   ],
+   "elapsed_s": 583.968,
+   "sha256": {
+    "front.png": "2a6276dbc2bc7b042c7157a3a060afeef65acf53268cc2f842eae599e3bddd34",
+    "front_mm.png": "f31a2b63f9d01def9762c8248d1e81ccabaa0c48e58e647b17048c093dc49631",
+    "oblique.png": "376c41e157208fe772079888b289438cba0f0f473bd124a143ad50be33046372",
+    "oblique_mm.png": "2a3d2e4683334b515aa631cf47ce9661cfb0b594f64931d0c2b3c22f5f1756e3",
+    "obs.json": "6948b08d69d81d921194b9b5d21b7a56471a9f3e3445991171e02cd197ef6862",
+    "top.png": "48dd712bdccc2129e717215aa6f7572a50320e5a4d8a0b3ff15889679257fccb",
+    "top_mm.png": "ddf256cfb75f45ab9cbaa82c364e3cf433263dcc2c8fad8b6063687d4007e71a"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       -0.0201,
+       -0.0268,
+       0.82,
+       78.5,
+       1
+      ]
+     ]
+    ],
+    "note": "The open pads straddle the block at 0.820 m. Close and hold position.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 65,
+   "arms": [
+    {
+     "xyz": [
+      -0.02034,
+      -0.02673,
+      0.81992
+     ],
+     "gap": 0.03989,
+     "closing_axis": [
+      0.1998,
+      0.9798,
+      0.0
+     ],
+     "fingers_point": [
+      0.0008,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.02327,
+      0.87735,
+      -0.01664,
+      -2.06601,
+      0.06456,
+      2.94364,
+      0.88983
+     ]
+    }
+   ],
+   "elapsed_s": 587.861,
+   "sha256": {
+    "front.png": "3ea538ecf8db0e5fedd668f261d0e8de68c9d8b49de4baf983a35dc639695d89",
+    "front_mm.png": "721ed9091470e1d7bbfb8077c31bd23a419d1c6957eb32b2e2e7991e28c0649b",
+    "oblique.png": "ffd9ed5aa920da988a3227118ce8fd0ef563688c912e0337f2f2741521f9e21b",
+    "oblique_mm.png": "b317ef523bab667f8d5748121fa35eea925a3b2aa3dc48fa54d7beab22d6a924",
+    "obs.json": "114a0c28523be8f87f62027778b13e3a3ea5af162f5729debde754e75bc564d6",
+    "top.png": "96f6069503afc1938696670674e136f79569959c70bf13e1779ea581f0b4ef26",
+    "top_mm.png": "ad1f5b3f13fb6fe42ac8efd329c9b88eb99a03bfd96b776f5a1bf46580cee9fd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      10,
+      [
+       -0.0201,
+       -0.0268,
+       0.856,
+       78.5,
+       1
+      ]
+     ],
+     [
+      10,
+      [
+       -0.0201,
+       -0.0268,
+       0.898,
+       78.5,
+       1
+      ]
+     ]
+    ],
+    "note": "The measured gap is 39.9 mm with both pads touching. Raise the closed gripper by 78 mm in two increments.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 85,
+   "arms": [
+    {
+     "xyz": [
+      -0.02013,
+      -0.02678,
+      0.89769
+     ],
+     "gap": 0.03989,
+     "closing_axis": [
+      0.1992,
+      0.98,
+      -0.0
+     ],
+     "fingers_point": [
+      -0.0005,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.01527,
+      0.66344,
+      -0.02695,
+      -2.17581,
+      0.05582,
+      2.8381,
+      0.89662
+     ]
+    }
+   ],
+   "elapsed_s": 592.623,
+   "sha256": {
+    "front.png": "e55d20349ed5610e109033718f245a200d930bc3736ac1705944fcac343eb098",
+    "front_mm.png": "6600c4443d040bead172bd2b5c8d97fcdfe122f33931f72d1b2a8eb939215bcd",
+    "oblique.png": "5fed3f49e39c08924cc7056669f9e4319d20e3382820ddea46b827ff7353b129",
+    "oblique_mm.png": "cd136d1b0ee6e651c63e7e02e2c0666cb781582fc36f30c68a40786374a8e398",
+    "obs.json": "0f04217b51385d96fb5b0542f992e3ee5f064c95335f273e8262bdba4c802442",
+    "top.png": "5303924bdb3d6aab41448f42b4df85e199588d264274fce4a9983454d558f768",
+    "top_mm.png": "44ebec32871fd75a896b8956249cef88801baefa709953c0ad4e32da4e977c07"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      10,
+      [
+       -0.0201,
+       -0.0268,
+       0.938,
+       78.5,
+       1
+      ]
+     ],
+     [
+      24,
+      [
+       -0.0201,
+       -0.0268,
+       0.978,
+       78.5,
+       1
+      ]
+     ]
+    ],
+    "note": "The block has risen about 78 mm and the gap is unchanged. Raise it another 80 mm and hold the final pose.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 119,
+   "arms": [
+    {
+     "xyz": [
+      -0.02003,
+      -0.0268,
+      0.97792
+     ],
+     "gap": 0.03989,
+     "closing_axis": [
+      0.1993,
+      0.9799,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0007,
+      0.0,
+      -1.0
+     ],
+     "joints": [
+      -0.00911,
+      0.45549,
+      -0.03683,
+      -2.24128,
+      0.03759,
+      2.69549,
+      0.9104
+     ]
+    }
+   ],
+   "elapsed_s": 598.651,
+   "sha256": {
+    "front.png": "136378db873a60b522e124f64f11968cd6090fa47fb8a3bc5301890b2d5ebbab",
+    "front_mm.png": "78be06ca9942f11c8d037bead57b85a92e73ac134f6571adcec42ccc7f026c9a",
+    "oblique.png": "065e229dfed052c172cde91dca1596bf836bf3828acaf987a0403b58975ecfd4",
+    "oblique_mm.png": "f884e66e803c3d8dfbab3849782069535deae1d74b374e79f3d40bb2c5b0c862",
+    "obs.json": "cd85e8c52c3d8f51b2644f5d6ecadc84339a22784fda7e7f2f5fc239ca0879ad",
+    "top.png": "1a8513f4dbfd51650053fdb47dea58b7e70bf195ed801c3934f2f3ff82a073e6",
+    "top_mm.png": "f7a50810e42d2c16b36d155b1a9f0bfc2098f1474119af64cf1d2ba477d2a291"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       -0.0201,
+       -0.0268,
+       0.978,
+       78.5,
+       1
+      ]
+     ]
+    ],
+    "note": "The oblique view places the lower edge about 158 mm over the table. Hold the same closed pose for 14 more ticks to check stability.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 133,
+   "arms": [
+    {
+     "xyz": [
+      -0.02004,
+      -0.02681,
+      0.97792
+     ],
+     "gap": 0.03989,
+     "closing_axis": [
+      0.1993,
+      0.9799,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0007,
+      0.0,
+      -1.0
+     ],
+     "joints": [
+      -0.00912,
+      0.45547,
+      -0.03682,
+      -2.24132,
+      0.03758,
+      2.69553,
+      0.91042
+     ]
+    }
+   ],
+   "elapsed_s": 604.612,
+   "sha256": {
+    "front.png": "77b8765505c1145bf2013f9d44fbf5c5fcd92d1bbb5afd1396ca3e4a6e7c5e0e",
+    "front_mm.png": "56cd8ea3e31035b3297918c75a8d431b32d16be839209fffccf8b93650a6b0d7",
+    "oblique.png": "d339bbf97ef880cb7950aa97f631efb4bb0fe3af990828b2c443c63953e99262",
+    "oblique_mm.png": "9d0d062ac7f85ef088386d76a366bf7b2c98c4a2c7e0963fe51e270e898ee3a3",
+    "obs.json": "9692be900009f53723bf697ab738bce69e3179ac62f814fb97454b65a393640d",
+    "top.png": "f55b3475b1b9c03fe6788b14b80a1d54b16fa2515424c590f63b2365ffec4adb",
+    "top_mm.png": "55d1351eedfb1f884244477d9605f0d370e7c3e622aff3e81cd468a45e24ed23"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Both side views show the red block held with its lower edge at about 0.958 m over the 0.800 m tabletop. Clearance and 39.9 mm gap remained stable through the 14 tick hold.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 133,
+   "arms": [
+    {
+     "xyz": [
+      -0.02004,
+      -0.02681,
+      0.97792
+     ],
+     "gap": 0.03989,
+     "closing_axis": [
+      0.1993,
+      0.9799,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0007,
+      0.0,
+      -1.0
+     ],
+     "joints": [
+      -0.00912,
+      0.45547,
+      -0.03682,
+      -2.24132,
+      0.03758,
+      2.69553,
+      0.91042
+     ]
+    }
+   ],
+   "elapsed_s": 608.552,
+   "sha256": {
+    "front.png": "77b8765505c1145bf2013f9d44fbf5c5fcd92d1bbb5afd1396ca3e4a6e7c5e0e",
+    "front_mm.png": "56cd8ea3e31035b3297918c75a8d431b32d16be839209fffccf8b93650a6b0d7",
+    "oblique.png": "d339bbf97ef880cb7950aa97f631efb4bb0fe3af990828b2c443c63953e99262",
+    "oblique_mm.png": "9d0d062ac7f85ef088386d76a366bf7b2c98c4a2c7e0963fe51e270e898ee3a3",
+    "obs.json": "2e358501fa5197315d92a768d4e926ac0bcbddfc5a0f4ba1405aa8fc1bfeb5a0",
+    "top.png": "f55b3475b1b9c03fe6788b14b80a1d54b16fa2515424c590f63b2365ffec4adb",
+    "top_mm.png": "55d1351eedfb1f884244477d9605f0d370e7c3e622aff3e81cd468a45e24ed23"
+   }
+  }
+ ],
+ "done": true
+}

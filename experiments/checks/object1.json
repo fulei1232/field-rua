@@ -1,0 +1,1 @@
+{"task": "object1", "goal": "pick up the cream cheese and place it in the basket. End with stable completion and hold the final state.", "moves": 5, "requests": 6, "steps": 310, "ever": 1, "final": 1, "hold": 1, "positive_ticks": 103, "files_verified": 49, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

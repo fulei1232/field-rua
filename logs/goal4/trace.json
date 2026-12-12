@@ -1,0 +1,581 @@
+{
+ "task": "goal4",
+ "seed": 0,
+ "goal": "put the bowl on top of the cabinet. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.21018,
+      -0.02132,
+      1.16675
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0364,
+      0.9993,
+      -0.0049
+     ],
+     "fingers_point": [
+      -0.0737,
+      -0.0022,
+      -0.9973
+     ],
+     "joints": [
+      -0.01427,
+      -0.14587,
+      -0.03117,
+      -2.44324,
+      -0.01259,
+      2.22378,
+      0.78556
+     ]
+    }
+   ],
+   "elapsed_s": 0.263,
+   "sha256": {
+    "front.png": "3893e65de16a4f843b3c3677a376cc3579475155ad6161731b3d422296185509",
+    "front_mm.png": "ecbca8352ace0134e3f2665b3ecc87e22179537553c4a2935ded503e5da5dc2e",
+    "oblique.png": "e59912a60cc9a1f8d36c1eb3f30c592fc63cb5d00fa122775bdfe8b0647a0d5c",
+    "oblique_mm.png": "67b436d5eff651e2a14d0c7492c7b84be180d55cbc7f3edc20dd89e6bde299b0",
+    "obs.json": "877ccb5992f4eb805fa81c420f9e189a7310e4f951cf4284856edcb244dd077d",
+    "top.png": "3e40de41dbf2c6c1ac26360fec43fa18a9fb78c4d73309ba6dc49ebaa8042358",
+    "top_mm.png": "592cf7cee36c6f4e72520e87479694e7ddeb7f52899017ab9ba047d8441efb18"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       -0.101,
+       0.062,
+       1.051,
+       90,
+       -1,
+       19,
+       0
+      ]
+     ]
+    ],
+    "note": "Approach the bowl from positive y with the wrist inclined.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 26,
+   "arms": [
+    {
+     "xyz": [
+      -0.1004,
+      0.06216,
+      1.05145
+     ],
+     "gap": 0.07885,
+     "closing_axis": [
+      -0.0004,
+      0.9454,
+      -0.326
+     ],
+     "fingers_point": [
+      -0.0022,
+      -0.326,
+      -0.9454
+     ],
+     "joints": [
+      0.08424,
+      0.36939,
+      0.09479,
+      -2.10759,
+      -0.51559,
+      2.34388,
+      1.34774
+     ]
+    }
+   ],
+   "elapsed_s": 8.308,
+   "sha256": {
+    "front.png": "a26b47928d606d8030d62312653ede7adf3808efe996f99593a32c39fe39843e",
+    "front_mm.png": "49bffbc1489142017cbb5cde192b6a7200e849ba0f0867e6164c21aa2241e58c",
+    "oblique.png": "f6f7456aefae4203c517fbe46f8a2d61e6aae3169208fcc2027f634023159ede",
+    "oblique_mm.png": "a263d6a4f4745ece65fa2961bb5b26284740331e7eefd68b2d7436392282cc5b",
+    "obs.json": "d4d39953c017d71f1bcea1c0065d65efcd132a2acf0a87c6922f8852d10aa1d7",
+    "top.png": "39400b61f563ecd42cbd8cd964008a5c9d4076b1dbf0ea39f29a7db3f59008e7",
+    "top_mm.png": "960ef70b0a64f391a52559efd8cc01654fc1339be578200fb7fa1cf8b430c363"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      21,
+      [
+       -0.1,
+       0.06,
+       0.937,
+       90,
+       -1,
+       19,
+       0
+      ]
+     ],
+     [
+      15,
+      [
+       -0.1,
+       0.06,
+       0.937,
+       90,
+       1,
+       19,
+       0
+      ]
+     ],
+     [
+      13,
+      [
+       -0.1,
+       0.06,
+       0.983,
+       90,
+       1,
+       19,
+       0
+      ]
+     ]
+    ],
+    "note": "Rim reaches y 0.064 and z 0.951 m. Grip just below and lift.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 75,
+   "arms": [
+    {
+     "xyz": [
+      -0.09985,
+      0.05952,
+      0.98311
+     ],
+     "gap": 0.00384,
+     "closing_axis": [
+      -0.0007,
+      0.9459,
+      -0.3245
+     ],
+     "fingers_point": [
+      0.0002,
+      -0.3245,
+      -0.9459
+     ],
+     "joints": [
+      0.13736,
+      0.51349,
+      0.02066,
+      -2.09036,
+      -0.56077,
+      2.47166,
+      1.40725
+     ]
+    }
+   ],
+   "elapsed_s": 14.022,
+   "sha256": {
+    "front.png": "10a8d8e86ab3e5c61f2029e312fd8e5a3033b1b6c8c8d5d5c045800725e994ed",
+    "front_mm.png": "f6facbe446d6242ae844c86e6a853f43f8ad444c38d7b6c3106f204f7824b328",
+    "oblique.png": "48286dfd77c5e4da328ebf8315802008088ace315b1b897c7a7c678b668ecadd",
+    "oblique_mm.png": "9a1bdb3bd202bad482991a1551def25c20a86ac0639ced2e172134ed252bd3cd",
+    "obs.json": "ed2af66ac017b4385f5df5560a0c6281017db56196cf11e4d308c01449316555",
+    "top.png": "cdb99cb7edb2112ce3334edad56eb464d3b65f4f9c0f5f98bcf4df547ea46a24",
+    "top_mm.png": "7aa02cb78d42d07f6fa5672191126bedc106267f9610eeac6611ffbd5621b881"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       -0.1,
+       0.06,
+       1.031,
+       90,
+       1,
+       18,
+       0
+      ]
+     ],
+     [
+      12,
+      [
+       -0.08800000000000001,
+       0.048,
+       1.079,
+       90,
+       1,
+       16,
+       0
+      ]
+     ],
+     [
+      12,
+      [
+       -0.07600000000000001,
+       0.036,
+       1.127,
+       90,
+       1,
+       14,
+       0
+      ]
+     ],
+     [
+      12,
+      [
+       -0.064,
+       0.023999999999999994,
+       1.175,
+       90,
+       1,
+       12,
+       0
+      ]
+     ],
+     [
+      12,
+      [
+       -0.052000000000000005,
+       0.011999999999999997,
+       1.2229999999999999,
+       90,
+       1,
+       10,
+       0
+      ]
+     ]
+    ],
+    "note": "The bowl lifted with a 4 mm gap. Raise it above the cabinet before moving sideways.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 135,
+   "arms": [
+    {
+     "xyz": [
+      -0.05048,
+      0.01192,
+      1.22434
+     ],
+     "gap": 0.00374,
+     "closing_axis": [
+      -0.0009,
+      0.9848,
+      -0.1735
+     ],
+     "fingers_point": [
+      -0.0065,
+      -0.1735,
+      -0.9848
+     ],
+     "joints": [
+      0.03326,
+      0.21364,
+      0.03384,
+      -1.84904,
+      -0.2025,
+      2.03596,
+      0.9454
+     ]
+    }
+   ],
+   "elapsed_s": 19.799,
+   "sha256": {
+    "front.png": "4a21acd915f93a879ea0809aeeac2086d0cb09ab05fe75d53cf226ee2ff3a1f3",
+    "front_mm.png": "ed3d9f1ff94daff2f58da1d3ef3bb3bfe211bc991619213bd68dbc35bb2d9e58",
+    "oblique.png": "f87e7a4bdf97e7570364de7bf5e08124072c8f7b924ea58356960be206de423c",
+    "oblique_mm.png": "68b33d0cb76c0c770c7e10c36c9ddab1341af326612bbcb60f77cfa3ebbb996c",
+    "obs.json": "7f622f492cc8098500f9163adbd22672722a791b33af2745d068836d0e980daa",
+    "top.png": "cd3ec887f7738f346030aa3ffe47668a2a766f768f4152a1accb08a463518fb0",
+    "top_mm.png": "7e9c7a4e9c3e44adb0bdde6542c2c691287d33237b29dcfb8eebcbdfda6b5ecd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      10,
+      [
+       -0.038000000000000006,
+       -0.023000000000000003,
+       1.223,
+       90,
+       1,
+       8,
+       0
+      ]
+     ],
+     [
+      10,
+      [
+       -0.026000000000000002,
+       -0.05800000000000001,
+       1.223,
+       90,
+       1,
+       7,
+       0
+      ]
+     ],
+     [
+      10,
+      [
+       -0.013999999999999999,
+       -0.09300000000000001,
+       1.223,
+       90,
+       1,
+       6,
+       0
+      ]
+     ],
+     [
+      10,
+      [
+       -0.0020000000000000018,
+       -0.128,
+       1.223,
+       90,
+       1,
+       5,
+       0
+      ]
+     ],
+     [
+      10,
+      [
+       0.009999999999999995,
+       -0.163,
+       1.223,
+       90,
+       1,
+       4,
+       0
+      ]
+     ],
+     [
+      10,
+      [
+       0.022000000000000006,
+       -0.198,
+       1.223,
+       90,
+       1,
+       3,
+       0
+      ]
+     ]
+    ],
+    "note": "The bowl clears the cabinet edge. Translate above its center with a 50 mm rim offset.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 195,
+   "arms": [
+    {
+     "xyz": [
+      0.02318,
+      -0.19945,
+      1.22453
+     ],
+     "gap": 0.00366,
+     "closing_axis": [
+      -0.0016,
+      0.9989,
+      -0.0475
+     ],
+     "fingers_point": [
+      -0.0067,
+      -0.0475,
+      -0.9988
+     ],
+     "joints": [
+      -0.13022,
+      0.54378,
+      -0.1902,
+      -1.36566,
+      0.05351,
+      1.90819,
+      0.47372
+     ]
+    }
+   ],
+   "elapsed_s": 25.634,
+   "sha256": {
+    "front.png": "f20a244535f2aae035503b5fb3d12f62300db63cae7597f846841f163f97b547",
+    "front_mm.png": "e5e601dbfca559ac65ba4d14ed2c1bd84556d1c1eb805ecc72b1d988a6334536",
+    "oblique.png": "82fffcef9eaf0377c8e226406521854b8554603740c920f0976f30adfdb5c70f",
+    "oblique_mm.png": "6d59e75159ddabd58b5c06c5c63f9e9b08b949b22442ada214209a78c09f7b21",
+    "obs.json": "b8514203b5af444db6311e24deab83ee6e5f472affbac30fe01e9266c123f0c7",
+    "top.png": "cce245433da770161bce2e7c3e7e1c8bf542461d27d91c4f6c2dfb8dd9a717b3",
+    "top_mm.png": "bbb623a768bc034c5bceb4d94b01b4790608345d218aef787418aee82049ae96"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       0.022,
+       -0.198,
+       1.19,
+       90,
+       1,
+       -4,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       0.022,
+       -0.198,
+       1.169,
+       90,
+       1,
+       -7,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       0.022,
+       -0.198,
+       1.169,
+       90,
+       -1,
+       -7,
+       0
+      ]
+     ],
+     [
+      23,
+      [
+       0.022,
+       -0.198,
+       1.276,
+       90,
+       -1
+      ]
+     ],
+     [
+      22,
+      [
+       -0.083,
+       0.018,
+       1.21,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The far rim is slightly low. Level the bowl, set down and retract.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 283,
+   "arms": [
+    {
+     "xyz": [
+      -0.08742,
+      0.01552,
+      1.20602
+     ],
+     "gap": 0.07968,
+     "closing_axis": [
+      0.0031,
+      1.0,
+      -0.0033
+     ],
+     "fingers_point": [
+      0.0272,
+      -0.0033,
+      -0.9996
+     ],
+     "joints": [
+      -0.00193,
+      0.10077,
+      0.03093,
+      -2.05741,
+      -0.00886,
+      2.18533,
+      0.82279
+     ]
+    }
+   ],
+   "elapsed_s": 31.752,
+   "sha256": {
+    "front.png": "05e4bd10c08012a7fd1e66ff9fdf275c6e6212b70cd6a73b0641d9e3e2c0f642",
+    "front_mm.png": "35dbb8ac2c99509aee6b9720889af155b6979d7bc3231633a2fe00326a41a1d8",
+    "oblique.png": "8d7378c6d3a522fb257fa9ddad1f65654064b3052b01006349f125f4252fe29b",
+    "oblique_mm.png": "61bbcae0a196d3ca260ee70d1ce5012a51280ae3328addbe79f402d8f92add70",
+    "obs.json": "d43380ee372e07fbb8291e70fa9354467cd5f624090419aa1af3584f55b1c446",
+    "top.png": "65d2a035fa75bdc85b9791d9bff82e8bdffb614620c0dbe4b083200ed51e00e7",
+    "top_mm.png": "ec9b9d60ed03f0cd1b9c71ba7b28e053def7fb6be721f7ddbe9aeb71c2ed477e"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Bowl sits upright on the cabinet with arm clear.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 283,
+   "arms": [
+    {
+     "xyz": [
+      -0.08742,
+      0.01552,
+      1.20602
+     ],
+     "gap": 0.07968,
+     "closing_axis": [
+      0.0031,
+      1.0,
+      -0.0033
+     ],
+     "fingers_point": [
+      0.0272,
+      -0.0033,
+      -0.9996
+     ],
+     "joints": [
+      -0.00193,
+      0.10077,
+      0.03093,
+      -2.05741,
+      -0.00886,
+      2.18533,
+      0.82279
+     ]
+    }
+   ],
+   "elapsed_s": 35.466,
+   "sha256": {
+    "front.png": "05e4bd10c08012a7fd1e66ff9fdf275c6e6212b70cd6a73b0641d9e3e2c0f642",
+    "front_mm.png": "35dbb8ac2c99509aee6b9720889af155b6979d7bc3231633a2fe00326a41a1d8",
+    "oblique.png": "8d7378c6d3a522fb257fa9ddad1f65654064b3052b01006349f125f4252fe29b",
+    "oblique_mm.png": "61bbcae0a196d3ca260ee70d1ce5012a51280ae3328addbe79f402d8f92add70",
+    "obs.json": "ecd47b45091490b8d9dc4e20677c0034453d3be4690a7703300ee41f91f6404e",
+    "top.png": "65d2a035fa75bdc85b9791d9bff82e8bdffb614620c0dbe4b083200ed51e00e7",
+    "top_mm.png": "ec9b9d60ed03f0cd1b9c71ba7b28e053def7fb6be721f7ddbe9aeb71c2ed477e"
+   }
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,19 @@
+id,condition,seed,rmse_mm,task,goal,moves,requests,steps,ever,final,hold,positive_ticks,files_verified,qpos_error,action_error,score_match
+wave0_0,stale,1911,74.84637570423479,Lift,Lift the red block at least 10 cm off the table and hold it.,4,5,135,1,1,1,63,42,0.0,0.0,True
+wave0_1,repair,1912,0.06933764609004749,NutAssemblySquare,Pick up the square nut and seat it on the matching square peg. Release and withdraw.,20,21,584,1,1,1,49,154,0.0,0.0,True
+wave0_2,stale,1913,70.33436503265878,TwoArmHandover,"Starting with the hammer on the table, arm 0 must pick it up and pass it in the air to arm 1. End with arm 1 alone gripping the handle over 10 cm above the table.",11,12,383,1,1,1,90,91,0.0,0.0,True
+wave1_0,repair,1911,0.22476697292457784,Lift,Lift the red block at least 10 cm off the table and hold it.,4,5,105,1,1,1,43,42,0.0,0.0,True
+wave1_1,stale,1912,64.32557469110014,NutAssemblySquare,Pick up the square nut and seat it on the matching square peg. Release and withdraw.,12,13,345,1,1,1,66,98,0.0,0.0,True
+wave1_2,repair,1913,0.16567999247643478,TwoArmHandover,"Starting with the hammer on the table, arm 0 must pick it up and pass it in the air to arm 1. End with arm 1 alone gripping the handle over 10 cm above the table.",11,12,279,1,1,1,46,91,0.0,0.0,True
+wave2_0,repair,1914,0.17731930401214344,Stack,Stack the small red cube on the green cube. Release it completely and move clear.,5,6,220,1,1,1,69,49,0.0,0.0,True
+wave2_1,stale,1915,73.11560986462788,PickPlaceCan,"Pick up the can in the source bin and place it in the target grid, +x +y quadrant of the grid relative to its center. Release and withdraw.",8,9,400,1,1,1,95,70,0.0,0.0,True
+wave2_2,repair,1916,0.135928673701886,TwoArmLift,"Use both arms to lift the pot by its handles. Keep it level, with its bottom over 10 cm above the table. Hold it there.",5,6,180,1,1,1,39,49,0.0,0.0,True
+wave3_0,stale,1914,79.25255378928536,Stack,Stack the small red cube on the green cube. Release it completely and move clear.,5,6,217,1,1,1,80,49,0.0,0.0,True
+wave3_1,repair,1915,0.0864060802122546,PickPlaceCan,"Pick up the can in the source bin and place it in the target grid, +x +y quadrant of the grid relative to its center. Release and withdraw.",6,7,305,1,1,1,71,56,0.0,0.0,True
+wave3_2,stale,1916,60.84153528996254,TwoArmLift,"Use both arms to lift the pot by its handles. Keep it level, with its bottom over 10 cm above the table. Hold it there.",5,6,148,1,1,1,40,49,0.0,0.0,True
+wave4_0,stale,1917,53.63925799017496,Door,Open the hinged door by pulling its handle. Leave the door open at least 18 degrees.,10,12,324,1,1,1,74,91,0.0,0.0,True
+wave4_1,repair,1918,0.07917425216655422,PickPlaceBread,"Pick up the bread in the source bin and place it in the target grid, +x -y quadrant of the grid relative to its center. Release and withdraw.",6,7,261,1,1,1,68,56,0.0,0.0,True
+wave4_2,stale,1919,66.64320437280305,NutAssemblyRound,Pick up the round nut and seat it on the matching round peg. Release and withdraw.,10,11,408,1,1,1,122,84,0.0,0.0,True
+wave5_0,repair,1917,0.06300432482781236,Door,Open the hinged door by pulling its handle. Leave the door open at least 18 degrees.,18,18,600,0,0,0,0,133,0.0,0.0,True
+wave5_1,stale,1918,48.95476086941561,PickPlaceBread,"Pick up the bread in the source bin and place it in the target grid, +x -y quadrant of the grid relative to its center. Release and withdraw.",6,7,331,1,1,1,71,56,0.0,0.0,True
+wave5_2,repair,1919,0.06635494550966432,NutAssemblyRound,Pick up the round nut and seat it on the matching round peg. Release and withdraw.,8,9,427,1,1,1,105,70,0.0,0.0,True

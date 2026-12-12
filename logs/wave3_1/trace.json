@@ -1,0 +1,598 @@
+{
+ "task": "PickPlaceCan",
+ "seed": 1915,
+ "goal": "Pick up the can in the source bin and place it in the target grid, +x +y quadrant of the grid relative to its center. Release and withdraw.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.04277,
+      -0.1,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.148,
+   "sha256": {
+    "front.png": "e2a4078746450d0544cdd35f099795d70c0d6968b37cba461926aa03bb11fa80",
+    "front_mm.png": "ced1767e42d42f891a85f22d38ee910e50ae0a38e42cdb90627a51c81132252a",
+    "oblique.png": "aa013d3a3c48e19f1e434b671a5e01faf20a96dce69bceed641c031f1a80f2ac",
+    "oblique_mm.png": "9a7c9a275e30bec76653814291865c7529a603f7b9ae468c78730e39a0d4c548",
+    "obs.json": "e269d19d684d3521cc9b7cb4151ded41ecf5b1ffef4723dd6ac624afae6f2f09",
+    "top.png": "e3d273ba632381c0a5eb43c5fcf2f6e1b562800b9ec833cf287793596ade451f",
+    "top_mm.png": "d9bb414862f9fd9ceb524beadebfa65896d66a4d8cdf5e5372297ca312417aaf"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      30,
+      [
+       0.063,
+       -0.253,
+       0.962,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Depth places the can near x 0.063 and y -0.253. Bring the open fingers overhead.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 30,
+   "arms": [
+    {
+     "xyz": [
+      0.06223,
+      -0.25269,
+      0.96147
+     ],
+     "gap": 0.07904,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      -0.0008
+     ],
+     "fingers_point": [
+      0.0023,
+      -0.0008,
+      -1.0
+     ],
+     "joints": [
+      -0.12282,
+      0.58101,
+      -0.13331,
+      -2.07597,
+      0.15479,
+      2.65039,
+      0.41512
+     ]
+    }
+   ],
+   "elapsed_s": 16.821,
+   "sha256": {
+    "front.png": "0e85d87e03b24c2eb17bca4acd44e6b350e4927e3c438823743757037a26b7be",
+    "front_mm.png": "c686fe1f60245bea0b549a51ad456e1d2b350c72f5f86a65510fc8e23462881c",
+    "oblique.png": "3c900cb1986a29fd520aec4610bf32437083007c83d5b2a2fdf6f9b66ff11a12",
+    "oblique_mm.png": "90331e271bf7ecb8212452545aed51ffbfeddb4ea289e68cf3dbfff090fa01f6",
+    "obs.json": "dedfa3c0624a85fca3712b7c3a26308e627b053306e86a7477cd2e35691abb17",
+    "top.png": "aba50a3220cbeac03dcf0062f2183e9e80b08ab3378961e7fe58f5a587e791c7",
+    "top_mm.png": "6878460cbd27516a637d1d7cf9a18c2031bd57f30f2362256c9815fc9d28c841"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      22,
+      [
+       0.064,
+       -0.253,
+       0.865,
+       90,
+       -1
+      ]
+     ],
+     [
+      17,
+      [
+       0.064,
+       -0.253,
+       0.865,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The pads straddle the can in both side views. Descend to mid-height and close.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 69,
+   "arms": [
+    {
+     "xyz": [
+      0.06511,
+      -0.25355,
+      0.86663
+     ],
+     "gap": 0.04962,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0006,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.16659,
+      0.81936,
+      -0.0827,
+      -1.96795,
+      0.17262,
+      2.78123,
+      0.40072
+     ]
+    }
+   ],
+   "elapsed_s": 20.842,
+   "sha256": {
+    "front.png": "01fa818a278b4cab7b4b8e2028554ca60ec127e1d2249e5251f466e7c348ce1d",
+    "front_mm.png": "db98dfd98cd2fb5ebd490c34185e9f1595fb87a6abadb56f79c075cfb1663b8d",
+    "oblique.png": "fa80a167514b5dfcad32947f755b85a93de02d389bf34ec64234d35cb3e23893",
+    "oblique_mm.png": "edc3cdaefd6f3fe8685d8bf34fb7d258990b14e2506fd67bea516732d5a3072f",
+    "obs.json": "2f3d4fdf306aac4ed3757cd5892ac333f279f96cbee45418b48a45249c770840",
+    "top.png": "a5020e79972324be7ec19afd4f4560da2e77cac5430f76b43a48b4ada79fbc1b",
+    "top_mm.png": "0cee71b74c2f07a961cd45ed304fa9df343a1aac855437b670da0b114d921d65"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      8,
+      [
+       0.065,
+       -0.253,
+       0.893,
+       90,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0.065,
+       -0.253,
+       0.944,
+       90,
+       1
+      ]
+     ],
+     [
+      14,
+      [
+       0.065,
+       -0.253,
+       0.992,
+       90,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0.066,
+       -0.19,
+       0.992,
+       90,
+       1
+      ]
+     ],
+     [
+      9,
+      [
+       0.065,
+       -0.1,
+       0.992,
+       90,
+       1
+      ]
+     ],
+     [
+      14,
+      [
+       0.065,
+       0,
+       0.992,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The gap is 50 mm. Lift above the bin rim and carry the can toward the divider.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 130,
+   "arms": [
+    {
+     "xyz": [
+      0.06504,
+      0.00215,
+      0.99216
+     ],
+     "gap": 0.04962,
+     "closing_axis": [
+      0.0032,
+      1.0,
+      -0.0038
+     ],
+     "fingers_point": [
+      -0.0013,
+      -0.0038,
+      -1.0
+     ],
+     "joints": [
+      0.07298,
+      0.49127,
+      0.10161,
+      -2.1216,
+      -0.10095,
+      2.60656,
+      1.03869
+     ]
+    }
+   ],
+   "elapsed_s": 26.419,
+   "sha256": {
+    "front.png": "058c02eb6622119c11c8894336adc8d7acdcda723e408e4550f7431dbc9d73f9",
+    "front_mm.png": "94f6e43c3a36c11cba0c201ac4869919c48f63982a32e2c9d6c9a776be96bba6",
+    "oblique.png": "ad4e200777edaad9a43cd309cea64da6fcbbcc3d2080b7db0e065df9477eb78a",
+    "oblique_mm.png": "43898928f32a4bf020553674298142c4cc4af67058690a16343395d3bb974ad5",
+    "obs.json": "821f9cadeec0b0ecc8293d9d789c83af250bb567f24fd392b97442b1b6702d8e",
+    "top.png": "0c78bbce6193915ecb6793640da8ff4f1037b034519fc06b499425cb463a158b",
+    "top_mm.png": "ba65ece129b4b1795df322b94254c6b97738ffc150870389b478d31c07d3855a"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      9,
+      [
+       0.08,
+       0.085,
+       0.991,
+       90,
+       1
+      ]
+     ],
+     [
+      10,
+      [
+       0.1,
+       0.18,
+       0.988,
+       90,
+       1
+      ]
+     ],
+     [
+      10,
+      [
+       0.12,
+       0.262,
+       0.98,
+       90,
+       1
+      ]
+     ],
+     [
+      17,
+      [
+       0.151,
+       0.36,
+       0.965,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Can stays upright above the rim. Cross toward the far positive-x cell.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 176,
+   "arms": [
+    {
+     "xyz": [
+      0.15298,
+      0.36264,
+      0.96863
+     ],
+     "gap": 0.04962,
+     "closing_axis": [
+      -0.0012,
+      0.9999,
+      -0.0118
+     ],
+     "fingers_point": [
+      -0.0122,
+      -0.0118,
+      -0.9999
+     ],
+     "joints": [
+      0.54986,
+      1.41914,
+      0.24112,
+      -0.47262,
+      -0.25215,
+      1.8612,
+      1.44945
+     ]
+    }
+   ],
+   "elapsed_s": 31.864,
+   "sha256": {
+    "front.png": "5236654e4af6df9129c4f423cf8b22232e0f740c302523f18985fc28b85609a3",
+    "front_mm.png": "c0a88d6f1bf5b905fb9117bf801388eed9b4b26f50eeac58cc59472ab4067328",
+    "oblique.png": "45b2d20d5b9e38509d5325ffdd2b9288597a7d45aeccdab2ff583c875fb83d9f",
+    "oblique_mm.png": "b153a8342a02cac313e3eeb280e91a2b0da4ad023754d953eeddaadc0f1335cf",
+    "obs.json": "5d856db8e5644d9361565147693090e72d5b2f997aede5271331a0b432e7d634",
+    "top.png": "fd407f40e37d9e2da30443d0e887fd83bd1f73e12dc312b5a415cd5a7fd3d5a9",
+    "top_mm.png": "2688d1feafc2dc451ff69ed4e389e3bdcb5ed22b191b1fbdc2d57241c173c739"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      10,
+      [
+       0.153,
+       0.362,
+       0.925,
+       90,
+       1
+      ]
+     ],
+     [
+      12,
+      [
+       0.153,
+       0.362,
+       0.893,
+       90,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       0.153,
+       0.362,
+       0.873,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The can has cleared both dividers. Lower it upright near the cell floor.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 213,
+   "arms": [
+    {
+     "xyz": [
+      0.14609,
+      0.35796,
+      0.87265
+     ],
+     "gap": 0.04956,
+     "closing_axis": [
+      -0.0065,
+      0.9993,
+      0.0359
+     ],
+     "fingers_point": [
+      0.0544,
+      0.0362,
+      -0.9979
+     ],
+     "joints": [
+      0.55066,
+      1.41918,
+      0.1469,
+      -0.73911,
+      -0.18045,
+      2.21504,
+      1.45291
+     ]
+    }
+   ],
+   "elapsed_s": 38.432,
+   "sha256": {
+    "front.png": "c20e81d3bd84dd2607151cf8e2ecba0985e6acc856e13d56b9ad6a3f8009f840",
+    "front_mm.png": "485ec47a2999570c8b27dd620ad4593efadd9ca19cbc4e41b6bb49ce2457c20b",
+    "oblique.png": "be0905593fb2ae356250bdd5133c46a363f41774819db6c282fad43a67c52b3f",
+    "oblique_mm.png": "ed006e768edd5cb710966f9fbbd18b1395a95fe3cc618fceddeca853fe0f9619",
+    "obs.json": "8ee1258fd32de754ecc52ac93d6d35f2f1f2182fa7226174db2e6ff6e751c1a7",
+    "top.png": "3c74f1429b2173eb269110b450ecc87534965e528443a5f6811ce014d6a27bba",
+    "top_mm.png": "49418c7be10f02e1313955c6e23e3e38fa36321a64492b7ec323133088c1fc09"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       0.153,
+       0.362,
+       0.873,
+       90,
+       -1
+      ]
+     ],
+     [
+      16,
+      [
+       0.153,
+       0.362,
+       0.971,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       0.09,
+       0.21,
+       1.008,
+       90,
+       -1
+      ]
+     ],
+     [
+      28,
+      [
+       0.007,
+       -0.04,
+       1.035,
+       90,
+       -1
+      ]
+     ],
+     [
+      12,
+      null
+     ]
+    ],
+    "note": "The can is just above the floor inside the requested cell. Release, lift, and withdraw.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 305,
+   "arms": [
+    {
+     "xyz": [
+      0.00725,
+      -0.04009,
+      1.03518
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0001,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      -0.0008,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.03891,
+      0.25547,
+      0.07518,
+      -2.36305,
+      -0.03752,
+      2.61672,
+      0.92993
+     ]
+    }
+   ],
+   "elapsed_s": 46.1,
+   "sha256": {
+    "front.png": "f42261051140dc41100e335a7542883f28425f70567e78c26472c0ad7b6e02e7",
+    "front_mm.png": "db5812e3b4caf9b0fc6b7d5b5bd24d886999d13188a67d272a0276a7bbc8aeb1",
+    "oblique.png": "6877e350ea5699b5769e321d288153d17156b6dfbcb214c9ee9df113996059a7",
+    "oblique_mm.png": "4a32a9aa0d8563d8828aa078c45e4adbe2bd2972617bebba6a01e59efc6ac89d",
+    "obs.json": "b7b211a77f01428fd28a0d256450b1fe8a90caba1b5614aaa76347b813dc566a",
+    "top.png": "f396bc16923dcbee614e60919d87263ca1a781af261ec85482dcc9aa9368348e",
+    "top_mm.png": "01b322e7ac824a821f14c12c94273c9f2fe93ec1040443ace0935c976139eaca"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "The released can is upright in the positive-x positive-y cell with the arm clear.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 305,
+   "arms": [
+    {
+     "xyz": [
+      0.00725,
+      -0.04009,
+      1.03518
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0001,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      -0.0008,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.03891,
+      0.25547,
+      0.07518,
+      -2.36305,
+      -0.03752,
+      2.61672,
+      0.92993
+     ]
+    }
+   ],
+   "elapsed_s": 50.549,
+   "sha256": {
+    "front.png": "f42261051140dc41100e335a7542883f28425f70567e78c26472c0ad7b6e02e7",
+    "front_mm.png": "db5812e3b4caf9b0fc6b7d5b5bd24d886999d13188a67d272a0276a7bbc8aeb1",
+    "oblique.png": "6877e350ea5699b5769e321d288153d17156b6dfbcb214c9ee9df113996059a7",
+    "oblique_mm.png": "4a32a9aa0d8563d8828aa078c45e4adbe2bd2972617bebba6a01e59efc6ac89d",
+    "obs.json": "42044e7ed7c0bce2aba34226c60aa8a079d91d70859af7c3b59710364193320e",
+    "top.png": "f396bc16923dcbee614e60919d87263ca1a781af261ec85482dcc9aa9368348e",
+    "top_mm.png": "01b322e7ac824a821f14c12c94273c9f2fe93ec1040443ace0935c976139eaca"
+   }
+  }
+ ],
+ "done": true
+}

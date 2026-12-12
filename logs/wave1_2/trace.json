@@ -1,0 +1,1252 @@
+{
+ "task": "TwoArmHandover",
+ "seed": 1913,
+ "goal": "Starting with the hammer on the table, arm 0 must pick it up and pass it in the air to arm 1. End with arm 1 alone gripping the handle over 10 cm above the table.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.0,
+      -0.35277,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -1.0,
+      -0.0005,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.0,
+      0.1269,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    },
+    {
+     "xyz": [
+      -0.0,
+      0.35277,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      1.0,
+      0.0005,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0,
+      -0.1269,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.212,
+   "sha256": {
+    "front.png": "cee5b397548a946804e40c78463e69475811d91faf54d316864ff451e371d699",
+    "front_mm.png": "35b396f2cd0b91dd1548a313af6cd1ed050c5d47374ddc631006eb09a6e66835",
+    "oblique.png": "854bfe263c8d26a431adc6b8d4f16481eb94469513b006d42c6b713e7e4f6229",
+    "oblique_mm.png": "fcfcc6750c962efafa78a1727b8670ec3f97ab98a42521d22058198665153c82",
+    "obs.json": "dceb6b7766787444ab8ff6a248997e4abee797eb2b5b9b1ddaf937d89e2e4c4e",
+    "top.png": "402ccc14f3db1bfd7beed771355f558f08da095f3010ab9b3a6dc788655e7f97",
+    "top_mm.png": "0aa54624be7a91fb03313f3e4659901c8efc6a0126aaf347aa4199df5e8fa178"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      34,
+      [
+       -0.065,
+       -0.501,
+       0.914,
+       106.65,
+       -1
+      ],
+      [
+       0,
+       0.206,
+       1.061,
+       0,
+       -1
+      ]
+     ]
+    ],
+    "note": "Handle slopes about 17 degrees across the table. Approach its free end with arm 0 and open the receiving hand.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 34,
+   "arms": [
+    {
+     "xyz": [
+      -0.0578,
+      -0.49111,
+      0.91917
+     ],
+     "gap": 0.07918,
+     "closing_axis": [
+      -0.2899,
+      0.957,
+      -0.0121
+     ],
+     "fingers_point": [
+      -0.0237,
+      -0.0198,
+      -0.9995
+     ],
+     "joints": [
+      -0.33299,
+      0.61832,
+      0.69016,
+      -2.48929,
+      1.99185,
+      3.52687,
+      0.30591
+     ]
+    },
+    {
+     "xyz": [
+      -3e-05,
+      0.2068,
+      1.06043
+     ],
+     "gap": 0.07917,
+     "closing_axis": [
+      1.0,
+      0.0003,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      -0.0028,
+      -1.0
+     ],
+     "joints": [
+      -1e-05,
+      0.41186,
+      -4e-05,
+      -2.02108,
+      4e-05,
+      2.4357,
+      0.78553
+     ]
+    }
+   ],
+   "elapsed_s": 27.697,
+   "sha256": {
+    "front.png": "c4ad57ac24d4846cd99413b533013356ad43665ea8fd0ed1e8ae3229b831cd81",
+    "front_mm.png": "bccb110ccb5f036b2426e8c1c188bfc8fb3608c7ac67c8f72a5dfd90a155aa54",
+    "oblique.png": "78321a5cc95c26f36b1c415ea848e041461c5980adf33baf579b226a9375cf7c",
+    "oblique_mm.png": "ef40944318545304612d7eb3f9e6d74507ae67c6b6d1a930ce387635301aca91",
+    "obs.json": "9cebdc41823a1694815870a8dfc47908d264236df254aadb19e3eac6fc972bd2",
+    "top.png": "baf726ece241714f9805bc9900874415bedc243959ce8d4724cfb3a643e33661",
+    "top_mm.png": "c0ef2fc01f3cbf6dc735f202e3a98f4d6bfd4b0e5929d6eea8a474f3d099f90e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      23,
+      [
+       -0.065,
+       -0.501,
+       0.823,
+       106.6,
+       -1
+      ],
+      null
+     ]
+    ],
+    "note": "The free end remains stationary. Lower arm 0 around the handle and check alignment.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 57,
+   "arms": [
+    {
+     "xyz": [
+      -0.06415,
+      -0.50087,
+      0.82336
+     ],
+     "gap": 0.0797,
+     "closing_axis": [
+      -0.2864,
+      0.9581,
+      -0.0014
+     ],
+     "fingers_point": [
+      -0.0029,
+      -0.0023,
+      -1.0
+     ],
+     "joints": [
+      0.01119,
+      0.79221,
+      0.27689,
+      -2.68069,
+      0.56813,
+      3.50518,
+      1.73667
+     ]
+    },
+    {
+     "xyz": [
+      -3e-05,
+      0.20591,
+      1.06107
+     ],
+     "gap": 0.0797,
+     "closing_axis": [
+      1.0,
+      0.0002,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -1e-05,
+      0.41384,
+      -5e-05,
+      -2.01494,
+      5e-05,
+      2.42851,
+      0.78559
+     ]
+    }
+   ],
+   "elapsed_s": 34.448,
+   "sha256": {
+    "front.png": "4e507d019898c8085b8669ca82366524145799bdfd3c55cea6b8db421067976e",
+    "front_mm.png": "e6463e0ba13071a735d7845fc3a85a2e7804a7182614b67f16e0e77d649a15c3",
+    "oblique.png": "427b775cd267f0cd0b0ce4bf3c0d8f33c6e6ba77614f5d9211f99f166a843e7e",
+    "oblique_mm.png": "5bc47bceaa63bd9f47ea5015ff08fc3d927e5dd1a2930eebf65de977f5e91aa8",
+    "obs.json": "04cd8af197baa52e5af599f701a2baa7a72258f754d4c192cfdc62e609424a8d",
+    "top.png": "a07f8e74715dcdc1ddc5440109cb06f3cf7ac92b6358cf7d46fbd1c092c1ef1b",
+    "top_mm.png": "2b599295d27e785e6935e16b2b2f0f6b129eeddd810cec2e45ae163074dd833a"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       -0.065,
+       -0.501,
+       0.819,
+       106.6,
+       1
+      ],
+      null
+     ]
+    ],
+    "note": "Open pads flank the handle. Close at its middle height.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 74,
+   "arms": [
+    {
+     "xyz": [
+      -0.06432,
+      -0.50027,
+      0.81924
+     ],
+     "gap": 0.0348,
+     "closing_axis": [
+      -0.2864,
+      0.9581,
+      -0.0021
+     ],
+     "fingers_point": [
+      -0.0001,
+      -0.0022,
+      -1.0
+     ],
+     "joints": [
+      0.05949,
+      0.79559,
+      0.2145,
+      -2.68399,
+      0.44856,
+      3.49852,
+      1.85374
+     ]
+    },
+    {
+     "xyz": [
+      -3e-05,
+      0.20592,
+      1.06106
+     ],
+     "gap": 0.07986,
+     "closing_axis": [
+      1.0,
+      0.0002,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -1e-05,
+      0.41384,
+      -5e-05,
+      -2.01496,
+      6e-05,
+      2.42853,
+      0.78562
+     ]
+    }
+   ],
+   "elapsed_s": 39.991,
+   "sha256": {
+    "front.png": "e2ea3bfd20150a3e99a25b97e4908e363384dccd130e5af0c393d1d2e31bca47",
+    "front_mm.png": "df8f5f51da1d707b398228d8846a5f9c80e17a47d929a814c0c36085e43d9175",
+    "oblique.png": "4b624f9a33d7ec28576cf355c151576da349da44a767a128533a802e0ebd8906",
+    "oblique_mm.png": "968668d2c067cf6beb860cac82f6af18a235e797ef59f8b1dbd9c509e5c146fc",
+    "obs.json": "86af908e9fb60113e1ca275ed341a14a596b8b490dfc2ae8f4d4ca9c3500da30",
+    "top.png": "fe0009b74a8d0c71ce4661313a4044796c265c90b16930eeb4dedfd4d49bde18",
+    "top_mm.png": "418a4d1e6f28827b06fc67ae134bda753ef7ff2bf980e0c84c9724d033265666"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      6,
+      [
+       -0.065,
+       -0.495,
+       0.842,
+       106.6,
+       1
+      ],
+      null
+     ],
+     [
+      7,
+      [
+       -0.065,
+       -0.468,
+       0.886,
+       108,
+       1
+      ],
+      null
+     ],
+     [
+      7,
+      [
+       -0.061,
+       -0.431,
+       0.921,
+       112,
+       1
+      ],
+      null
+     ],
+     [
+      10,
+      [
+       -0.055,
+       -0.389,
+       0.958,
+       117,
+       1
+      ],
+      null
+     ]
+    ],
+    "note": "The 35 mm gap matches the handle width. Lift gently and start turning the head toward arm 1.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 104,
+   "arms": [
+    {
+     "xyz": [
+      -0.06177,
+      -0.38067,
+      0.96442
+     ],
+     "gap": 0.03479,
+     "closing_axis": [
+      -0.4472,
+      0.8939,
+      -0.0305
+     ],
+     "fingers_point": [
+      0.0117,
+      -0.0282,
+      -0.9995
+     ],
+     "joints": [
+      0.31121,
+      0.31289,
+      -0.13955,
+      -2.57456,
+      0.12757,
+      2.85236,
+      1.94778
+     ]
+    },
+    {
+     "xyz": [
+      -3e-05,
+      0.20592,
+      1.06106
+     ],
+     "gap": 0.07996,
+     "closing_axis": [
+      1.0,
+      0.0001,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -1e-05,
+      0.41384,
+      -5e-05,
+      -2.01499,
+      7e-05,
+      2.42856,
+      0.78567
+     ]
+    }
+   ],
+   "elapsed_s": 46.396,
+   "sha256": {
+    "front.png": "a1f6784cbefe438beb6c75822f7fbd73fff3909a1507bd9c5e0c66ebc54f8984",
+    "front_mm.png": "31ed99e6fb7475df7b6322b70aae6d47f90610c0fc055d77054ac8182d97ac26",
+    "oblique.png": "28949a8790530e18b7c58da5a65e70dd0a2afefce35f9606e781ba465c458ced",
+    "oblique_mm.png": "15c6a538bad854a43b661cdbbe80225ff945dcf3d8858368bac00899d0dbf125",
+    "obs.json": "ddc55981cc0b9885a1fbaa253345fe77ffc0ddb340431b70a53dca51aabbd2d5",
+    "top.png": "e1281a47c6d3396d651888dd928b058fb57fdabe47bcf275ee5fce54061a91f8",
+    "top_mm.png": "114a51faeec6117327c3b7691d0a049c6f279c4d821027357fa6facd149226e7"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      9,
+      [
+       -0.041,
+       -0.32,
+       0.997,
+       128,
+       1
+      ],
+      null
+     ],
+     [
+      9,
+      [
+       -0.03,
+       -0.26,
+       1.012,
+       141,
+       1
+      ],
+      null
+     ],
+     [
+      9,
+      [
+       -0.019,
+       -0.2,
+       1.022,
+       154,
+       1
+      ],
+      null
+     ],
+     [
+      9,
+      [
+       -0.01,
+       -0.14,
+       1.023,
+       166,
+       1
+      ],
+      null
+     ],
+     [
+      14,
+      [
+       0,
+       -0.084,
+       1.024,
+       180,
+       1
+      ],
+      [
+       0,
+       0.185,
+       1.145,
+       0,
+       -1
+      ]
+     ]
+    ],
+    "note": "The hammer has cleared the table. Turn the handle along y in small steps and raise arm 1 clear of the head.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 154,
+   "arms": [
+    {
+     "xyz": [
+      0.00067,
+      -0.07716,
+      1.02886
+     ],
+     "gap": 0.03478,
+     "closing_axis": [
+      -1.0,
+      -0.0003,
+      0.0013
+     ],
+     "fingers_point": [
+      -0.0013,
+      -0.0282,
+      -0.9996
+     ],
+     "joints": [
+      -0.00644,
+      0.84508,
+      0.00718,
+      -1.35212,
+      -0.00496,
+      2.16903,
+      0.78682
+     ]
+    },
+    {
+     "xyz": [
+      -2e-05,
+      0.1823,
+      1.14716
+     ],
+     "gap": 0.08,
+     "closing_axis": [
+      1.0,
+      0.0001,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0107,
+      -0.9999
+     ],
+     "joints": [
+      -0.0,
+      0.34494,
+      -4e-05,
+      -1.86516,
+      6e-05,
+      2.19943,
+      0.78573
+     ]
+    }
+   ],
+   "elapsed_s": 54.78,
+   "sha256": {
+    "front.png": "2093683ddcabf443f20a6fe785645bbaa08f0833b3b6993f6e0849a700e080fd",
+    "front_mm.png": "8634ae9c28a3657f682b2a02047681acfbe7ae8b7bbf6dc51249f9afd8640df6",
+    "oblique.png": "e48351e05b3bc79650083a5255dd1e82f7fe03c8a6120153d3fdba2640e6ef85",
+    "oblique_mm.png": "c34be839e24d9a97a04783569dd0d98f81031795d1775ddb4c279cf103592b01",
+    "obs.json": "922103e76cdc8fef4e99c6c89edba94a382179165d58a6755a0787a0e196d455",
+    "top.png": "126144d8467931a0b644218aebbdc8f24b18e49c0a2bd9859a8a91dca1e249bd",
+    "top_mm.png": "73cd824b7b66bfc8f01502a574c85e2d56d3ee33c4bba50526296e370a4c5039"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      22,
+      [
+       0,
+       -0.082,
+       1.024,
+       180,
+       1
+      ],
+      [
+       0,
+       0.03,
+       1.083,
+       0,
+       -1
+      ]
+     ]
+    ],
+    "note": "The handle is roughly parallel to y and dips toward the head. Bring the open hand over the exposed section.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 176,
+   "arms": [
+    {
+     "xyz": [
+      -0.00011,
+      -0.08239,
+      1.0234
+     ],
+     "gap": 0.03478,
+     "closing_axis": [
+      -1.0,
+      0.0002,
+      -0.0003
+     ],
+     "fingers_point": [
+      0.0003,
+      0.0,
+      -1.0
+     ],
+     "joints": [
+      -0.00235,
+      0.81954,
+      0.0033,
+      -1.4204,
+      -0.0034,
+      2.23994,
+      0.78806
+     ]
+    },
+    {
+     "xyz": [
+      -1e-05,
+      0.01978,
+      1.09245
+     ],
+     "gap": 0.08,
+     "closing_axis": [
+      1.0,
+      0.0001,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0498,
+      -0.9988
+     ],
+     "joints": [
+      -0.0,
+      1.11271,
+      -5e-05,
+      -0.6968,
+      6e-05,
+      1.75956,
+      0.78575
+     ]
+    }
+   ],
+   "elapsed_s": 66.671,
+   "sha256": {
+    "front.png": "2e544afca559ad69598ff47043449fd4d8e48ab4144b86fe84763406ffb5ba86",
+    "front_mm.png": "fc0a8a2b51a56353b1c67091742a9d6f67e5fa0ceb8e8a5108a0e47ae06cd766",
+    "oblique.png": "a0f26c330d34b617aa1008a937a6fdb5bec7fecf022540d8f09a310202606047",
+    "oblique_mm.png": "60594e9abb0405772b2006fa6f8b6b7af84bbe5dd7e470c8c31360763079d9f8",
+    "obs.json": "feab012fc1f437bcd5ac40e70a87f40ecc6e27ccdc5bbdb99f3d22eca5bd92fd",
+    "top.png": "14f6196f7adadbcb0b33468158ce7beb2a3c8819c059edf6c84c7265a9efff9c",
+    "top_mm.png": "9da5e1092816fddad2e3720d27eb0562f38fb0bc87a80a7aa8c1d152d47b247a"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      10,
+      [
+       0,
+       -0.082,
+       1.024,
+       180,
+       1
+      ],
+      [
+       0,
+       0.031,
+       1.045,
+       0,
+       -1,
+       0,
+       -8
+      ]
+     ],
+     [
+      15,
+      [
+       0,
+       -0.082,
+       1.024,
+       180,
+       1
+      ],
+      [
+       0,
+       0.031,
+       1.005,
+       0,
+       -1,
+       0,
+       -8
+      ]
+     ]
+    ],
+    "note": "Depth places the handle center near z 1.005 at y 0.031. Lower arm 1 with a slight wrist angle.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 201,
+   "arms": [
+    {
+     "xyz": [
+      -0.0001,
+      -0.08206,
+      1.02364
+     ],
+     "gap": 0.03478,
+     "closing_axis": [
+      -1.0,
+      0.0001,
+      -0.0002
+     ],
+     "fingers_point": [
+      0.0002,
+      -0.0012,
+      -1.0
+     ],
+     "joints": [
+      -0.0023,
+      0.82085,
+      0.00322,
+      -1.41705,
+      -0.00331,
+      2.23671,
+      0.78798
+     ]
+    },
+    {
+     "xyz": [
+      -1e-05,
+      0.01094,
+      1.022
+     ],
+     "gap": 0.08,
+     "closing_axis": [
+      1.0,
+      0.0001,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      -0.0301,
+      -0.9995
+     ],
+     "joints": [
+      -1e-05,
+      1.56419,
+      -5e-05,
+      -0.06959,
+      7e-05,
+      1.66392,
+      0.78578
+     ]
+    }
+   ],
+   "elapsed_s": 74.637,
+   "sha256": {
+    "front.png": "41e3bcfc1bb38818f1928e4498358d444773485fdc3a8e11275783572d0a9aaa",
+    "front_mm.png": "94d40004a2563194273ee808b8616b28c29e0bf2b4d2ef9000d74747b5a4183e",
+    "oblique.png": "b7f8a07f93affc4fed5f3306e7a6ae02c50a890709c0aa0ac47ccc5608a9125a",
+    "oblique_mm.png": "b9857f0b6c06b5704b453a46e0a5df02219319862effb708a7c340e315763739",
+    "obs.json": "21fd639dd8a1f80050a39080dc73841b0552add27416b8bf2c44388f9444ea0c",
+    "top.png": "2235eca2ece1cc1c7222bc2a840b18da240b3f221bd8193d8cb90d13f1612351",
+    "top_mm.png": "648a81c75642b2579fd30b32e17dd9095e98b836a6d7cb96c2bdfa2fbe95599f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       0,
+       -0.082,
+       1.024,
+       180,
+       1
+      ],
+      [
+       0,
+       0.03,
+       1.001,
+       0,
+       -1,
+       0,
+       -3
+      ]
+     ]
+    ],
+    "note": "The receiving pads are still high and slightly toward the tail. Reduce the wrist angle to refine contact height.",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 217,
+   "arms": [
+    {
+     "xyz": [
+      -0.0001,
+      -0.08207,
+      1.02363
+     ],
+     "gap": 0.03478,
+     "closing_axis": [
+      -1.0,
+      0.0001,
+      -0.0002
+     ],
+     "fingers_point": [
+      0.0002,
+      -0.0012,
+      -1.0
+     ],
+     "joints": [
+      -0.00228,
+      0.82084,
+      0.00319,
+      -1.41709,
+      -0.00326,
+      2.23673,
+      0.78793
+     ]
+    },
+    {
+     "xyz": [
+      -1e-05,
+      0.0188,
+      1.01004
+     ],
+     "gap": 0.08,
+     "closing_axis": [
+      1.0,
+      0.0001,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0072,
+      -1.0
+     ],
+     "joints": [
+      -1e-05,
+      1.57632,
+      -5e-05,
+      -0.06968,
+      6e-05,
+      1.63886,
+      0.7858
+     ]
+    }
+   ],
+   "elapsed_s": 81.818,
+   "sha256": {
+    "front.png": "db617a376340b527f325ab13d0fb954f81696781700150c15aa73912fa3f1061",
+    "front_mm.png": "bb61f01a6f9c4973b95044675a17c7fad223c1a57b72a489573e769f329bb1ca",
+    "oblique.png": "3ab21e33c874f6e424f750daa666af2fe7e249cbc08ec4d915516fa27e0b17b9",
+    "oblique_mm.png": "283c52c28a9ae0ba48b672cee8ebe5a9bd72da29da0699cfea06abddc942b414",
+    "obs.json": "d7f7e01649d04db7ca6556a8761ce3faf1d409ff4a844c78dee09f302df6800f",
+    "top.png": "bc07134f740e7365c340bc7fb7ba5569827ef42c1814a9778bd3849c7eb4bba1",
+    "top_mm.png": "de47a5341ce89d994b707af6b691858fe85fe41fb5170417f94ca52eee62dd22"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       0,
+       -0.082,
+       1.024,
+       180,
+       1
+      ],
+      [
+       0,
+       0.038,
+       0.995,
+       0,
+       1
+      ]
+     ]
+    ],
+    "note": "The handle is between arm 1 fingers and slopes down toward the head. Lower a few millimeters and close.",
+    "seq": 8
+   },
+   "frame": "f09",
+   "step": 229,
+   "arms": [
+    {
+     "xyz": [
+      -0.0,
+      -0.08186,
+      1.02381
+     ],
+     "gap": 0.03478,
+     "closing_axis": [
+      -1.0,
+      0.0003,
+      -0.0002
+     ],
+     "fingers_point": [
+      0.0002,
+      -0.0005,
+      -1.0
+     ],
+     "joints": [
+      -0.00227,
+      0.82086,
+      0.00301,
+      -1.41673,
+      -0.0031,
+      2.23711,
+      0.7879
+     ]
+    },
+    {
+     "xyz": [
+      -7e-05,
+      0.02791,
+      1.00271
+     ],
+     "gap": 0.03519,
+     "closing_axis": [
+      1.0,
+      0.0,
+      -0.0
+     ],
+     "fingers_point": [
+      -0.0,
+      0.0505,
+      -0.9987
+     ],
+     "joints": [
+      -8e-05,
+      1.58168,
+      -6e-05,
+      -0.0697,
+      3e-05,
+      1.60086,
+      0.7858
+     ]
+    }
+   ],
+   "elapsed_s": 88.099,
+   "sha256": {
+    "front.png": "fce6921b055eda63ec53d7390c2271b4acc3cf0c29085ebcdbe13f491fbab969",
+    "front_mm.png": "dc4fe6ec9db23d4900157e6d20f63a009f2bd0c74eecec678115456fb5ec2278",
+    "oblique.png": "a95e76d78e693f1e444ca826eb9adb9e65daf5b95e9f0c504093801aba8b1fc9",
+    "oblique_mm.png": "b68c2653b674716596ac027bb28d5bc374dd483d9f4b027ddc0aff39b763bf5b",
+    "obs.json": "cefc3c434e2cc38d8b7008f25815d858424598518d3b388d7910259450ddb1d7",
+    "top.png": "5ee349d7ce167c53a1e8e183d572bc5b41886c1ac64018e08cea5d5b56ba6da1",
+    "top_mm.png": "49a79855309b00c237748b51fe7770026896e897031f7db280b4eb35d2255e8b"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       0,
+       -0.082,
+       1.024,
+       180,
+       -1
+      ],
+      null
+     ],
+     [
+      20,
+      [
+       0,
+       -0.179,
+       1.12,
+       180,
+       -1
+      ],
+      null
+     ]
+    ],
+    "note": "Both gaps measure about 35 mm. Open arm 0 and move it clear while arm 1 continues gripping.",
+    "seq": 9
+   },
+   "frame": "f10",
+   "step": 261,
+   "arms": [
+    {
+     "xyz": [
+      -0.00016,
+      -0.18524,
+      1.11491
+     ],
+     "gap": 0.07886,
+     "closing_axis": [
+      -1.0,
+      0.0004,
+      -0.0003
+     ],
+     "fingers_point": [
+      0.0003,
+      0.0232,
+      -0.9997
+     ],
+     "joints": [
+      -0.00211,
+      0.3677,
+      0.00259,
+      -1.93082,
+      -0.00171,
+      2.32147,
+      0.78771
+     ]
+    },
+    {
+     "xyz": [
+      -4e-05,
+      0.02823,
+      1.00193
+     ],
+     "gap": 0.03504,
+     "closing_axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0519,
+      -0.9987
+     ],
+     "joints": [
+      -5e-05,
+      1.58263,
+      -5e-05,
+      -0.0697,
+      6e-05,
+      1.60043,
+      0.78581
+     ]
+    }
+   ],
+   "elapsed_s": 93.925,
+   "sha256": {
+    "front.png": "0c4f5b0e421c31c1fa81a4c1aa3476c08b7ff89062d01885feac9b01b8d2c43c",
+    "front_mm.png": "f91cf50bcb49a055f4593cd0d6926b52f058bdd0d704877767b68b3083000f0a",
+    "oblique.png": "26e2fee9596bd85908b8fed90677c64a5ba2dbcc7d1dac4377b128fa208d12fd",
+    "oblique_mm.png": "bab3fa323a72be480b54adc73572909a5c86b033d0fecf33bfd1547c08c31ec2",
+    "obs.json": "4ef925d7e51dea4363480133c521b9dd7063d46c932d04d9a269992529e542cf",
+    "top.png": "8e4d2e71878963a7360a89aea258ed6de526a7477f37cef2d7488124d292da49",
+    "top_mm.png": "5833c04c0ca3718500718e9dbca83582c3ef0700ea71cb3dc29a5470412d116a"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      null,
+      null
+     ]
+    ],
+    "note": "Arm 0 is clear and arm 1 alone supports the handle. Hold to verify stability.",
+    "seq": 10
+   },
+   "frame": "f11",
+   "step": 279,
+   "arms": [
+    {
+     "xyz": [
+      -0.00014,
+      -0.17918,
+      1.11986
+     ],
+     "gap": 0.07948,
+     "closing_axis": [
+      -1.0,
+      0.0003,
+      -0.0003
+     ],
+     "fingers_point": [
+      0.0003,
+      0.0006,
+      -1.0
+     ],
+     "joints": [
+      -0.0021,
+      0.38593,
+      0.00257,
+      -1.88233,
+      -0.00165,
+      2.26885,
+      0.78756
+     ]
+    },
+    {
+     "xyz": [
+      -3e-05,
+      0.02824,
+      1.00192
+     ],
+     "gap": 0.03504,
+     "closing_axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0519,
+      -0.9987
+     ],
+     "joints": [
+      -4e-05,
+      1.58264,
+      -4e-05,
+      -0.0697,
+      6e-05,
+      1.60039,
+      0.78582
+     ]
+    }
+   ],
+   "elapsed_s": 98.817,
+   "sha256": {
+    "front.png": "260faf50f0d01b9c7b75db9d97414372a66cc1d1f55a14ca7affa5d2530476e4",
+    "front_mm.png": "696610be5298c05541ff1c5e0292a18d3c8d10e9eef01b683dc05657c65aa78a",
+    "oblique.png": "a34d95b5e56e87a575ffde9dea8a31d07cb6fef81c79da53f1c445d64362c3c0",
+    "oblique_mm.png": "f97c59c395560f82e4ee92664888475bc918d521a9bdef18b742c3c1dca13197",
+    "obs.json": "869b7d84076f44194147091613b6f9110613754fe915523e6958f97f0f5eb030",
+    "top.png": "3c7e3479b7c7f441e02a9273d32a24217a27301969791fcbbd6bad2591690b41",
+    "top_mm.png": "9bd93ed1042acb1f5e960983a2b2d340014a73842c2ead60fae7cf808c9ec406"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Arm 1 alone holds the hammer after the airborne handoff. Grip height is about 20 cm above the table and the gap remains 35 mm.",
+    "seq": 11
+   },
+   "frame": "f12",
+   "step": 279,
+   "arms": [
+    {
+     "xyz": [
+      -0.00014,
+      -0.17918,
+      1.11986
+     ],
+     "gap": 0.07948,
+     "closing_axis": [
+      -1.0,
+      0.0003,
+      -0.0003
+     ],
+     "fingers_point": [
+      0.0003,
+      0.0006,
+      -1.0
+     ],
+     "joints": [
+      -0.0021,
+      0.38593,
+      0.00257,
+      -1.88233,
+      -0.00165,
+      2.26885,
+      0.78756
+     ]
+    },
+    {
+     "xyz": [
+      -3e-05,
+      0.02824,
+      1.00192
+     ],
+     "gap": 0.03504,
+     "closing_axis": [
+      1.0,
+      0.0,
+      0.0
+     ],
+     "fingers_point": [
+      0.0,
+      0.0519,
+      -0.9987
+     ],
+     "joints": [
+      -4e-05,
+      1.58264,
+      -4e-05,
+      -0.0697,
+      6e-05,
+      1.60039,
+      0.78582
+     ]
+    }
+   ],
+   "elapsed_s": 103.186,
+   "sha256": {
+    "front.png": "260faf50f0d01b9c7b75db9d97414372a66cc1d1f55a14ca7affa5d2530476e4",
+    "front_mm.png": "696610be5298c05541ff1c5e0292a18d3c8d10e9eef01b683dc05657c65aa78a",
+    "oblique.png": "a34d95b5e56e87a575ffde9dea8a31d07cb6fef81c79da53f1c445d64362c3c0",
+    "oblique_mm.png": "f97c59c395560f82e4ee92664888475bc918d521a9bdef18b742c3c1dca13197",
+    "obs.json": "379e776e10d8b3b331b6c6158ddd88830e593faeb27843a4b06d9e17fe455215",
+    "top.png": "3c7e3479b7c7f441e02a9273d32a24217a27301969791fcbbd6bad2591690b41",
+    "top_mm.png": "9bd93ed1042acb1f5e960983a2b2d340014a73842c2ead60fae7cf808c9ec406"
+   }
+  }
+ ],
+ "done": true
+}

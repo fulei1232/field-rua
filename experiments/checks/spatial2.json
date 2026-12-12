@@ -1,0 +1,1 @@
+{"task": "spatial2", "goal": "pick up the black bowl from table center and place it on the plate. End with stable completion and hold the final state.", "moves": 4, "requests": 5, "steps": 235, "ever": 1, "final": 1, "hold": 1, "positive_ticks": 78, "files_verified": 42, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

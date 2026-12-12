@@ -1,0 +1,465 @@
+{
+ "task": "object8",
+ "seed": 0,
+ "goal": "pick up the chocolate pudding and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.16358,
+      -0.0137,
+      0.25253
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0547,
+      0.9985,
+      0.0007
+     ],
+     "fingers_point": [
+      -0.1016,
+      0.0063,
+      -0.9948
+     ],
+     "joints": [
+      -0.00917,
+      -0.16796,
+      -0.023,
+      -2.46815,
+      -0.00095,
+      2.19829,
+      0.80956
+     ]
+    }
+   ],
+   "elapsed_s": 0.38,
+   "sha256": {
+    "front.png": "bad84512af7d7520dee0b397da1937def8da08a615ad93259ee379ae49084b64",
+    "front_mm.png": "82856d3be2d7cf578590476ca0519c24e1dde473cfffc8a7fcc241152509ed98",
+    "oblique.png": "b0b440cb2d21596579e57ae2b8de52e31403d61f1f4d19e7886d8c77fda99207",
+    "oblique_mm.png": "d8ead025fdf644c0b9fd859be0d79b05c4d14029d0ecd950f69d1829b85a2d74",
+    "obs.json": "a25e076e651d76d796c2e2603638299e545c0b6e11ec6d7514b0e91bdea7761d",
+    "top.png": "de5e945e670e1a5608d72c46a44911d29a38e93c1291bb82035926a042f733d6",
+    "top_mm.png": "aec11a6865eb60c076db0bdea1afc7e56b9610dcae4ffaefa21d0a0d6e852632"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      44,
+      [
+       -0.119,
+       -0.24,
+       0.09,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the brown rectangular pudding box",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 44,
+   "arms": [
+    {
+     "xyz": [
+      -0.11925,
+      -0.24014,
+      0.08984
+     ],
+     "gap": 0.07947,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0004,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.17937,
+      0.40593,
+      -0.2656,
+      -2.25923,
+      0.21896,
+      2.64263,
+      0.16828
+     ]
+    }
+   ],
+   "elapsed_s": 5.584,
+   "sha256": {
+    "front.png": "4fd2a68c87fa05d66f16a5d5e4085772c245495a09bf50c375fb0f38679571a5",
+    "front_mm.png": "4b3af05bbe172f92ff8199d7a4a71f5b2b8e43962303d9b26f578a52e2c32f2d",
+    "oblique.png": "78bf3e4ab9d9d4ae8955ad56a914999a803315b66a9ff5afb3ac17f32a26dfc0",
+    "oblique_mm.png": "9ddb6253dafd9b89fc7b93a3e7bd7d04c6ba45c2da9359046636adee5392b44a",
+    "obs.json": "92473f4090f4d07d20d52c7d31389c63c52f51c9a644d568f6385a4b760b8dd1",
+    "top.png": "68226852de8b671ceca669c2d3967cf1bf3226e1c28a9da3ebe3c40570c897d4",
+    "top_mm.png": "540a33b0abc927ba83e0792f753adc2138720d2fbab710c288e24f34aa5a8ac5"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       -0.119,
+       -0.24,
+       0.014,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       -0.119,
+       -0.24,
+       0.014,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Pinch the short dimension of the pudding box",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 86,
+   "arms": [
+    {
+     "xyz": [
+      -0.11879,
+      -0.24029,
+      0.01425
+     ],
+     "gap": 0.04584,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0006
+     ],
+     "fingers_point": [
+      -0.0004,
+      0.0006,
+      -1.0
+     ],
+     "joints": [
+      -0.24305,
+      0.59579,
+      -0.18442,
+      -2.20647,
+      0.29562,
+      2.77928,
+      0.11184
+     ]
+    }
+   ],
+   "elapsed_s": 10.959,
+   "sha256": {
+    "front.png": "2a41124a1839045378ff411d448dbb959bbb06773e3aaefa392041453190e771",
+    "front_mm.png": "fc4a2e516ba6ff10af448f03eb6a8f0b3562e17b4b7be6e2a590a6ce2ff200d7",
+    "oblique.png": "11b5f68454a73c9b4bb4a49e92c6af88f57746b65b85d55e73fb66575f59e0c7",
+    "oblique_mm.png": "469360f70550e86c62c24e6502496198b380761517cff32c46e884f32c678bfc",
+    "obs.json": "b31daf4b6bd559c17de99d5248ac03aba1a6db360847cff1073de3accd61eeba",
+    "top.png": "17602bb312aaab0f4a302419f72aa1d930e9ac357aab44619bba608fa6ad3da5",
+    "top_mm.png": "d2321f0baad60ecd54aac09987d431aa1e0170e844d6c8004088864f09019c74"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       -0.119,
+       -0.24,
+       0.076,
+       90,
+       1
+      ]
+     ],
+     [
+      33,
+      [
+       -0.119,
+       -0.24,
+       0.246,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift with the pads held at box width",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 136,
+   "arms": [
+    {
+     "xyz": [
+      -0.11891,
+      -0.23996,
+      0.24604
+     ],
+     "gap": 0.04584,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      -0.0004,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.12207,
+      0.08342,
+      -0.34375,
+      -2.21441,
+      0.03733,
+      2.29222,
+      0.29667
+     ]
+    }
+   ],
+   "elapsed_s": 16.411,
+   "sha256": {
+    "front.png": "259a1161462ad00be59a94a5dccb3bacb39fa1f06235abdc71b1478a12d3e87f",
+    "front_mm.png": "b081fe83b849849e09888bbd09abbd2cc365c8436654ca6e484f91d485330985",
+    "oblique.png": "3d5cf2cad8bbac4a7dffaa5b1ca3c22502cfc0603f1d0b220fe6e286674304e3",
+    "oblique_mm.png": "cf5fdae2705d70834c16f29d08a74e9c6da62ad20689e8ea337bed05665a8356",
+    "obs.json": "e00b88c99bde00a75147e5f594a287d735486cadd9996d086d9c643e0d2f6f31",
+    "top.png": "247c8c5a5a4d4fdb2f9a05583b4f3d63bd8a81b00beb833477159981444c7bb8",
+    "top_mm.png": "c4b9fd09eec27f5b5b9397d78dddb42a4cf19c5ddcb192290ac1fa0bdc0c6b4e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.077,
+       -0.07,
+       0.246,
+       90,
+       1
+      ]
+     ],
+     [
+      25,
+      [
+       -0.03,
+       0.096,
+       0.246,
+       90,
+       1
+      ]
+     ],
+     [
+      34,
+      [
+       0.013,
+       0.251,
+       0.246,
+       90,
+       1
+      ]
+     ],
+     [
+      24,
+      [
+       0.013,
+       0.251,
+       0.12,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Carry the pudding box above the other items and lower over basket center",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 244,
+   "arms": [
+    {
+     "xyz": [
+      0.01288,
+      0.25111,
+      0.11993
+     ],
+     "gap": 0.04584,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.0003,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.19759,
+      0.62547,
+      0.21179,
+      -1.76287,
+      -0.17777,
+      2.37,
+      1.28441
+     ]
+    }
+   ],
+   "elapsed_s": 23.78,
+   "sha256": {
+    "front.png": "ab017b8da4435c24f70c779853a708da76d731077c09bddf6ce532d24c9262c3",
+    "front_mm.png": "96400d32ca60a4bbec36845eeef1f36643a4ace4ee55dfd1d7188ecb4018ad0b",
+    "oblique.png": "331c53a126140b9dc14ae40197f3c7e9685e470429248d92d01ac5d28f4457ba",
+    "oblique_mm.png": "1433e47da090c72d7ec8d570b1fe8854dd15f12ac7e17bbcb24f8802163dca67",
+    "obs.json": "b12ffb255ae7d83e1b974f189ac80687a1b31799073a6d8201479b68c1d59333",
+    "top.png": "bbd5f99271263fef517535cbf6926bb242bfae30c0484c227436963c5175a7d4",
+    "top_mm.png": "b10a5a0e2d004e696a5346e2e7dae5db965876474a0208d6db5c97136d4a63d4"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       0.013,
+       0.251,
+       0.12,
+       90,
+       -1
+      ]
+     ],
+     [
+      24,
+      [
+       0.013,
+       0.251,
+       0.253,
+       90,
+       -1
+      ]
+     ],
+     [
+      43,
+      [
+       -0.145,
+       0.0,
+       0.26,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Release inside the rim and move the fingers away",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 329,
+   "arms": [
+    {
+     "xyz": [
+      -0.14465,
+      -8e-05,
+      0.26029
+     ],
+     "gap": 0.0799,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0014,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00217,
+      -0.17427,
+      -0.0024,
+      -2.47509,
+      -0.00027,
+      2.29947,
+      0.78562
+     ]
+    }
+   ],
+   "elapsed_s": 29.092,
+   "sha256": {
+    "front.png": "58bfa88f48fc07a82cd5baaac92a9a5db1a7bffaaa4c0057ed2734b3397f9d09",
+    "front_mm.png": "453d3ce18d307aff63b02aa0e52ce079b562a94a6e969dfa8ee0d8b0f022d90c",
+    "oblique.png": "d71cd26dcab6e0bf881d2d7a15f179710dbbfcaa1421af56d4fdcd3c8318deb4",
+    "oblique_mm.png": "34c09ef81e8b04acb43699b6c5d0ddeed0aa84f3b633ae2e1e69fd429a299336",
+    "obs.json": "572a32bed2eba7895d6db0df54ac189b3bfaf9b80df61d452ab86abd8a943a5b",
+    "top.png": "13c2b065fcde2583ebb9575941d94fad5197e8b32d8bb80769e352d1822891d7",
+    "top_mm.png": "0eef8cc421cd7d4f46f580f8ac3cf0d449ee8a1c43e1ae5ec073cf59c814cbe6"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Brown pudding box remains flat inside basket",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 329,
+   "arms": [
+    {
+     "xyz": [
+      -0.14465,
+      -8e-05,
+      0.26029
+     ],
+     "gap": 0.0799,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0014,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00217,
+      -0.17427,
+      -0.0024,
+      -2.47509,
+      -0.00027,
+      2.29947,
+      0.78562
+     ]
+    }
+   ],
+   "elapsed_s": 32.454,
+   "sha256": {
+    "front.png": "58bfa88f48fc07a82cd5baaac92a9a5db1a7bffaaa4c0057ed2734b3397f9d09",
+    "front_mm.png": "453d3ce18d307aff63b02aa0e52ce079b562a94a6e969dfa8ee0d8b0f022d90c",
+    "oblique.png": "d71cd26dcab6e0bf881d2d7a15f179710dbbfcaa1421af56d4fdcd3c8318deb4",
+    "oblique_mm.png": "34c09ef81e8b04acb43699b6c5d0ddeed0aa84f3b633ae2e1e69fd429a299336",
+    "obs.json": "0146f46a5db52a6b2c794ea87e828e9f9df89a8c078a2551166ac818ad97511f",
+    "top.png": "13c2b065fcde2583ebb9575941d94fad5197e8b32d8bb80769e352d1822891d7",
+    "top_mm.png": "0eef8cc421cd7d4f46f580f8ac3cf0d449ee8a1c43e1ae5ec073cf59c814cbe6"
+   }
+  }
+ ],
+ "done": true
+}

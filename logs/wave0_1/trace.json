@@ -1,0 +1,1502 @@
+{
+ "task": "NutAssemblySquare",
+ "seed": 1912,
+ "goal": "Pick up the square nut and seat it on the matching square peg. Release and withdraw.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.10277,
+      0.0,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.187,
+   "sha256": {
+    "front.png": "97b730734744f5e9fa1dc9bfcc6e79197e9da14e72126a735b44130c4f8b04e2",
+    "front_mm.png": "1ce4675b696fc07bf78de0d6a731c115cbddaac1ccb254cfa631f61d81f92125",
+    "oblique.png": "6c12b56c17ad224dbcada0139387b2f74afbedf5a60f1917508fabba694e060d",
+    "oblique_mm.png": "2e52df62746fab7c7d60fdb1428600269496b78b5256f681ad277ecd27116008",
+    "obs.json": "5c77fa77c89725dbbd5b1ded7db9e2ff731b1c6ef7f547ec14325b653aa28a78",
+    "top.png": "6c6dd6d9b7acc9c44cda967b182a68a2921cfcc387fab0d381e9330daed4e031",
+    "top_mm.png": "d66c9d38a50cf938834b608ca653ff571fd6795ed034add27e41e39daa64c640"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       -0.11,
+       -0.092,
+       1.012,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Shift open hand aside for a clear depth measurement of the nut and peg",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 14,
+   "arms": [
+    {
+     "xyz": [
+      -0.10752,
+      -0.09342,
+      1.01352
+     ],
+     "gap": 0.07799,
+     "closing_axis": [
+      -0.0025,
+      1.0,
+      0.0034
+     ],
+     "fingers_point": [
+      -0.0079,
+      0.0034,
+      -1.0
+     ],
+     "joints": [
+      -0.06104,
+      0.21247,
+      -0.13198,
+      -2.51978,
+      0.07241,
+      2.72117,
+      0.52694
+     ]
+    }
+   ],
+   "elapsed_s": 14.586,
+   "sha256": {
+    "front.png": "b4ec153ca8e0b00ad4fb1c416783b36ff3b0352262343a3ef77a6aef78b2041f",
+    "front_mm.png": "7fc450ba5d50c8bf626f11e03c253b250c3db48a139267d029f5a2d8173b93d5",
+    "oblique.png": "822fabf16a04ef4026de66c81b40ee99b1ed94d842bcc6fc34d59458594d9c20",
+    "oblique_mm.png": "cc47367346a1dccb723ff1b8ca318b6c6e6b3bca7945f376b0b21bfbd2bc7bb6",
+    "obs.json": "c215f4c3fdfd62f53352d5f005ccbedc8946a22821e92a5faa47eb551c87c058",
+    "top.png": "cd69294e73267af6106167e7a54294643b8f3e03f09eb71b7f084900ab464a7f",
+    "top_mm.png": "a1295b54d1e00f22abf8289ba6f69560a600726a2bdf82872a1b6f7fbb49ca10"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      28,
+      [
+       -0.052,
+       0.1415,
+       0.898,
+       88,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the protruding handle with the pads parallel to its sides",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 42,
+   "arms": [
+    {
+     "xyz": [
+      -0.05251,
+      0.14406,
+      0.89803
+     ],
+     "gap": 0.07944,
+     "closing_axis": [
+      0.038,
+      0.9993,
+      -0.004
+     ],
+     "fingers_point": [
+      -0.0008,
+      -0.004,
+      -1.0
+     ],
+     "joints": [
+      0.16217,
+      0.64669,
+      0.08715,
+      -2.21763,
+      -0.19999,
+      2.85543,
+      1.24782
+     ]
+    }
+   ],
+   "elapsed_s": 28.273,
+   "sha256": {
+    "front.png": "0cb9ac01d1e2bd8b438ad030a327850bb1ce9b9bfb162acc5bf1acd3a9a0d466",
+    "front_mm.png": "166261a14fa122bb4627b087b44f3e576545c4baee8b21e471efbc5ecad9a667",
+    "oblique.png": "ecdfda45959a4f380f667cb5f6f1f33059063d10800cc873f4c7c2f44c6c022c",
+    "oblique_mm.png": "ce92a77d802f69b63f5c777af0a86be8b12daacc4e2d93103d9974d8ccbbe5fd",
+    "obs.json": "c2fd7f698ca7affd61c0ceef02f835afa30cdd43743a317801e3a1ad9a6be289",
+    "top.png": "72b86794087d491b769de27a75305948bffbc5d9af63d2b584b5ef13fc02f629",
+    "top_mm.png": "788612ba6de5a879ef6df3eefbb3f2e874c5896ceb3d240e6a909b3028f6979b"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       -0.052,
+       0.1415,
+       0.831,
+       88,
+       -1
+      ]
+     ],
+     [
+      17,
+      [
+       -0.052,
+       0.1415,
+       0.831,
+       88,
+       1
+      ]
+     ]
+    ],
+    "note": "Descend around the handle and close just above the table",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 77,
+   "arms": [
+    {
+     "xyz": [
+      -0.05206,
+      0.14171,
+      0.83098
+     ],
+     "gap": 0.03023,
+     "closing_axis": [
+      0.0352,
+      0.9994,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.0002,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.20531,
+      0.83188,
+      0.04098,
+      -2.12718,
+      -0.16589,
+      2.95628,
+      1.21712
+     ]
+    }
+   ],
+   "elapsed_s": 32.367,
+   "sha256": {
+    "front.png": "a922a575fc0964426e108545830922ec28cd20d58d6bda29d4f99b6c2fafe339",
+    "front_mm.png": "ce99b484e87c38afd651bb3a996954961a54b14a0f9d0d33b582a86c942758a3",
+    "oblique.png": "28e167f04a4df0c83e7d32c409e4a484a75c90d3f06188ad7fecde3c16b2cabc",
+    "oblique_mm.png": "a60bb2f6978d780cba16bbd5b29a11b2661469d3d3c992c5c6290b8838145ff7",
+    "obs.json": "47368b4624874b660d42f85a456476a5d1e25cb4030bd6a5ceab2a1b5fcc9a12",
+    "top.png": "ac210ba2682a836c270a16ee672f42757fc0ec0392f52b2f4521f9f16b13d0f0",
+    "top_mm.png": "16ddbef80689d5d52fadf3226f4cbfdecfe4e8f09d08f2595a273de22f5acce7"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      6,
+      [
+       -0.052,
+       0.1415,
+       0.851,
+       88,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       -0.052,
+       0.1415,
+       0.883,
+       88,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       -0.052,
+       0.1415,
+       0.917,
+       88,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       -0.052,
+       0.1415,
+       0.95,
+       88,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       -0.052,
+       0.1415,
+       0.981,
+       88,
+       1
+      ]
+     ],
+     [
+      12,
+      [
+       -0.052,
+       0.1415,
+       1.005,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The gap is 30 mm. Lift the nut above the peg and square the wrist",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 119,
+   "arms": [
+    {
+     "xyz": [
+      -0.05171,
+      0.14116,
+      1.00509
+     ],
+     "gap": 0.03023,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0007,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.10804,
+      0.36725,
+      0.15178,
+      -2.29799,
+      -0.11596,
+      2.65804,
+      1.13807
+     ]
+    }
+   ],
+   "elapsed_s": 38.316,
+   "sha256": {
+    "front.png": "22d5de94b700adbaec05e8e5f4dc589be3f68ec02b731d406acf248114387928",
+    "front_mm.png": "d59f10789c9e63d5c8dc693b6f17f558b97c8e3764e7c985aa485393b813d3e7",
+    "oblique.png": "202cce99cb611270f778780196276a85b12630d15d9b5e51d0c8a7e68ec22bb4",
+    "oblique_mm.png": "cb4e2b77208e2241aa9afa851c108a12f71fdc192506ad234ee7a010253feaf9",
+    "obs.json": "23caaa73ada4cf049b4b440f2502d7fe859d1018dd9ca21c77feb9027c4f5508",
+    "top.png": "f7b503d1df3dc70ed700d511b816f13949a114b0f41d80a69cd305af23d56b3c",
+    "top_mm.png": "c108829cb424993d6861383e7be780f5708f4bdd1212d7642d5f60b158d59839"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      6,
+      [
+       -0.0177,
+       0.13735,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.0166,
+       0.1332,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.0509,
+       0.12905,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.0852,
+       0.1249,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.1195,
+       0.12075,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.1538,
+       0.1166,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.1881,
+       0.11245,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.2224,
+       0.1083,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.2567,
+       0.10415,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      6,
+      [
+       0.291,
+       0.1,
+       1.005,
+       90,
+       1
+      ]
+     ],
+     [
+      16,
+      [
+       0.291,
+       0.1,
+       0.993,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "The lifted nut is level. Translate its center toward the square peg while preserving the handle offset",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 195,
+   "arms": [
+    {
+     "xyz": [
+      0.25953,
+      0.09605,
+      0.96388
+     ],
+     "gap": 0.03023,
+     "closing_axis": [
+      -0.0013,
+      0.9998,
+      0.0203
+     ],
+     "fingers_point": [
+      0.1613,
+      0.0202,
+      -0.9867
+     ],
+     "joints": [
+      0.10291,
+      1.28669,
+      0.02978,
+      -0.76416,
+      -0.03247,
+      2.21398,
+      0.91251
+     ]
+    }
+   ],
+   "elapsed_s": 44.281,
+   "sha256": {
+    "front.png": "7c5d5c86179963e8151313b745a873fb6f6ae28e7805f90483a363e9f5897b38",
+    "front_mm.png": "1587286a14bd88c81a2dd8814565cc50a1581f5c15771d921ff5598cf772697a",
+    "oblique.png": "6e9e41562c7683bb008b48f975a6a62468c20eff4fda9e1780be355d98045b57",
+    "oblique_mm.png": "421f88d5419e16d40fbc51ef45b29e746c76b81c5103dcc424afbd63f86782c6",
+    "obs.json": "d3a0b4a6012f0e551ed271fbb005284363a9f34bbd4b03694e9e4eafe0c91cf5",
+    "top.png": "840e0a2284cb04ce6a7afd6d444403ad63575f4327289e5c98dc865b07f0b7e2",
+    "top_mm.png": "4d8433e7d558e97c834db19f2d4bf55a63401894593c2d50dac4ba5c8365535c"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.27,
+       0.1,
+       0.979,
+       90,
+       1,
+       0,
+       17
+      ]
+     ],
+     [
+      17,
+      [
+       0.289,
+       0.1,
+       0.967,
+       90,
+       1,
+       0,
+       19
+      ]
+     ]
+    ],
+    "note": "Arm stops short of the target. Angle fingers forward to extend reach while clearing the peg",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 226,
+   "arms": [
+    {
+     "xyz": [
+      0.15612,
+      0.0914,
+      0.86869
+     ],
+     "gap": 0.03136,
+     "closing_axis": [
+      0.0717,
+      0.9951,
+      -0.0687
+     ],
+     "fingers_point": [
+      0.7566,
+      -0.0992,
+      -0.6463
+     ],
+     "joints": [
+      0.17447,
+      1.24752,
+      0.13316,
+      -1.54374,
+      0.63323,
+      3.75264,
+      0.28469
+     ]
+    }
+   ],
+   "elapsed_s": 53.177,
+   "sha256": {
+    "front.png": "b201a2c79e07eebc53dba25ceaea12ec4c433749eb60f0363f3d57e942a121bf",
+    "front_mm.png": "f55bdf6762326953be7971cf827c12f76575b15b5a5085aa766d6c2151945241",
+    "oblique.png": "98c10df2782afae88de41dbb38c66f7175a2291fbedb96607d749ac8efabc0cb",
+    "oblique_mm.png": "c32dac237657110f1f7c7dd8343bce571b586eee1176dd8e8627825dc7b03be2",
+    "obs.json": "e147f7a8c25e0c5913801a942d3f0c33ba674f6c37abebd0f5665ec48bd9f07e",
+    "top.png": "0468f4cecb34565f6c726b72ead1d7f03a2f4c1c7d2d5b66f1bf0c2bff5e8ed1",
+    "top_mm.png": "12995c79a15f6967d77df83ce6c29ff49e33beced5891d1bf5962c04a6d7e8c6"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       0.102,
+       0.072,
+       1.014,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Nut still in hand beside peg. Bring wrist inward to regain a vertical approach",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 251,
+   "arms": [
+    {
+     "xyz": [
+      -0.02504,
+      0.00865,
+      0.9161
+     ],
+     "gap": 0.03004,
+     "closing_axis": [
+      -0.0159,
+      0.9916,
+      0.1281
+     ],
+     "fingers_point": [
+      0.1474,
+      0.129,
+      -0.9806
+     ],
+     "joints": [
+      -0.53265,
+      1.009,
+      0.74241,
+      -1.70912,
+      2.25033,
+      3.75283,
+      -1.72673
+     ]
+    }
+   ],
+   "elapsed_s": 60.005,
+   "sha256": {
+    "front.png": "d67ca161a0b0a56787a46b9c88f2322ef718f2f137e35563c183bccb5ec099af",
+    "front_mm.png": "00cb10cc6014e2e9760865c11b28d71ff5c98aafc177bc1745f3699e7102c4b9",
+    "oblique.png": "26955daaede60db3c2390420859a9553ccf0ae4af26b7c9b39dffeb76c0e02bd",
+    "oblique_mm.png": "a8d6d5d2750843bd0595587ac5b947117d6f7ab8fff3b24f03ae9ea655ee98d2",
+    "obs.json": "ec505f6a04cd5e4c12388fd6135bb0883a715c0162fa50f83dc535d971c939d4",
+    "top.png": "213bda11ccf833f0c211a3d264fa57ff32fdba699d0617f69375f28f358c0036",
+    "top_mm.png": "8429f131cda49bd8388d68145cc29f89c575d6a4d4af303457f65253d55f3d7d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       0.112,
+       0.059,
+       0.998,
+       55,
+       1
+      ]
+     ],
+     [
+      18,
+      [
+       0.112,
+       0.059,
+       0.998,
+       15,
+       1
+      ]
+     ]
+    ],
+    "note": "Rotate the handle toward the near side to reduce required reach",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 293,
+   "arms": [
+    {
+     "xyz": [
+      -0.00391,
+      0.01227,
+      0.92815
+     ],
+     "gap": 0.03022,
+     "closing_axis": [
+      0.9504,
+      0.2565,
+      0.1757
+     ],
+     "fingers_point": [
+      0.174,
+      0.0295,
+      -0.9843
+     ],
+     "joints": [
+      -0.34884,
+      0.95014,
+      0.57655,
+      -1.6305,
+      2.34094,
+      3.75284,
+      -0.41564
+     ]
+    }
+   ],
+   "elapsed_s": 66.234,
+   "sha256": {
+    "front.png": "7541506ca286a8c8c91c45f47d0856d6b131aa1c972ae34ff3085f7929557990",
+    "front_mm.png": "f6fdf8177d16e562819c00d713261f7267fd2b8f884ac458f0aab22ed0109c17",
+    "oblique.png": "565e0c156d91d25484ef2820361f142f98fb6acbe216588278ed1bc0fec2669d",
+    "oblique_mm.png": "261dcfc6ffec5da88b76627ffea4188b7cd64c5fc83c62032ac206f2a81ba6d4",
+    "obs.json": "4840a59db1af3b981bfd5120d8e17c310ab4a47ef3eec313348c91dcfcbf85f1",
+    "top.png": "e8c742ccd5d4b58206a8888ff72199851680b55164c1765e23323f4e57deed63",
+    "top_mm.png": "99cf8916b6ec79ae083c5419a003176e1b5045ce7d3a823c7b7d1d4a25a25547"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      21,
+      [
+       0.101,
+       0.039,
+       1.035,
+       0,
+       1,
+       -13,
+       0
+      ]
+     ]
+    ],
+    "note": "Yaw is nearly aligned. Raise with a slight forward angle to clear the peg",
+    "seq": 8
+   },
+   "frame": "f09",
+   "step": 314,
+   "arms": [
+    {
+     "xyz": [
+      0.06342,
+      0.03254,
+      1.00452
+     ],
+     "gap": 0.03022,
+     "closing_axis": [
+      0.9344,
+      -0.0035,
+      0.3563
+     ],
+     "fingers_point": [
+      0.3557,
+      0.0662,
+      -0.9323
+     ],
+     "joints": [
+      -0.38303,
+      0.89848,
+      0.69659,
+      -1.53957,
+      2.26576,
+      3.75285,
+      -0.11724
+     ]
+    }
+   ],
+   "elapsed_s": 72.365,
+   "sha256": {
+    "front.png": "a3a31f0d02d8c0b2ce5bef9c880db7c171dc20c65ad552e98f8c746ff01c8b57",
+    "front_mm.png": "4ff53cad03a9fc11d2950a4a1b3b6b10f9e08558975157b2f1f3e7cb29a8c96d",
+    "oblique.png": "1a45e689851157e14a1bf8ca4c04501bcb528a2fe895ec7fa5ee41e24f83c86e",
+    "oblique_mm.png": "ff95337ba32f32fbdeb580c211e41fd0f6183328fb4d482ee213bae6ea110bf6",
+    "obs.json": "74515aa03ea23901cec23b9afa7283d84adf8996350320dd1a331b51fe4c8a45",
+    "top.png": "7e2bdd9098a8b9fa92081bf83195acdb3d443aaf651e1fcbcf31c595832d16ac",
+    "top_mm.png": "b3ee3cf59a4c254781c005e1f3cba6f252b3527f9caceb23bc24bb98953e2eba"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      28,
+      [
+       0.224,
+       0.039,
+       1.058,
+       0,
+       1,
+       -24,
+       0
+      ]
+     ]
+    ],
+    "note": "Nut remains securely held. Move outward at clearance height and check wrist feedback",
+    "seq": 9
+   },
+   "frame": "f10",
+   "step": 342,
+   "arms": [
+    {
+     "xyz": [
+      0.17222,
+      0.03403,
+      1.00465
+     ],
+     "gap": 0.03022,
+     "closing_axis": [
+      0.8373,
+      -0.0044,
+      0.5467
+     ],
+     "fingers_point": [
+      0.5458,
+      0.0631,
+      -0.8355
+     ],
+     "joints": [
+      -0.29026,
+      1.14781,
+      0.74773,
+      -1.10358,
+      2.08349,
+      3.75286,
+      -0.15451
+     ]
+    }
+   ],
+   "elapsed_s": 78.467,
+   "sha256": {
+    "front.png": "22341ad5bd377d2b7378d8eb584cbe27bbde2fddbb926ab37d13fb6942d3a5e6",
+    "front_mm.png": "f16366b67269a1cb2ea58d26a8aaafc74a1780cd68bfbbe9891afefa16f6b415",
+    "oblique.png": "e66c3d86b135f91ba6c65ccbd9791e6fbb37bdfb1e6fb3e3422bf969809ea261",
+    "oblique_mm.png": "8c675f3f2b3ba529a6050e79270bb161450ae496176f2849f392ec113783d33c",
+    "obs.json": "c290186a6d8165532d98f87f8ebe7640435bca9744ff8975c5cd4f2bb5d3dbe8",
+    "top.png": "acb2469a15a762b2d74daec3fa0dd8a1a6a4e8cd9e90b6009827eeb3c58f6755",
+    "top_mm.png": "10742d59b74da8ce455885ed455557c94cbc2338df2344d2f2606c3ccf42ac54"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       0.029,
+       0.035,
+       1.14,
+       0,
+       1,
+       15,
+       0
+      ]
+     ]
+    ],
+    "note": "The wrist is bent at full extension. Lift inward to restore a level nut",
+    "seq": 10
+   },
+   "frame": "f11",
+   "step": 367,
+   "arms": [
+    {
+     "xyz": [
+      -0.16346,
+      0.02514,
+      1.00289
+     ],
+     "gap": 0.03023,
+     "closing_axis": [
+      0.9996,
+      -0.0095,
+      -0.0256
+     ],
+     "fingers_point": [
+      -0.0248,
+      0.0744,
+      -0.9969
+     ],
+     "joints": [
+      -0.51146,
+      0.56237,
+      0.66685,
+      -2.1419,
+      2.67723,
+      3.75283,
+      -0.30336
+     ]
+    }
+   ],
+   "elapsed_s": 86.737,
+   "sha256": {
+    "front.png": "ab68a28abaa18cedce9a604742a833cbb39e55f7cd1ec578b1f4876ecde23283",
+    "front_mm.png": "ea9b508a5168a73fcc7bff3052a8b62c3f65a232cd4175ea819f91b67e3f8468",
+    "oblique.png": "9eb1197c456ef018855e3abcca0cf0a305d5de85a79b12044cbbb5dc5f4baab6",
+    "oblique_mm.png": "ad2836a86fa4905b5e2cd39753b49e2b4d858a3dbcb677a740e294e5b4fc0a34",
+    "obs.json": "1abcc11c5c444539baee46819a5352a100947b66286a5516d3307ed7e0a2065d",
+    "top.png": "d115b4698ae96a24d294580f7d32aea71742fc01e0643f635e546e009cfbf84a",
+    "top_mm.png": "4d9d7dee74a5f3ad2fe8a3b676f38ac1bd9f4f699ff4c5c1f9a4253531b73639"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       0.07,
+       0.136,
+       0.991,
+       0,
+       1,
+       -30,
+       32
+      ]
+     ]
+    ],
+    "note": "Bend the wrist toward the far edge while maintaining the grasp",
+    "seq": 11
+   },
+   "frame": "f12",
+   "step": 391,
+   "arms": [
+    {
+     "xyz": [
+      0.07198,
+      0.14812,
+      0.99631
+     ],
+     "gap": 0.03021,
+     "closing_axis": [
+      0.8754,
+      0.0069,
+      0.4834
+     ],
+     "fingers_point": [
+      0.415,
+      0.5022,
+      -0.7587
+     ],
+     "joints": [
+      -0.67269,
+      1.26578,
+      1.23045,
+      -1.62985,
+      1.91111,
+      3.66122,
+      -0.10434
+     ]
+    }
+   ],
+   "elapsed_s": 95.048,
+   "sha256": {
+    "front.png": "298dd5886b472b41eb7df410c7fa5c21f11cd339995767264f3d06444ce2e6c0",
+    "front_mm.png": "ce91fddf5f9ed9b31ba2c5c12e36e925110a469aa54f709ff64aa51eda825e05",
+    "oblique.png": "9a4e5c6388983c83322036e21cd2deea59a232926248187ba4c6a10b36bfbc70",
+    "oblique_mm.png": "ee6cba8e267c3fdfaf49f8e4221f5ce7136f8b86317f3e22589946298547859d",
+    "obs.json": "133e4dc8e01c2e52a0358af6f5d445c8f2095b977f04db90bde160d34c414a1c",
+    "top.png": "98133753a9f80d2645442a7e04f877882b9539e20258ff6b6ef77103059df6a2",
+    "top_mm.png": "0c4e8aa5d0124227a003077404aaaf9ff2d478c1635119ba114d5a56178ffd3f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       0.257,
+       0.107,
+       1.015,
+       0,
+       1,
+       -20,
+       24
+      ]
+     ]
+    ],
+    "note": "The wrist moves freely at this angle. Extend toward the peg",
+    "seq": 12
+   },
+   "frame": "f13",
+   "step": 411,
+   "arms": [
+    {
+     "xyz": [
+      0.15082,
+      0.14235,
+      0.95515
+     ],
+     "gap": 0.03022,
+     "closing_axis": [
+      0.8767,
+      -0.0677,
+      0.4763
+     ],
+     "fingers_point": [
+      0.4576,
+      0.4227,
+      -0.7823
+     ],
+     "joints": [
+      -0.36269,
+      1.42493,
+      1.07897,
+      -0.98427,
+      2.22761,
+      3.75287,
+      -0.46595
+     ]
+    }
+   ],
+   "elapsed_s": 99.958,
+   "sha256": {
+    "front.png": "bd3755156a0e29b5dfaa138da4bfe872c6cf1c6d56866206f8872ae569132c77",
+    "front_mm.png": "d5c95e42f99361700110dfbdd45b2ba5ae088e546cc79c438820946a70fc45f4",
+    "oblique.png": "2db112c321d8e924ccbf0ec8269d8d1f195243fabfde5cccaae11da015c74f51",
+    "oblique_mm.png": "cc93ca37ef0ee688538dd481a4765a745c4711bc0ddf7bb661ed4726dd0cf767",
+    "obs.json": "e24b73f861b05a528394f4d3d813c7db89ca382f6318e440dd21d927560f22dd",
+    "top.png": "cf7a40bc68206c9561b4ba47a60a80359918af71d0e730c0fe5b0ebbb099ad74",
+    "top_mm.png": "48ad8e168cb9daf70eb97c44e6c62ed2e12556a08219137d8ff633ec415efa88"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       0.216,
+       0.039,
+       1.026,
+       0,
+       1,
+       -58,
+       0
+      ]
+     ]
+    ],
+    "note": "Maintain height while shifting the grip directly above the near side of the peg",
+    "seq": 13
+   },
+   "frame": "f14",
+   "step": 436,
+   "arms": [
+    {
+     "xyz": [
+      0.24492,
+      0.04014,
+      1.08388
+     ],
+     "gap": 0.03018,
+     "closing_axis": [
+      0.5956,
+      -0.0072,
+      0.8033
+     ],
+     "fingers_point": [
+      0.8033,
+      -0.0029,
+      -0.5956
+     ],
+     "joints": [
+      -0.0277,
+      0.91011,
+      0.30494,
+      -1.4582,
+      1.02829,
+      3.46322,
+      1.25874
+     ]
+    }
+   ],
+   "elapsed_s": 105.843,
+   "sha256": {
+    "front.png": "389ba6fe54b93d87f4a09f9a68181d82a62704ab0f03f9ea93d70c7c874edda9",
+    "front_mm.png": "ec3187b1fe58c13e91244ef9459a433774f3d806e06a0bacf7e49a02dcb18ed6",
+    "oblique.png": "6b6f47653eca879c67054661dab8bb67b5cad406b4596340df48ff96ea358180",
+    "oblique_mm.png": "b11b5f50393b214c2d0f0a1d1813fa1995ed9b901adbc3c59750d69cba2712d1",
+    "obs.json": "116f691fdcfa5b95bf439120f1849fef89bd0292779a45cd4e3ed690f1c93b8a",
+    "top.png": "4f4f24d68da22c7ec96c3ea4884b20264617d603c75512b9e3f5d70cd354d102",
+    "top_mm.png": "5372bc09e03307a59f0c7b07cba14260c98493284420d9f4700360e1fb5c617d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       0.227,
+       0.039,
+       1.017,
+       0,
+       1,
+       -35,
+       -9
+      ]
+     ]
+    ],
+    "note": "The nut is above the peg. Reduce wrist inclination in stages",
+    "seq": 14
+   },
+   "frame": "f15",
+   "step": 453,
+   "arms": [
+    {
+     "xyz": [
+      0.22777,
+      0.05522,
+      1.02028
+     ],
+     "gap": 0.03024,
+     "closing_axis": [
+      0.8256,
+      -0.0084,
+      0.5642
+     ],
+     "fingers_point": [
+      0.5527,
+      -0.1888,
+      -0.8117
+     ],
+     "joints": [
+      0.55778,
+      0.99359,
+      -0.54672,
+      -1.5412,
+      0.41085,
+      2.96233,
+      2.395
+     ]
+    }
+   ],
+   "elapsed_s": 110.268,
+   "sha256": {
+    "front.png": "f7b84d9773e68112edb3fc7bdd8197475aabcd0b30f46145003693f6625f92e5",
+    "front_mm.png": "b292983de6c4c963f0861c1b5992035714bca1d27eea22ed32787cbc47e75055",
+    "oblique.png": "a8878ea96aaec012605647d33af06d1de1b652f151668163c5d893e347965990",
+    "oblique_mm.png": "1059397d10a01b894ec772dddf939fe0ece12729d494d9bc91a437d176af6547",
+    "obs.json": "eacb45c0a039f411b1cc7e1531dbac410d55f8f845fa88cc0464dfe3b5c61b2b",
+    "top.png": "839dde1fc86f6fdac9ab8089cd6d7ca3b694a0637491bca0d72cbe8f54e0444c",
+    "top_mm.png": "2cb1cab8c50fd1e573f305c599ff2be2efb3c25d555a909e0f7884c9fefa7e45"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      10,
+      [
+       0.23,
+       0.039,
+       1.002,
+       0,
+       1,
+       -17,
+       -3
+      ]
+     ],
+     [
+      19,
+      [
+       0.23,
+       0.039,
+       0.991,
+       0,
+       1
+      ]
+     ]
+    ],
+    "note": "Wrist follows the commands again. Level the nut over the square peg",
+    "seq": 15
+   },
+   "frame": "f16",
+   "step": 482,
+   "arms": [
+    {
+     "xyz": [
+      0.23764,
+      0.03907,
+      0.99777
+     ],
+     "gap": 0.00142,
+     "closing_axis": [
+      0.9994,
+      -0.0,
+      -0.0355
+     ],
+     "fingers_point": [
+      -0.0355,
+      -0.0009,
+      -0.9994
+     ],
+     "joints": [
+      0.05966,
+      1.33987,
+      -0.0351,
+      -0.52632,
+      0.03626,
+      1.83036,
+      2.39779
+     ]
+    }
+   ],
+   "elapsed_s": 114.893,
+   "sha256": {
+    "front.png": "8e5972ce48a49643131124dc5b0eccfcc81c2cf64fcdbacb06fe5ef0556817a8",
+    "front_mm.png": "d26c9e921106132c2508917da7a55b61048a94707409ba4505a31d5108b1bcfa",
+    "oblique.png": "fa166331266167ffa19227904952113df1b0bc420e5b1787cf1c4da725fe01d8",
+    "oblique_mm.png": "2f68a9f7b554a82dc613f77452feb0a84f49f4c1f1b6d944f4cfaecbc3120c58",
+    "obs.json": "6dbce07e9a5c2b5ec3c8a5d73bba7b698118bb1cdff478cecc3e9617c102927b",
+    "top.png": "050dea06261abc330620af5c09f523a0461b67109c82cb8a596ffb28b25a4ee2",
+    "top_mm.png": "711ce496579f78e76173c215b9f7156c6f24fe80ef1caef4e460190701ba7150"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       0.127,
+       -0.028,
+       1.072,
+       0,
+       -1
+      ]
+     ]
+    ],
+    "note": "The nut has left the pads and is touching the peg. Withdraw to inspect alignment",
+    "seq": 16
+   },
+   "frame": "f17",
+   "step": 499,
+   "arms": [
+    {
+     "xyz": [
+      0.18946,
+      -0.02575,
+      1.10597
+     ],
+     "gap": 0.07779,
+     "closing_axis": [
+      0.9828,
+      0.0001,
+      -0.1849
+     ],
+     "fingers_point": [
+      -0.1849,
+      0.0073,
+      -0.9827
+     ],
+     "joints": [
+      -0.03325,
+      1.42288,
+      -0.03423,
+      -0.06952,
+      0.03472,
+      1.3062,
+      2.32177
+     ]
+    }
+   ],
+   "elapsed_s": 119.888,
+   "sha256": {
+    "front.png": "18018812ff8d8f0fa88a77835b1e78f96ba531e7647c503b915258c1315d282a",
+    "front_mm.png": "31677241db5fafd05fd89e54196eab5567145d35c433c3a2a4623c9ffd653f90",
+    "oblique.png": "4f4356d3594761faaf45a663f33f2a6d304d5d685ea2e5740acd6729521d75eb",
+    "oblique_mm.png": "3a7c6fc166640d88de58787dc772a9bdd462480c7af289978e96eb10c97f092e",
+    "obs.json": "103839bc8da57f41e2285432024eff481b77d4e89dfdc615cbc735dbcc2335ca",
+    "top.png": "00331e2f4ca8afeb67d2cad277ea82afabe9242b6d3b8c5d1eb67610dbe92a26",
+    "top_mm.png": "c14e74b07758d5fc5d024bc3e55f8c7873291a84beb9dc3f0164830cb6f84130"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       0.14,
+       0.148,
+       0.997,
+       0,
+       1,
+       -10,
+       0
+      ]
+     ]
+    ],
+    "note": "The nut is tilted on the peg. Close above the table to prepare a leveling push",
+    "seq": 17
+   },
+   "frame": "f18",
+   "step": 516,
+   "arms": [
+    {
+     "xyz": [
+      0.22982,
+      0.10969,
+      1.09736
+     ],
+     "gap": 0.00221,
+     "closing_axis": [
+      0.9995,
+      -0.0012,
+      0.033
+     ],
+     "fingers_point": [
+      0.033,
+      -0.0181,
+      -0.9993
+     ],
+     "joints": [
+      0.14489,
+      1.45748,
+      -0.01877,
+      -0.06956,
+      -0.00406,
+      1.55705,
+      2.50116
+     ]
+    }
+   ],
+   "elapsed_s": 128.129,
+   "sha256": {
+    "front.png": "6270776b0e4830c5945d775247709246a7d47a1f9508ba8cd48721962c0a5b8c",
+    "front_mm.png": "3cb455d7ec225dd6c4c0a4f0c07bc73b381d743c8d0a64d8d1881f9c52e7722f",
+    "oblique.png": "05c70170c80bad9a13b4da4d54d53b90c6593a5d96661e1d81f3bdeb0f3f6abe",
+    "oblique_mm.png": "a93de701bd4ef621a7f9398af33b04dfd7829bbfa2b3962e69f22a5a5c9336ce",
+    "obs.json": "a8f914da483b83eb776b6040995d9936513edb7ff9f1c7ddecc6edddaf93c8fe",
+    "top.png": "4cb5dab65a04c2ba279d098b8634dda61162e8cc4d1afdba70253482aa20b1c4",
+    "top_mm.png": "58a500e79c6080a5287ea37c43b54ef196850fd478962a05f213ef023d17c2ea"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       0.26,
+       0.11,
+       0.957,
+       0,
+       1
+      ]
+     ]
+    ],
+    "note": "Press toward the raised rim at positive x with closed pads",
+    "seq": 18
+   },
+   "frame": "f19",
+   "step": 536,
+   "arms": [
+    {
+     "xyz": [
+      0.25014,
+      0.10729,
+      0.95999
+     ],
+     "gap": 0.00184,
+     "closing_axis": [
+      0.9962,
+      0.0004,
+      0.0867
+     ],
+     "fingers_point": [
+      0.0867,
+      0.0108,
+      -0.9962
+     ],
+     "joints": [
+      0.13392,
+      1.3604,
+      -0.0058,
+      -0.61496,
+      0.00558,
+      2.06293,
+      2.48631
+     ]
+    }
+   ],
+   "elapsed_s": 134.339,
+   "sha256": {
+    "front.png": "969fbfe944cbd8472b2e129b0ec05c6be82baf3087ea7eaf938dc9c0900128f5",
+    "front_mm.png": "5618bf99fca585e0119c0a8a36ccdffa1fcce6d8ca74973b393963ce91a660b0",
+    "oblique.png": "5c8cbfb09d1a81b84d4e579130b39536091817ca9c1c75c0c70fa1a0c604425a",
+    "oblique_mm.png": "d7fdf82702350d5afd26cad12530c4067a445d539cc6fc7e549ccb7eee4988a6",
+    "obs.json": "0cad868e48c5aafb5c20ca58cb710c771099b28a9868437fef6dbad530b2a411",
+    "top.png": "8bceb98fc1882c071a7658c6ebc78d8d290db9281e254675d7ce6819af981d96",
+    "top_mm.png": "e9890c9d8956b9b3d0ddf3728696c6dd165d96ab65ba2c0ab60bc2fcdda24723"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       0.217,
+       0.094,
+       1.01,
+       0,
+       -1
+      ]
+     ],
+     [
+      36,
+      [
+       0.015,
+       -0.051,
+       1.045,
+       0,
+       -1
+      ]
+     ]
+    ],
+    "note": "Nut is lying flat around the base. Open and withdraw clear of the peg",
+    "seq": 19
+   },
+   "frame": "f20",
+   "step": 584,
+   "arms": [
+    {
+     "xyz": [
+      0.01622,
+      -0.05125,
+      1.04585
+     ],
+     "gap": 0.07945,
+     "closing_axis": [
+      1.0,
+      0.0001,
+      -0.0041
+     ],
+     "fingers_point": [
+      -0.0041,
+      0.0007,
+      -1.0
+     ],
+     "joints": [
+      0.0305,
+      0.38623,
+      -0.11934,
+      -2.11338,
+      0.07478,
+      2.49169,
+      2.21666
+     ]
+    }
+   ],
+   "elapsed_s": 139.763,
+   "sha256": {
+    "front.png": "85c3f81a769cb5dead60b8ca1c5916adce67ae397bfce70cc7d72b547f77a0e7",
+    "front_mm.png": "99a6a7e91901f60b14ed99d67c6cedfb77ec2fbc27438d8d0b10d8ef7ab6475e",
+    "oblique.png": "b6522b4357b39b5dfe1bd194f53907e48e998e7b981093ff67299a9b2b30f94e",
+    "oblique_mm.png": "324d3ed34d72326914b5b72959d532b02cd7a9b4249e3fd679db33e490fb1dd6",
+    "obs.json": "63bf8b263dd2736e167d8e2856b19ba50074508ea421d3f3fb12f83fae895b1a",
+    "top.png": "7fbdbb45fd3177fd9596753e5c7cd3608036e930397cb8b96662f4b89b1dc4cd",
+    "top_mm.png": "248ebb140f20eef63e5fb7ae6f4899bf61f5f83f2da8bb17b664c703e7f21737"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Nut seated around the square peg on the table after a rim push. Gripper open and withdrawn",
+    "seq": 20
+   },
+   "frame": "f21",
+   "step": 584,
+   "arms": [
+    {
+     "xyz": [
+      0.01622,
+      -0.05125,
+      1.04585
+     ],
+     "gap": 0.07945,
+     "closing_axis": [
+      1.0,
+      0.0001,
+      -0.0041
+     ],
+     "fingers_point": [
+      -0.0041,
+      0.0007,
+      -1.0
+     ],
+     "joints": [
+      0.0305,
+      0.38623,
+      -0.11934,
+      -2.11338,
+      0.07478,
+      2.49169,
+      2.21666
+     ]
+    }
+   ],
+   "elapsed_s": 145.432,
+   "sha256": {
+    "front.png": "85c3f81a769cb5dead60b8ca1c5916adce67ae397bfce70cc7d72b547f77a0e7",
+    "front_mm.png": "99a6a7e91901f60b14ed99d67c6cedfb77ec2fbc27438d8d0b10d8ef7ab6475e",
+    "oblique.png": "b6522b4357b39b5dfe1bd194f53907e48e998e7b981093ff67299a9b2b30f94e",
+    "oblique_mm.png": "324d3ed34d72326914b5b72959d532b02cd7a9b4249e3fd679db33e490fb1dd6",
+    "obs.json": "2c233d9aab057782b9dd23e830c2cb14b2894cd197d608a467431e6b063e6f72",
+    "top.png": "7fbdbb45fd3177fd9596753e5c7cd3608036e930397cb8b96662f4b89b1dc4cd",
+    "top_mm.png": "248ebb140f20eef63e5fb7ae6f4899bf61f5f83f2da8bb17b664c703e7f21737"
+   }
+  }
+ ],
+ "done": true
+}

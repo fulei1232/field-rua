@@ -1,0 +1,455 @@
+{
+ "task": "object2",
+ "seed": 0,
+ "goal": "pick up the salad dressing and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.14787,
+      0.00644,
+      0.26045
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0392,
+      0.9991,
+      0.0148
+     ],
+     "fingers_point": [
+      -0.0648,
+      0.0123,
+      -0.9978
+     ],
+     "joints": [
+      0.00416,
+      -0.154,
+      0.0061,
+      -2.43759,
+      0.0174,
+      2.21884,
+      0.7454
+     ]
+    }
+   ],
+   "elapsed_s": 0.271,
+   "sha256": {
+    "front.png": "64810654999e2e9e9de6bb925a7f1710829086927e866641200a5f6b12236c20",
+    "front_mm.png": "26dc42ac356e631db12c7675753c33c64e02cf1c7435f3f8a71849ed92da1018",
+    "oblique.png": "2c6fdedfa0c7fd980c7470fd32779a620c1cdffd74e3eb6f4bb2de54bee108c1",
+    "oblique_mm.png": "fc83fdacfd3fbe8a1bf088a8a1a74cecaf7e9591b0aa3038967c27928f80d820",
+    "obs.json": "74107bbd1077dfafe229bcd7f952cd2696de40286444e54c8c72c96710b4e700",
+    "top.png": "5b8836e750f29833482e17dfffdeedad642f862a604a5dd6d2db4166ff9a0812",
+    "top_mm.png": "7bf388fc5b0ae2449c0437d9b813bc3972e6084ea09f7511d022ab0702e2cc43"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      37,
+      [
+       0.05,
+       -0.1,
+       0.192,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the green-capped white dressing bottle",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 37,
+   "arms": [
+    {
+     "xyz": [
+      0.04788,
+      -0.09976,
+      0.19031
+     ],
+     "gap": 0.07928,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      -0.0011
+     ],
+     "fingers_point": [
+      0.0077,
+      -0.0011,
+      -1.0
+     ],
+     "joints": [
+      -0.06466,
+      0.47879,
+      -0.09816,
+      -1.78944,
+      0.05924,
+      2.27314,
+      0.59573
+     ]
+    }
+   ],
+   "elapsed_s": 6.085,
+   "sha256": {
+    "front.png": "289950c64e88f542b9009c2ac28b978b10697023bebe161121680840eb0a2743",
+    "front_mm.png": "faa896e373f435071d9018d885b98b3f29c0e5ab2547f52bc0bb011de58af0aa",
+    "oblique.png": "416fdc5e439aa070835257dbe7ed1f2972b99059a976796add301e87d2536056",
+    "oblique_mm.png": "582506ed8b2d7c312bded59976da1af7f69162e33407e50040407b6f38f64258",
+    "obs.json": "85bdfbe095bf1193d885ba85befc84cfcdee6fa3024caf34dfce6e676eea93ff",
+    "top.png": "889b80afff0a8aa86618ca5b33d45d6b78f3b3d29de57d9abc0fe34bbcfc6ebd",
+    "top_mm.png": "f25b73f14e6971c9254c3f67b0f05bbfbddc96c8d24b622a2649439f56e8c5cd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       0.05,
+       -0.1,
+       0.092,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       0.05,
+       -0.1,
+       0.092,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Grip the Ranch dressing bottle under the cap",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 81,
+   "arms": [
+    {
+     "xyz": [
+      0.0609,
+      -0.10093,
+      0.1118
+     ],
+     "gap": 0.03712,
+     "closing_axis": [
+      0.0001,
+      1.0,
+      0.0009
+     ],
+     "fingers_point": [
+      -0.0015,
+      0.0009,
+      -1.0
+     ],
+     "joints": [
+      -0.07735,
+      0.64681,
+      -0.08283,
+      -1.73323,
+      0.07291,
+      2.37544,
+      0.58984
+     ]
+    }
+   ],
+   "elapsed_s": 10.178,
+   "sha256": {
+    "front.png": "75f1be4e77f077d245264cb499ef727989fab7c5be0fb06bd0abee49ef519e56",
+    "front_mm.png": "f83994c9ca61fc41f9982ac73785fdad3f365169050e278e38ddfc6f194cd8ee",
+    "oblique.png": "6ce92321de3099b24f647de92146ebbc4c2f19ed3825fa6741c54f4d18ba04fb",
+    "oblique_mm.png": "72ebc4a17f4f6d80023fe82da49d0ce59e719fcc863b08b04b5208903edd91b8",
+    "obs.json": "be2116fc2232eec3101fb5eba2e42ff5cfef743300ec03b112511432b5659ff3",
+    "top.png": "4d4eb66d8979f4f0e07a5c10dcac3822b8d01faac635274248fd5add2e7a9829",
+    "top_mm.png": "8d74c709541cb74b1f069ce245f403e3df449a40afdf55ed368b7a0bb27be53b"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.06,
+       -0.1,
+       0.176,
+       90,
+       1
+      ]
+     ],
+     [
+      35,
+      [
+       0.06,
+       -0.1,
+       0.305,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Raise gripped neck until bottle clears basket walls",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 130,
+   "arms": [
+    {
+     "xyz": [
+      0.05989,
+      -0.0999,
+      0.30484
+     ],
+     "gap": 0.03711,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0
+     ],
+     "fingers_point": [
+      0.0003,
+      -0.0,
+      -1.0
+     ],
+     "joints": [
+      -0.06607,
+      0.39023,
+      -0.09922,
+      -1.61406,
+      0.04154,
+      2.00253,
+      0.61094
+     ]
+    }
+   ],
+   "elapsed_s": 14.847,
+   "sha256": {
+    "front.png": "3a3c08b348bae99f955797e1926b525f9338b0fb987f4bbb89b6949c2e963ea4",
+    "front_mm.png": "08fdd27dcb5491aa221b827ed0ab21a96361ea1f57c004255f293d908fe6a301",
+    "oblique.png": "938a27512da1dfcd6b6f8ed8e4f26602385d8e7e008c07887bccde8d1700447b",
+    "oblique_mm.png": "fa0a912cede9ebf18c0a5be63a82a15cc5bdadc9e14cbe933b4acbae4975ee07",
+    "obs.json": "17a91b8d2a8dbc3d2d020231bc26f76f9244bbc7ade07ff145f497e61d4b931e",
+    "top.png": "9d3a60c221a19cca0dea2d33bace57c39be179def50128e6f14d9fce08269cc9",
+    "top_mm.png": "2d9ed41570cc48f4eeae435381ea04aac2d9d9d37ab50e8842809d266d9f6fa5"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       0.03,
+       0.082,
+       0.31,
+       90,
+       1
+      ]
+     ],
+     [
+      33,
+      [
+       -0.012,
+       0.267,
+       0.308,
+       90,
+       1
+      ]
+     ],
+     [
+      25,
+      [
+       -0.012,
+       0.267,
+       0.159,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Move upright bottle over the opening and lower the base",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 214,
+   "arms": [
+    {
+     "xyz": [
+      -0.01186,
+      0.26725,
+      0.15912
+     ],
+     "gap": 0.03711,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0007
+     ],
+     "fingers_point": [
+      -0.0006,
+      -0.0007,
+      -1.0
+     ],
+     "joints": [
+      0.1929,
+      0.51838,
+      0.25559,
+      -1.83283,
+      -0.17385,
+      2.32866,
+      1.32253
+     ]
+    }
+   ],
+   "elapsed_s": 19.811,
+   "sha256": {
+    "front.png": "4b0e4cf4ca2b157a3dca1d2559a1fdd8a732a396058228f506c1b6bc7d9bfdfc",
+    "front_mm.png": "3b6ae0685eb2cd828afb5b12d2b78c075d14733670957d45e02c22028dbbc72f",
+    "oblique.png": "650f9311404261de07316e701e5bb1d9590408c19cb3993bdca4d0e5441b5f2a",
+    "oblique_mm.png": "f615cb560f701f152f42a2109a1eee94bdca8c5015e3f2c7205b2cc9202acf62",
+    "obs.json": "543ba28b974c0dd91b7d297c2c791e8c60d33998f83c48ec5b1ede5480895320",
+    "top.png": "2c182e82ab3d708465fb35ee609dbfc135f2b019f4337649ff9a3bed60554ac0",
+    "top_mm.png": "21ef60c96f9c6669cdedb93e86e94915a17ca9081bfcb7849a7f1a367bfbdfdc"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       -0.012,
+       0.267,
+       0.156,
+       90,
+       -1
+      ]
+     ],
+     [
+      24,
+      [
+       -0.012,
+       0.267,
+       0.288,
+       90,
+       -1
+      ]
+     ],
+     [
+      41,
+      [
+       -0.14,
+       0.0,
+       0.26,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Open above basket floor and withdraw vertically",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 297,
+   "arms": [
+    {
+     "xyz": [
+      -0.13955,
+      -8e-05,
+      0.26037
+     ],
+     "gap": 0.07988,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0017,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.00212,
+      -0.15932,
+      -0.00235,
+      -2.45857,
+      -0.00016,
+      2.29757,
+      0.78554
+     ]
+    }
+   ],
+   "elapsed_s": 24.85,
+   "sha256": {
+    "front.png": "e55ea8f16684736dab1cefa3914bb92c7fe7cd02ab56749d640a192bd85dab9e",
+    "front_mm.png": "9ad7e7d5c81ec939a1208675afbd52e637ee9e750de450026a112bfc90255913",
+    "oblique.png": "c9e9601a7053c4e36331c5f00abc6d554421a4b59503ed4b12ed8d9f99d8d5c2",
+    "oblique_mm.png": "10a1506fc8c036d5b65e52bad157a4277c6087bd3814c8daf699de6a22e60ece",
+    "obs.json": "87c6f96af8e3c3d51d68ffe5b49c09ed4783c14b9fc0d9e447b7215c6816bcf1",
+    "top.png": "64821e422a96a8295536a6a2737d1bace0ba103929de77155c86feaaf6ea5e2d",
+    "top_mm.png": "466354397074b1f932e4ede72b265ccee5a14bd37f03dcf892ed71e705130c44"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Ranch dressing stands inside the basket after release",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 297,
+   "arms": [
+    {
+     "xyz": [
+      -0.13955,
+      -8e-05,
+      0.26037
+     ],
+     "gap": 0.07988,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0017,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.00212,
+      -0.15932,
+      -0.00235,
+      -2.45857,
+      -0.00016,
+      2.29757,
+      0.78554
+     ]
+    }
+   ],
+   "elapsed_s": 27.898,
+   "sha256": {
+    "front.png": "e55ea8f16684736dab1cefa3914bb92c7fe7cd02ab56749d640a192bd85dab9e",
+    "front_mm.png": "9ad7e7d5c81ec939a1208675afbd52e637ee9e750de450026a112bfc90255913",
+    "oblique.png": "c9e9601a7053c4e36331c5f00abc6d554421a4b59503ed4b12ed8d9f99d8d5c2",
+    "oblique_mm.png": "10a1506fc8c036d5b65e52bad157a4277c6087bd3814c8daf699de6a22e60ece",
+    "obs.json": "f8694510290e225c882c0b6eb467fe3e178416cb17f2678eabb8fa2f88aac87c",
+    "top.png": "64821e422a96a8295536a6a2737d1bace0ba103929de77155c86feaaf6ea5e2d",
+    "top_mm.png": "466354397074b1f932e4ede72b265ccee5a14bd37f03dcf892ed71e705130c44"
+   }
+  }
+ ],
+ "done": true
+}

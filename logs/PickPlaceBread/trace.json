@@ -1,0 +1,633 @@
+{
+ "task": "PickPlaceBread",
+ "seed": 17,
+ "goal": "Pick up the bread in the source bin and place it in the target grid, +x -y quadrant of the grid relative to its center. Release and withdraw.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.04277,
+      -0.1,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.219,
+   "sha256": {
+    "front.png": "bb0d89d1fbf61e0c439aa0f0213aa6dcb25cbe6086e6989427357613049a0d09",
+    "front_mm.png": "d67636d23009528f56ade37b150e97c339ec01ff1260c0b845e5fe89a766ed12",
+    "oblique.png": "5f9a6c65d23ae641fd07d531edc7285ba5b860fae84c5157c2a803334d7ebcbd",
+    "oblique_mm.png": "1dec6b73c8201869bda78012a46fadc907f254e26141a28b0f2246b2e127585f",
+    "obs.json": "e2407adcee5e0fe50911ac93c0107b0b3cef4207dd21a341f740d9d9eb6e00b8",
+    "top.png": "4a71da72ad9d7b205b6e6feeab8fe32cb25a6a20a4abcc8affd1d7eb31749001",
+    "top_mm.png": "c894588a01831e53e9310158c8c33ebf75eb47d5d2da5244d454be15cdc545a8"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      35,
+      [
+       0.1365,
+       -0.178,
+       0.94,
+       87.75,
+       -1
+      ]
+     ]
+    ],
+    "note": "Bread at (0.137, -0.178) with longer axis at 88 degrees. Hover above it with fingers open.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 35,
+   "arms": [
+    {
+     "xyz": [
+      0.13513,
+      -0.17792,
+      0.93912
+     ],
+     "gap": 0.0792,
+     "closing_axis": [
+      0.0392,
+      0.9992,
+      -0.0003
+     ],
+     "fingers_point": [
+      0.0044,
+      -0.0005,
+      -1.0
+     ],
+     "joints": [
+      -0.06372,
+      0.74583,
+      -0.0589,
+      -1.82821,
+      0.0746,
+      2.57629,
+      0.65523
+     ]
+    }
+   ],
+   "elapsed_s": 372.304,
+   "sha256": {
+    "front.png": "b2e28794ea89fb2166455e5f3de177e458f07fcca77261bac2c041d07ea71a8f",
+    "front_mm.png": "465ef1c17295de3ddf1e727f535613acae9b7f19aa9caeaa60f2a917ac1b6ae5",
+    "oblique.png": "86e6b9171e8de451c7d3791098a11509e11b85659c7bc42f4d96828165095814",
+    "oblique_mm.png": "c588e43e3756055557e633ce60f909940f724d9833127c071398fd658c4bd0c6",
+    "obs.json": "e30fdfe1455d2e992e086e987c2a81f0d661d1096ea811309b0bdac496d6e60d",
+    "top.png": "e12ad57eab2b1e4153737047dc59e13293d02b2f760ae0c58b961f945158d4e8",
+    "top_mm.png": "14c0c62725c078a5833ea209e5867222006bdc160514dd46eab10f4a1241d19b"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.1375,
+       -0.178,
+       0.879,
+       87.75,
+       -1
+      ]
+     ],
+     [
+      17,
+      [
+       0.1375,
+       -0.178,
+       0.842,
+       87.75,
+       -1
+      ]
+     ]
+    ],
+    "note": "Open gap 79 mm and arm centered to within 2 mm. Descend to 22 mm over the bin floor.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 66,
+   "arms": [
+    {
+     "xyz": [
+      0.13768,
+      -0.17819,
+      0.84216
+     ],
+     "gap": 0.0798,
+     "closing_axis": [
+      0.0391,
+      0.9992,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0007,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.07738,
+      0.98287,
+      -0.04297,
+      -1.69381,
+      0.07998,
+      2.67423,
+      0.65227
+     ]
+    }
+   ],
+   "elapsed_s": 379.514,
+   "sha256": {
+    "front.png": "b01a2a239101f8078c801d14874514870d414792f5220f5081f837131d299929",
+    "front_mm.png": "9f5e1cd145c3b08587c90c0731ca86b727acd66350bc505c65961039eee4383b",
+    "oblique.png": "918364ec9da08a19f71f1b61b9f176fc912c356abf2561a01d06d877a584fd16",
+    "oblique_mm.png": "0fefd97ee6158768b881a284fc4d2f9caa5cd63d2bcc892ed558a454ca78e149",
+    "obs.json": "75d62bb1ce86987c2e33b9f53773f259f2d60770cd9dc9e22054528c91208bc2",
+    "top.png": "f25f1ddff483f514241739017f031d3e658ffe715151fe3c1d8ae1aa864da38b",
+    "top_mm.png": "6cb7775703e53b7acd4c5eb1e2564fe0b7e9bee272edb6ab816651b52c77299d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       0.1375,
+       -0.178,
+       0.842,
+       87.75,
+       1
+      ]
+     ]
+    ],
+    "note": "Bread is between both pads in the oblique view. Close and settle.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 83,
+   "arms": [
+    {
+     "xyz": [
+      0.13779,
+      -0.1782,
+      0.84232
+     ],
+     "gap": 0.04512,
+     "closing_axis": [
+      0.0396,
+      0.9992,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0004,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.07752,
+      0.98263,
+      -0.04282,
+      -1.69381,
+      0.07954,
+      2.67428,
+      0.65315
+     ]
+    }
+   ],
+   "elapsed_s": 383.584,
+   "sha256": {
+    "front.png": "93036e866399eb839bc3bcb669ae6b58866ce6f5c50b294139631d0fa7c356e6",
+    "front_mm.png": "793d64643f07de0dbba0c04ffde77c586a08b8224afdc49738d7bb31d4843464",
+    "oblique.png": "433dc9fa350ef84b075b8fcc54046df21892af76c05acd1089926e912237bd92",
+    "oblique_mm.png": "2ce33bb499778fd04309c7876ed59bb3a7c3082d9091764d26e1275539ea1ae9",
+    "obs.json": "d9a8c949a7d36ca5366812a9b5c4b9b610759564951986e81ea8c77d03b06479",
+    "top.png": "d3135ac78b45d2c4a101dc4a8e78b3c1f2c256933bf0d4c86f54ca8fb7b26568",
+    "top_mm.png": "de25101735b2b98e6846495577c4083b052393bed1ba81a37e10f515d0324872"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      11,
+      [
+       0.1375,
+       -0.178,
+       0.884,
+       87.75,
+       1
+      ]
+     ],
+     [
+      11,
+      [
+       0.1375,
+       -0.178,
+       0.93,
+       87.75,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       0.1375,
+       -0.178,
+       0.988,
+       87.75,
+       1
+      ]
+     ]
+    ],
+    "note": "Closed gap holds at 45 mm. Raise the bread vertically above the 0.900 m rim.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 120,
+   "arms": [
+    {
+     "xyz": [
+      0.13724,
+      -0.17788,
+      0.98776
+     ],
+     "gap": 0.04511,
+     "closing_axis": [
+      0.0391,
+      0.9992,
+      -0.0003
+     ],
+     "fingers_point": [
+      0.0009,
+      -0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.06204,
+      0.64774,
+      -0.06219,
+      -1.84661,
+      0.06181,
+      2.49341,
+      0.66406
+     ]
+    }
+   ],
+   "elapsed_s": 389.043,
+   "sha256": {
+    "front.png": "4d2ea1e4da9d3a41971f1f4382300be838b5bbdf519a052170c070c402ca5de9",
+    "front_mm.png": "81639e35fbbb0d3c36fd6bf74221f720d635e7b691b692a15ad9ba61b4c34c54",
+    "oblique.png": "76e50e1bbc3d94286aefcba94b9d93ef75932f47a965c5f535024a9fef8e43a3",
+    "oblique_mm.png": "b7dcd8047eff105e72cc6b40f390ac0effeb7015d0b0f95c963190d50c6f2897",
+    "obs.json": "3c6259df0e28fdced69d8b99fe37db859bd8d79e6007324aea934b464e083d3a",
+    "top.png": "69854ec9f4e8326cf342bb2b47c88c847c7527d2452cbf5b7b062b31028d56aa",
+    "top_mm.png": "85e085a5a45bbbf014a17d50160feea39cda28e174487d60901759666d191e28"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      8,
+      [
+       0.147,
+       -0.122,
+       0.988,
+       87.75,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0.157,
+       -0.066,
+       0.988,
+       87.75,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0.167,
+       -0.01,
+       0.988,
+       87.75,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0.177,
+       0.046,
+       0.988,
+       87.75,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0.187,
+       0.102,
+       0.988,
+       87.75,
+       1
+      ]
+     ],
+     [
+      19,
+      [
+       0.1975,
+       0.1575,
+       0.988,
+       87.75,
+       1
+      ]
+     ]
+    ],
+    "note": "Bread is elevated and the gap is steady. Cross the divider to the gray bread marker in the +x -y grid cell.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 179,
+   "arms": [
+    {
+     "xyz": [
+      0.2,
+      0.15848,
+      0.99001
+     ],
+     "gap": 0.04511,
+     "closing_axis": [
+      0.0391,
+      0.9992,
+      -0.0046
+     ],
+     "fingers_point": [
+      -0.0097,
+      -0.0042,
+      -0.9999
+     ],
+     "joints": [
+      0.23807,
+      0.958,
+      0.16389,
+      -1.27069,
+      -0.16751,
+      2.20508,
+      1.2592
+     ]
+    }
+   ],
+   "elapsed_s": 396.463,
+   "sha256": {
+    "front.png": "9b992343d87afe14cc6ca18b36c2485f5587e75b41af257c318ca9b549715dce",
+    "front_mm.png": "b3960bd1fb38d384f937c7bac7f1478ce81403c43642369306dbd1297adba9ed",
+    "oblique.png": "24b6360bbef58d7ec1eed11e21c42f007ecd957d36b68141e65cf77ea10a91f0",
+    "oblique_mm.png": "eaa6dab951643ed3c21d0b937d9bda544d6305cbc64481d522501672a422d572",
+    "obs.json": "8e3869641aadb3f9de5b92200c8572dc1a75eae6070c4bc441f4d190f23e2f55",
+    "top.png": "d87fb2f5643d7c3b5da9f0544ebfc8d94127db9d5e6d275bb5cac0464cadf7c7",
+    "top_mm.png": "b283d0315354eafa93452e2637e84bd493ed6f7942d6f269c456e0550316ac9d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       0.1975,
+       0.1575,
+       0.92,
+       87.75,
+       1
+      ]
+     ],
+     [
+      20,
+      [
+       0.1975,
+       0.1575,
+       0.866,
+       87.75,
+       1
+      ]
+     ]
+    ],
+    "note": "Arm is within 3 mm of the marker with a 45 mm gap. Lower into the destination while keeping the palm clear.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 214,
+   "arms": [
+    {
+     "xyz": [
+      0.19873,
+      0.15812,
+      0.86693
+     ],
+     "gap": 0.04511,
+     "closing_axis": [
+      0.0392,
+      0.9992,
+      -0.0025
+     ],
+     "fingers_point": [
+      -0.0047,
+      -0.0023,
+      -1.0
+     ],
+     "joints": [
+      0.2663,
+      1.21713,
+      0.12997,
+      -1.12726,
+      -0.16929,
+      2.32926,
+      1.25433
+     ]
+    }
+   ],
+   "elapsed_s": 403.472,
+   "sha256": {
+    "front.png": "61e6c17a8b0c942ffdbccf268c24ee0295f76ca3daeb2d567bc62f6266ff2233",
+    "front_mm.png": "faa999acbed617bfc9af958ec1eb9aceee4e1d3ac362da34280cba1e9b3fec16",
+    "oblique.png": "9f998f421f3a86ccda8cf23a77255f333ea7f9b0fe1e864b84b3add5a0d2c463",
+    "oblique_mm.png": "b6ed9917bd259169e0be82462aff4961cc702f8a6b6a62962ebcc9191a4aa391",
+    "obs.json": "8fc362e59a16e1a463878670f20ad6e80917d423ffdc064b3929b05b47352b3e",
+    "top.png": "ca3cd539fd4dd322f49ca70fa1e8c4bb30fc113df643ffa34c7092fd8af2bcc0",
+    "top_mm.png": "92e97b8f578ac9a924251f5b099d6c30f45c8823373522abf2411a7d9c45f50c"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       0.1975,
+       0.1575,
+       0.866,
+       87.75,
+       -1
+      ]
+     ],
+     [
+      23,
+      [
+       0.1975,
+       0.1575,
+       0.988,
+       87.75,
+       -1
+      ]
+     ],
+     [
+      34,
+      [
+       0.046,
+       -0.09,
+       1.008,
+       90,
+       -1
+      ]
+     ],
+     [
+      12,
+      [
+       0.046,
+       -0.09,
+       1.008,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Bread is below the divider top at the target. Release, retract vertically, and park clear for inspection.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 299,
+   "arms": [
+    {
+     "xyz": [
+      0.0462,
+      -0.09005,
+      1.00811
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      -0.0007,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.01001,
+      0.39379,
+      0.00777,
+      -2.23254,
+      -0.0058,
+      2.62559,
+      0.80835
+     ]
+    }
+   ],
+   "elapsed_s": 410.005,
+   "sha256": {
+    "front.png": "712c34198354b276048ec999f64485cfa895da4e8eeec4a45ad2ac00259c4a00",
+    "front_mm.png": "20a3fe6def95e1d74f32b5e8d1b940c0119b00073022d16e7ae7138e7f1a9af1",
+    "oblique.png": "43fe97fecc4776c018830664dbcd2320c357917aaf6903d6bf8e1680e8602798",
+    "oblique_mm.png": "aeaadd7a46d4755e4619952db11f759fb409dc1543a828aaf0d2c8e45d64f0e3",
+    "obs.json": "f0474f9e162cc2cfdba5191bc4f66b44ea312b103c5c0783b9f807378c466861",
+    "top.png": "b89727b22ba4850276d64804151c349b730b1fe417d7b57a4fc1cde12781c23d",
+    "top_mm.png": "89f9dfa2bec2c65894a22daf42d00a5bb8649d78a74c150d7983077e827d71b3"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Bread is upright on the marker in the +x -y grid cell. The source is clear and open fingers are withdrawn.",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 299,
+   "arms": [
+    {
+     "xyz": [
+      0.0462,
+      -0.09005,
+      1.00811
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      -0.0007,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.01001,
+      0.39379,
+      0.00777,
+      -2.23254,
+      -0.0058,
+      2.62559,
+      0.80835
+     ]
+    }
+   ],
+   "elapsed_s": 414.651,
+   "sha256": {
+    "front.png": "712c34198354b276048ec999f64485cfa895da4e8eeec4a45ad2ac00259c4a00",
+    "front_mm.png": "20a3fe6def95e1d74f32b5e8d1b940c0119b00073022d16e7ae7138e7f1a9af1",
+    "oblique.png": "43fe97fecc4776c018830664dbcd2320c357917aaf6903d6bf8e1680e8602798",
+    "oblique_mm.png": "aeaadd7a46d4755e4619952db11f759fb409dc1543a828aaf0d2c8e45d64f0e3",
+    "obs.json": "fc3e142e7529b43ff3db1fd53ddc556b3cd46d7b1544343dced9da4a6d202bf2",
+    "top.png": "b89727b22ba4850276d64804151c349b730b1fe417d7b57a4fc1cde12781c23d",
+    "top_mm.png": "89f9dfa2bec2c65894a22daf42d00a5bb8649d78a74c150d7983077e827d71b3"
+   }
+  }
+ ],
+ "done": true
+}

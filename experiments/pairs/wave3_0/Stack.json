@@ -1,0 +1,1 @@
+{"task": "Stack", "goal": "Stack the small red cube on the green cube. Release it completely and move clear.", "moves": 5, "requests": 6, "steps": 217, "ever": 1, "final": 1, "hold": 1, "positive_ticks": 80, "files_verified": 49, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

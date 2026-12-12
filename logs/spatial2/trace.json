@@ -1,0 +1,396 @@
+{
+ "task": "spatial2",
+ "seed": 0,
+ "goal": "pick up the black bowl from table center and place it on the plate. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.20869,
+      -0.00582,
+      1.18982
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0063,
+      0.9995,
+      -0.0301
+     ],
+     "fingers_point": [
+      -0.0468,
+      -0.0304,
+      -0.9984
+     ],
+     "joints": [
+      0.00671,
+      -0.19188,
+      -0.00995,
+      -2.43256,
+      -0.03991,
+      2.19352,
+      0.80137
+     ]
+    }
+   ],
+   "elapsed_s": 0.278,
+   "sha256": {
+    "front.png": "5e62e39358d0bab25107c34159e0c440a473f7fe307eeab29d72d9d2cb4ebf59",
+    "front_mm.png": "3475bdb69cd83f7ce07efc7de9617978a87e39b88f7475fca9838038d96bb3c5",
+    "oblique.png": "65e584fe4ef78471f822fcfa087efafd60be6ede1c41829df0c722b57f337b6c",
+    "oblique_mm.png": "f66910ef4db1d137af32fe915b299f761c3e13aa6359d222de7846bab1d0e80b",
+    "obs.json": "4ea1110e4b78746f2da180da847a2c67d5150770f8b0daabe1cfb82db494b838",
+    "top.png": "b97b81a568a3d91a0d5b6f6a4222cddd07db01ae37d678eb4c94208884c71941",
+    "top_mm.png": "8eb3a1b7e70a3f3a034559ce0063aff0e945dfce47d4a49b013aefad17c8e87f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      35,
+      [
+       -0.075,
+       -0.035,
+       1.075,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Align open pads above isolated section of target rim",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 35,
+   "arms": [
+    {
+     "xyz": [
+      -0.07556,
+      -0.03513,
+      1.0746
+     ],
+     "gap": 0.07921,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      0.002,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.01818,
+      0.343,
+      -0.04269,
+      -2.08739,
+      0.02245,
+      2.43191,
+      0.71016
+     ]
+    }
+   ],
+   "elapsed_s": 12.773,
+   "sha256": {
+    "front.png": "18f6a202ad50c0f40c8526b1cece5b4e1cb48bbbdd078a9f5d58d921efa86b9b",
+    "front_mm.png": "55a53790b5d5f9b636ac9e51591d370dbbcfbf4879df8b30e06bd870303684bb",
+    "oblique.png": "5283afc2506ae5cbdda1762c2565f54817660cf6ce5e5c90ce1f571770fe7546",
+    "oblique_mm.png": "685060a669ae9f0a7089d9fc4ae9c550678d036f7e6057282d60e3640b424c72",
+    "obs.json": "1a78386099796f1af1658f56b2987a2907fb22cbf4cd5e41e1b899da2de9b27f",
+    "top.png": "5096ee6c120ff316ac654c7308c0096fa9594862cc4dd3fc4490cc418496acf3",
+    "top_mm.png": "3e6279f2c4eb2a9b11e2e1b6ea38eb5bb6755e44355466571821c6ebb2165940"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      23,
+      [
+       -0.075,
+       -0.035,
+       0.939,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       -0.075,
+       -0.035,
+       0.939,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lower pads around rim and close",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 76,
+   "arms": [
+    {
+     "xyz": [
+      -0.07483,
+      -0.03517,
+      0.9392
+     ],
+     "gap": 0.00787,
+     "closing_axis": [
+      -0.0002,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.02874,
+      0.63596,
+      -0.02876,
+      -2.04633,
+      0.03909,
+      2.68176,
+      0.69875
+     ]
+    }
+   ],
+   "elapsed_s": 17.731,
+   "sha256": {
+    "front.png": "7fcfd97d98519d49e1ab61d1c2320dffa1f4eed9929c6fde1ed5b25ba48a3794",
+    "front_mm.png": "b55c36cda43d6fcbd7cffd03c96cb3afe2979adb4d0c433f18b519dd6d39e8b8",
+    "oblique.png": "750876d22495a21d0cf859b26b069e5373358aadb61df33de65568e0c146afae",
+    "oblique_mm.png": "f34a1218e0a2800953d83dc34539dd2a4e16d9262602d47c3e88ce73df6588f8",
+    "obs.json": "b712cd053ceadfbcd61d1a4e7a2b14ba4d495d27d159333fed07da323c7889e1",
+    "top.png": "92b19b6d908b4a0dc8285f3023b09a6904fbd6e9466fe2376b8dda56dee5f0eb",
+    "top_mm.png": "dabf1de29ddc79a9c5ea1920ced4095c91c0271a8b7253070af63e481ca01891"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      19,
+      [
+       -0.07483,
+       -0.03517,
+       1.018,
+       90,
+       1
+      ]
+     ],
+     [
+      23,
+      [
+       -0.0009149999999999991,
+       0.057914999999999994,
+       1.018,
+       90,
+       1
+      ]
+     ],
+     [
+      25,
+      [
+       0.073,
+       0.151,
+       1.018,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift above nearby objects and align bowl over plate",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 143,
+   "arms": [
+    {
+     "xyz": [
+      0.07933,
+      0.15248,
+      1.02302
+     ],
+     "gap": 0.00654,
+     "closing_axis": [
+      -0.0002,
+      1.0,
+      -0.0064
+     ],
+     "fingers_point": [
+      -0.0258,
+      -0.0064,
+      -0.9996
+     ],
+     "joints": [
+      0.13993,
+      0.94235,
+      0.09576,
+      -1.1959,
+      -0.09156,
+      2.10776,
+      1.03107
+     ]
+    }
+   ],
+   "elapsed_s": 21.596,
+   "sha256": {
+    "front.png": "7f4f2b0462aa447803f41b5d1810b43483533bde96892e10f2bb88e0f4422a70",
+    "front_mm.png": "6479410ea01d9ce9776da41daa2ceb3b96578d81f7aa8e9b8bb9c2a42af3ce25",
+    "oblique.png": "73cb324aad33c48f69a2fddb0828b7a62e3533063fe969a54276a4bfe1b9bd92",
+    "oblique_mm.png": "0d44def947ee427d12cd748f7cf7a282f805947171dc7f035512683dd4b83ac6",
+    "obs.json": "54cdbdce2ae5cdfaeb797a410b05351fe1d3ea5df11b8f1f742fb114002e6807",
+    "top.png": "d263028c053538cb1ca086e7a619e339ae0cf3019b1e4f73a6ee84543d541ecb",
+    "top_mm.png": "b6222756b2ea9f079de398c126e0ccec2fac4a3d74ea930d9acf871aa7d04bb4"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       0.07,
+       0.151,
+       0.952,
+       90,
+       1
+      ]
+     ],
+     [
+      16,
+      [
+       0.07,
+       0.151,
+       0.952,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       0.07,
+       0.151,
+       1.065,
+       90,
+       -1
+      ]
+     ],
+     [
+      38,
+      [
+       -0.18,
+       0,
+       1.13,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Set bowl down on plate then open and withdraw",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 235,
+   "arms": [
+    {
+     "xyz": [
+      -0.17893,
+      -0.0001,
+      1.13081
+     ],
+     "gap": 0.07981,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0036,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.00259,
+      -0.02593,
+      -0.00286,
+      -2.42898,
+      0.00027,
+      2.39948,
+      0.78515
+     ]
+    }
+   ],
+   "elapsed_s": 26.625,
+   "sha256": {
+    "front.png": "232d8f8da1ed2be73068799b6a0e44675e8df38500cd59f50f49facf496db4ac",
+    "front_mm.png": "46c7026456159412eec9465b2eb4fcbd8dd7a4fe559ec4d365d9d45dc87c1df9",
+    "oblique.png": "7943cb5b0299435682501e982265051c23182321d93df3643b4c846945b72152",
+    "oblique_mm.png": "e0fbb54e342bae4c2b362c698fd9d63ff0b88825f2762e51479e9fb1b7805d90",
+    "obs.json": "b946c603140655d54c6317f8a7ec8f3d2de1931da2f9ea802b8201ebf6f2651e",
+    "top.png": "04a42240e95e9e1767675b57c23fe39e4aec04607cf355633e4ad03eae7cbf12",
+    "top_mm.png": "90d5a348387cffdacbda1611bdcf98dbb4fa908dbedb3a557de7ff9c869c94ed"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Table center bowl now seated on plate",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 235,
+   "arms": [
+    {
+     "xyz": [
+      -0.17893,
+      -0.0001,
+      1.13081
+     ],
+     "gap": 0.07981,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0036,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.00259,
+      -0.02593,
+      -0.00286,
+      -2.42898,
+      0.00027,
+      2.39948,
+      0.78515
+     ]
+    }
+   ],
+   "elapsed_s": 29.843,
+   "sha256": {
+    "front.png": "232d8f8da1ed2be73068799b6a0e44675e8df38500cd59f50f49facf496db4ac",
+    "front_mm.png": "46c7026456159412eec9465b2eb4fcbd8dd7a4fe559ec4d365d9d45dc87c1df9",
+    "oblique.png": "7943cb5b0299435682501e982265051c23182321d93df3643b4c846945b72152",
+    "oblique_mm.png": "e0fbb54e342bae4c2b362c698fd9d63ff0b88825f2762e51479e9fb1b7805d90",
+    "obs.json": "3b48708e12e9140c70d5098ef2c04f2243511ca685781cdb79227e663deafd21",
+    "top.png": "04a42240e95e9e1767675b57c23fe39e4aec04607cf355633e4ad03eae7cbf12",
+    "top_mm.png": "90d5a348387cffdacbda1611bdcf98dbb4fa908dbedb3a557de7ff9c869c94ed"
+   }
+  }
+ ],
+ "done": true
+}

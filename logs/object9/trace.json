@@ -1,0 +1,455 @@
+{
+ "task": "object9",
+ "seed": 0,
+ "goal": "pick up the orange juice and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.15576,
+      -0.02125,
+      0.25933
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0521,
+      0.9985,
+      -0.0181
+     ],
+     "fingers_point": [
+      -0.0772,
+      -0.0141,
+      -0.9969
+     ],
+     "joints": [
+      -0.01912,
+      -0.16808,
+      -0.02307,
+      -2.4536,
+      -0.0263,
+      2.20881,
+      0.81344
+     ]
+    }
+   ],
+   "elapsed_s": 0.265,
+   "sha256": {
+    "front.png": "d7bd3838f1530652c6f550965858faa65c2937a30d6d94fe0ba609a7eb52c74d",
+    "front_mm.png": "4868b4ebb72de818f775f387af75cf7b6603d61b9552795c9607b75833215f65",
+    "oblique.png": "a2e6bec16449be69ce6ea7bf7d2d11b77bc53df81c6ad3efb1fc93fa1b695dd8",
+    "oblique_mm.png": "3d999c68fb0656d05e1f08cfbcc0ef3f5ceb5d294835d48127748735d5274e07",
+    "obs.json": "7f21072b890c01ca07ebf7f679515689b8301ca6b481b7959a4e83f00ea6cdf1",
+    "top.png": "d069e2c4c615512986da0a8b927f77a7df5994cbf818474249aaf9faf5c1c934",
+    "top_mm.png": "999447bbb44f27228ea5eebcb587da50bf9cba805261117c51e1ee07034cce79"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      40,
+      [
+       0.05,
+       -0.099,
+       0.184,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the orange juice carton between the bottles",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 40,
+   "arms": [
+    {
+     "xyz": [
+      0.04858,
+      -0.09891,
+      0.18288
+     ],
+     "gap": 0.07937,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      -0.0006
+     ],
+     "fingers_point": [
+      0.0052,
+      -0.0006,
+      -1.0
+     ],
+     "joints": [
+      -0.0653,
+      0.49247,
+      -0.09586,
+      -1.78776,
+      0.06001,
+      2.28264,
+      0.59671
+     ]
+    }
+   ],
+   "elapsed_s": 5.52,
+   "sha256": {
+    "front.png": "9b6d5f2c9e307d67a398961425825d8d9960ba2a71b08ae3757cb38edc2f2e0b",
+    "front_mm.png": "1751a5c8911cd1bd542e09433e84df2540dd0c4fc2cc903b6a9e7b493af35bdf",
+    "oblique.png": "e9beeb1a8f5fdf22f65cf361223998d7086884022c5f9f6622d1a79e408838d4",
+    "oblique_mm.png": "18dc697a5c08448854be6d4ce833aab1ebf9fa5be55414bddc66c8cf8783ed5e",
+    "obs.json": "38f25a2922a4c57f8a09fd5f7c8e01c9d9e0da027465ad1842539e76587b2e9b",
+    "top.png": "c9030a929ced7a186dbe86ae0bfe1f6c35a6d6a4af5c69312c1df396d6cf59d2",
+    "top_mm.png": "7298f09d848b9202fa4e968ad93f0503db80d6ed246df0710a277bc12e1e9e8c"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       0.05,
+       -0.099,
+       0.096,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       0.05,
+       -0.099,
+       0.096,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Grip orange juice just below the top fold",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 82,
+   "arms": [
+    {
+     "xyz": [
+      0.05149,
+      -0.09955,
+      0.09898
+     ],
+     "gap": 0.05303,
+     "closing_axis": [
+      -0.0002,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      0.0002,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.07722,
+      0.64504,
+      -0.08105,
+      -1.77684,
+      0.07408,
+      2.41913,
+      0.58809
+     ]
+    }
+   ],
+   "elapsed_s": 9.938,
+   "sha256": {
+    "front.png": "1e99e64f63da577f5a9eba3a68878528021b0638b714e32cbf99e03509128412",
+    "front_mm.png": "d25ccbd66cd165e1219a2ee36dd6a516c10f21a209649c43cca09e08782fdffc",
+    "oblique.png": "2a2ddfc11dc811d05eb1901f6595e397ae6a3bbc115cc76b0b86a65705662c5b",
+    "oblique_mm.png": "cd13c6d913859626bee7e83ec5854e71731685e5c590cecbff47c030b3ea684f",
+    "obs.json": "92b4c6a79132eec72aeb0051e6a314dc5df2d7e062427ade7518817c1be1780a",
+    "top.png": "4c094fb5792ce1f6ae1e790e48e0bc744987361923f38d1283cc6e776c06981b",
+    "top_mm.png": "5801cc07413171e17263a1a230f575eae598ff9e789bd7fa1ab5312a392ac5e7"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       0.051,
+       -0.099,
+       0.17,
+       90,
+       1
+      ]
+     ],
+     [
+      30,
+      [
+       0.051,
+       -0.099,
+       0.299,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift the carton to clear the basket",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 129,
+   "arms": [
+    {
+     "xyz": [
+      0.05094,
+      -0.09889,
+      0.29886
+     ],
+     "gap": 0.05302,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0
+     ],
+     "fingers_point": [
+      -0.0,
+      -0.0,
+      -1.0
+     ],
+     "joints": [
+      -0.06397,
+      0.36592,
+      -0.10023,
+      -1.66619,
+      0.03993,
+      2.03012,
+      0.61093
+     ]
+    }
+   ],
+   "elapsed_s": 15.327,
+   "sha256": {
+    "front.png": "a39924d47771b50cff9ccf1673a3816023dec3059b570b2489b252dd6bc61d55",
+    "front_mm.png": "d138e4fbf7a58ead1c1257e0f7645ba2efae8bb7c62cb63dec61145e4fc66a27",
+    "oblique.png": "b13f6fb19b835bd45a74a9eef3282d1163d55ce9e1fee5df3c2eb040435d216e",
+    "oblique_mm.png": "ed876a3932a33b2d3d00c1f819a0ef3eb4f7df68bab53045e6dbd3595344bc03",
+    "obs.json": "2ca51c95ffb9d9a624b2fea7687eb2a6642361ec10cf7549e6001ba1c0799f95",
+    "top.png": "4752c28151545714a5c0f3e3a218edd0de6c536c537303ad15e96ddbfba356f1",
+    "top_mm.png": "71cfc031c76f37ecf542e9bd039042a0d534510eda8ce58e6093c7b8922d48a0"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       0.025,
+       0.075,
+       0.299,
+       90,
+       1
+      ]
+     ],
+     [
+      35,
+      [
+       -0.005,
+       0.251,
+       0.299,
+       90,
+       1
+      ]
+     ],
+     [
+      27,
+      [
+       -0.005,
+       0.251,
+       0.143,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Carry the orange juice carton upright over the basket and descend",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 216,
+   "arms": [
+    {
+     "xyz": [
+      -0.00487,
+      0.25124,
+      0.14308
+     ],
+     "gap": 0.05305,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0007
+     ],
+     "fingers_point": [
+      -0.0007,
+      -0.0007,
+      -1.0
+     ],
+     "joints": [
+      0.18552,
+      0.54351,
+      0.23266,
+      -1.83576,
+      -0.17045,
+      2.35903,
+      1.29337
+     ]
+    }
+   ],
+   "elapsed_s": 20.799,
+   "sha256": {
+    "front.png": "1e9c980a83fbc2b0bc58ab4878809bc30daaf778860a1f20825fd10066fa0f2c",
+    "front_mm.png": "9c934ed779aab81935d21ffa42893ac408b58bef2b03766013afabfe6c0cbb4a",
+    "oblique.png": "c7a0ac9003ff13c8dcb8be205592a418fec7547ad82594f8bb88cf69b28f7df7",
+    "oblique_mm.png": "831dd53e57f00ffc8f22aa1fe0faf679b837ff34d8e58691eb55d0745c9aa388",
+    "obs.json": "db72ab99b47f5b2ada2c68d86f9c0aa5d3f879cde8451b23e984b03c25e17f2d",
+    "top.png": "4642c98e777a2f9deb51b7f5d817f02ea23eeab9c4f7b47e1d1ee0f3a48fe391",
+    "top_mm.png": "56ced334cc0f0fe2f364d941fe01a6c70b27c2540065930c440200f4dd45783b"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       -0.005,
+       0.251,
+       0.143,
+       90,
+       -1
+      ]
+     ],
+     [
+      24,
+      [
+       -0.005,
+       0.251,
+       0.278,
+       90,
+       -1
+      ]
+     ],
+     [
+      42,
+      [
+       -0.144,
+       0.0,
+       0.263,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Open the pads and move away to verify final placement",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 300,
+   "arms": [
+    {
+     "xyz": [
+      -0.14364,
+      -8e-05,
+      0.2633
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0014,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00208,
+      -0.17627,
+      -0.0023,
+      -2.46842,
+      -0.00021,
+      2.29076,
+      0.78558
+     ]
+    }
+   ],
+   "elapsed_s": 26.088,
+   "sha256": {
+    "front.png": "adf9ecc941c854bdb96081b757e9fe1a30d8a9b7c9f8d6679bf7c5149c5097e4",
+    "front_mm.png": "b9e92e104d5ac59f93a88be20b411f1b180f2110a54f4d7f9eb7abb0bbb15c1d",
+    "oblique.png": "720ae77cb2a41d997a5c34708fb6f71eb171e10aad7fbccf57cf96ab44e93ba6",
+    "oblique_mm.png": "855249eb7476770714d8a28fd6a93ec9691b3ca48843c76801e992c4cf554d63",
+    "obs.json": "d699a1cabac4e92862617e7066b06dcb002c0ad068480eb759225c3ff96bb5c2",
+    "top.png": "5eaa31959c927afb1bd068fccc0f70109c4828a2aa156ff8f73aa727b3119731",
+    "top_mm.png": "b8603292bb186334b17f4cae3d6f79ffe31447f33ac906a56f9d96853938fc17"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Orange juice carton stands inside basket with gripper clear",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 300,
+   "arms": [
+    {
+     "xyz": [
+      -0.14364,
+      -8e-05,
+      0.2633
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0014,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00208,
+      -0.17627,
+      -0.0023,
+      -2.46842,
+      -0.00021,
+      2.29076,
+      0.78558
+     ]
+    }
+   ],
+   "elapsed_s": 29.508,
+   "sha256": {
+    "front.png": "adf9ecc941c854bdb96081b757e9fe1a30d8a9b7c9f8d6679bf7c5149c5097e4",
+    "front_mm.png": "b9e92e104d5ac59f93a88be20b411f1b180f2110a54f4d7f9eb7abb0bbb15c1d",
+    "oblique.png": "720ae77cb2a41d997a5c34708fb6f71eb171e10aad7fbccf57cf96ab44e93ba6",
+    "oblique_mm.png": "855249eb7476770714d8a28fd6a93ec9691b3ca48843c76801e992c4cf554d63",
+    "obs.json": "aa586d9a16364e7e2b6441f53f44c62485661ce26b4583c09bdcef8ea17ce0d7",
+    "top.png": "5eaa31959c927afb1bd068fccc0f70109c4828a2aa156ff8f73aa727b3119731",
+    "top_mm.png": "b8603292bb186334b17f4cae3d6f79ffe31447f33ac906a56f9d96853938fc17"
+   }
+  }
+ ],
+ "done": true
+}

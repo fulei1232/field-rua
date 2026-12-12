@@ -1,0 +1,732 @@
+{
+ "task": "NutAssemblyRound",
+ "seed": 1919,
+ "goal": "Pick up the round nut and seat it on the matching round peg. Release and withdraw.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.10277,
+      0.0,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.134,
+   "sha256": {
+    "front.png": "b0075bdc611bd048daca631b30b2002a1abac105f8c03b4cca215583a2339c75",
+    "front_mm.png": "d9221d977fe5bf932ed725a98c89ee31c358be5171c3b491afc2739d766e755d",
+    "oblique.png": "64333c2c9e0c4684d9bc88d7b848d5f99fb0eb5f4cc6ae8077ae99393d46cd22",
+    "oblique_mm.png": "2860e145fe240e09846c8e7b780c8caa2ce7bfeff9d6630e4672395dfc928ec9",
+    "obs.json": "b1b3610b5d7ebbb52078aa39da0bb585c1cf087afb76891d552b6bd6a17ccd8b",
+    "top.png": "abfed550f2b7fcd3d85814f2c1b1ea8c6ce386aae446eac541f7481e2466d3f7",
+    "top_mm.png": "c566a4a1279bfb1451f4e72c588938ac071150fe76b1fc8f5193e3861a8901d8"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      29,
+      [
+       -0.175,
+       0.065,
+       1.038,
+       100,
+       -1
+      ]
+     ]
+    ],
+    "note": "The nut is near the arm. Move aside to measure its settled pose and the tab.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 29,
+   "arms": [
+    {
+     "xyz": [
+      -0.17511,
+      0.06508,
+      1.03788
+     ],
+     "gap": 0.07896,
+     "closing_axis": [
+      -0.1733,
+      0.9849,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.0005,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.03677,
+      -0.01991,
+      0.13216,
+      -2.75987,
+      0.00636,
+      2.74066,
+      0.77474
+     ]
+    }
+   ],
+   "elapsed_s": 15.611,
+   "sha256": {
+    "front.png": "d4f615c3ae85711b1a51999c9a211318c11e1ee7b744107bb541f3bf1dcb20a9",
+    "front_mm.png": "c7baa70dad13f18ac2e65006a1a7d428aa57ee5cd938363da24c87aab68b7a41",
+    "oblique.png": "d4950a4b9fe60ad9b5543f8a8e693fe530c6723e6711854902a2f2bc36cc8d7f",
+    "oblique_mm.png": "09aaaa39c604e840e5ec6aca0c60370563e849000fd7ea69d3a021400c130edd",
+    "obs.json": "9ae230e7de38da8f7ddaae94f2a7b32463f5ae41ab220eed07b176451fee2a6a",
+    "top.png": "6fc4339d12db9bb42f98e086a4f81e8224a6f6780d2c5627d4291339008a2103",
+    "top_mm.png": "b7c5a50383297e4ae5560ef117cff3511962c2a75d8ba7050fab14dae7b73347"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      31,
+      [
+       -0.0537,
+       -0.1065,
+       0.917,
+       125.7,
+       -1
+      ]
+     ],
+     [
+      17,
+      [
+       -0.0537,
+       -0.1065,
+       0.856,
+       125.7,
+       -1
+      ]
+     ]
+    ],
+    "note": "The tab points about 36 degrees from positive x. Bring the fingers across the tab.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 77,
+   "arms": [
+    {
+     "xyz": [
+      -0.05401,
+      -0.10685,
+      0.85588
+     ],
+     "gap": 0.07987,
+     "closing_axis": [
+      -0.584,
+      0.8117,
+      -0.0002
+     ],
+     "fingers_point": [
+      0.0007,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.18578,
+      0.74739,
+      -0.01404,
+      -2.2035,
+      0.05236,
+      2.95124,
+      -0.08524
+     ]
+    }
+   ],
+   "elapsed_s": 31.553,
+   "sha256": {
+    "front.png": "c972b52f7d084db5276dcafa2e77799c77600b97603b94508b20454020ae4d78",
+    "front_mm.png": "567f3ff4052f41f11d3890492a3bf86c8d05972415436dd6be18c9550719645d",
+    "oblique.png": "3cc8dd9d213d79d79f107a8caba8cde99b01f42e103aa34b10250e8502e86479",
+    "oblique_mm.png": "3af54b0be15eab9423353e2b5244821cda892da4efd45836afd889fc879d4fbb",
+    "obs.json": "5b497b81789440856bf4250a36dc4cfa06c8c602b1508da2d0d172c1380ab58e",
+    "top.png": "a5bb28301b257f4d6dd1143bcf6277aad14512f56dc7069242ffe9da359e829d",
+    "top_mm.png": "f6b92ef4d8b167bc4039262e5098735e688f28506840e502b3fd367445777ad0"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       -0.0537,
+       -0.1065,
+       0.8305,
+       125.7,
+       -1
+      ]
+     ],
+     [
+      20,
+      [
+       -0.0537,
+       -0.1065,
+       0.8305,
+       125.7,
+       1
+      ]
+     ],
+     [
+      14,
+      [
+       -0.0537,
+       -0.1065,
+       0.866,
+       125.7,
+       1
+      ]
+     ]
+    ],
+    "note": "The fingers clear the ring. Pinch the tab near the table and lift a short distance.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 128,
+   "arms": [
+    {
+     "xyz": [
+      -0.05329,
+      -0.10633,
+      0.86613
+     ],
+     "gap": 0.03055,
+     "closing_axis": [
+      -0.5832,
+      0.8123,
+      0.0007
+     ],
+     "fingers_point": [
+      -0.0012,
+      0.0,
+      -1.0
+     ],
+     "joints": [
+      -0.19854,
+      0.71879,
+      -0.00557,
+      -2.21534,
+      0.01667,
+      2.93291,
+      -0.05582
+     ]
+    }
+   ],
+   "elapsed_s": 40.013,
+   "sha256": {
+    "front.png": "4a803e9a2f775f196a849c68653142689b58a112d7dc2bf6ba2c71298fd5122f",
+    "front_mm.png": "28d5a158bbf1ef9d98eb56ad65fe62adb44f89dfd6d024c5035f6c9c7f8535b3",
+    "oblique.png": "ac247129f96cb25247693dc14162b32e8f8aae54cbeb1511ba5a1872bdf3da58",
+    "oblique_mm.png": "a7997e4859d1f60100176621b867d1fb61bf3aea1d62c3bf67519bd54b49284d",
+    "obs.json": "7810a483e70f96b56edf1b76f98d878707b00c85022d299829c91b58e531ca36",
+    "top.png": "c80f688612fec50d1229ca60aeb619c379d9929741594cceefa918917b2469d5",
+    "top_mm.png": "8ace4f39ab31b9d31a9fbd072f038f1e7a0292ea3b5b8baf3dc97e74b3531980"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       -0.0537,
+       -0.1065,
+       0.94,
+       125.7,
+       1
+      ]
+     ],
+     [
+      17,
+      [
+       -0.0537,
+       -0.1065,
+       0.999,
+       125.7,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       -0.044,
+       -0.101,
+       0.999,
+       144,
+       1
+      ]
+     ],
+     [
+      13,
+      [
+       -0.024,
+       -0.091,
+       0.999,
+       162,
+       1
+      ]
+     ]
+    ],
+    "note": "The nut rose with the fingers. Raise it above peg height and rotate the tab toward positive y.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 188,
+   "arms": [
+    {
+     "xyz": [
+      -0.02323,
+      -0.09271,
+      0.99962
+     ],
+     "gap": 0.03055,
+     "closing_axis": [
+      -0.9511,
+      0.3089,
+      0.0039
+     ],
+     "fingers_point": [
+      -0.0033,
+      0.0025,
+      -1.0
+     ],
+     "joints": [
+      -0.13777,
+      0.41135,
+      -0.03133,
+      -2.2336,
+      0.02996,
+      2.64095,
+      -0.66374
+     ]
+    }
+   ],
+   "elapsed_s": 46.058,
+   "sha256": {
+    "front.png": "a23314a340ad250955da3738c7ffc34f069ab51abb229574e6708d9ce877bb8e",
+    "front_mm.png": "7d06ae44519bb0bb3df966e6870987f6cbbda2d9012a5d3383452bc2dd4c8451",
+    "oblique.png": "507eba0af5eb74e02eafeee1eec51909a1f018fae594c999cbc37792cd3241c7",
+    "oblique_mm.png": "2bf8eb979367c24b3d1d96ed4dcfe55e63548205842f1e51fe0b1dd603f9b75b",
+    "obs.json": "2fbe31f7f159acf15e175c637f8a9c75ac34ba31bc2bc6a17034beae6e7a3577",
+    "top.png": "a27c269c65b3ff94f253c3fcbf1108960cffc97a05556ca2b47bbc2d3db805c3",
+    "top_mm.png": "7612fb6560baeb5404ca25584241fd86c22858a1f50623c7d5f2a7fbc795e961"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       0.007,
+       -0.077,
+       0.999,
+       180,
+       1
+      ]
+     ],
+     [
+      12,
+      [
+       0.042,
+       -0.065,
+       0.999,
+       198,
+       1
+      ]
+     ],
+     [
+      12,
+      [
+       0.079,
+       -0.055,
+       0.999,
+       216,
+       1
+      ]
+     ],
+     [
+      16,
+      [
+       0.118,
+       -0.0515,
+       0.999,
+       226,
+       1
+      ]
+     ]
+    ],
+    "note": "The ring is roughly horizontal. Swing it ahead of the gripper toward the round peg.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 240,
+   "arms": [
+    {
+     "xyz": [
+      0.12041,
+      -0.05161,
+      1.00067
+     ],
+     "gap": 0.03055,
+     "closing_axis": [
+      -0.6944,
+      -0.7196,
+      0.006
+     ],
+     "fingers_point": [
+      -0.0089,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.13992,
+      0.72873,
+      0.07349,
+      -1.6536,
+      -0.07099,
+      2.37096,
+      -1.62175
+     ]
+    }
+   ],
+   "elapsed_s": 53.505,
+   "sha256": {
+    "front.png": "98744ef68017891454f3c991ce1f942e0a257ed15535aec802bd77fef0a43635",
+    "front_mm.png": "bb493ee153532819a5297026fe6e5ed3db8fea857eae638df7716817d68f2b14",
+    "oblique.png": "ec9e1f9fbffc3bf53b6e506d55db4c22382cd77b45f3b8d49fe82a4174368b2a",
+    "oblique_mm.png": "cfe1c92f869ae66b8f58aede690c30fab21ba1e0c84e5bb25c5b14ae14afe1b9",
+    "obs.json": "881a25c55e4a14d46103168cd35b871827a377b8a4387e522eaab2b6cb975a59",
+    "top.png": "66d08c75bb96ec3529a68bdaf79b1c769c012d33db3d5570fbcf955d985fef4e",
+    "top_mm.png": "25f8151240bdea084edc3f06c938091c5ef977d5b438a627c116421dc91498c0"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.148,
+       -0.0515,
+       0.994,
+       226,
+       1
+      ]
+     ],
+     [
+      20,
+      [
+       0.179,
+       -0.0515,
+       0.985,
+       226,
+       1
+      ]
+     ]
+    ],
+    "note": "The front view shows lateral alignment. Advance the remaining distance along x above the peg.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 274,
+   "arms": [
+    {
+     "xyz": [
+      0.18098,
+      -0.05139,
+      0.98643
+     ],
+     "gap": 0.03055,
+     "closing_axis": [
+      -0.6947,
+      -0.7192,
+      0.0056
+     ],
+     "fingers_point": [
+      -0.0079,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.12005,
+      0.9432,
+      0.07051,
+      -1.29832,
+      -0.07317,
+      2.23125,
+      -1.62083
+     ]
+    }
+   ],
+   "elapsed_s": 58.513,
+   "sha256": {
+    "front.png": "07f1ca9e56490238fa548195f812ae8821e4baa97283f4cfe3181e308c7760ae",
+    "front_mm.png": "7670cc9d5813ecba014a755df718eca138065e148f6171caebcc10241268d5bd",
+    "oblique.png": "94a403b84e5a9d27bf53685f039b760d141932a668ae50ab75d65b0f929c97f5",
+    "oblique_mm.png": "3dc793e902c87d4e9c86f0704a9bd3f41ce404fb9efe793603f4d5e12668eff5",
+    "obs.json": "988de20febf76602798dee8be477f64835a560f6444ef3ce321597c6476471fe",
+    "top.png": "5967edeb180b8c4367184d8bb27c9c3ec668567be992bf5100887cb06264383c",
+    "top_mm.png": "e48249ba85292e373ee0709d7c335c0a62568c891c9503157ea84d419ab7c1bd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.179,
+       -0.0515,
+       0.958,
+       226,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       0.179,
+       -0.0515,
+       0.932,
+       226,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       0.179,
+       -0.0515,
+       0.903,
+       226,
+       1
+      ]
+     ]
+    ],
+    "note": "Both views show the ring over the peg. Lower it incrementally to check engagement.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 318,
+   "arms": [
+    {
+     "xyz": [
+      0.17946,
+      -0.05165,
+      0.90329
+     ],
+     "gap": 0.03055,
+     "closing_axis": [
+      -0.6945,
+      -0.7195,
+      0.001
+     ],
+     "fingers_point": [
+      -0.0018,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.11977,
+      1.10674,
+      0.06981,
+      -1.22966,
+      -0.08602,
+      2.3317,
+      -1.617
+     ]
+    }
+   ],
+   "elapsed_s": 63.609,
+   "sha256": {
+    "front.png": "7ed184b0ebae3ca9866cb9d8196a94c19888cb1dd7d54c1163b25eaf114741c1",
+    "front_mm.png": "8ab47b7313bc86dbc7bc236b7a186521f4bcb2eba95c3f06fe4420c4e912f976",
+    "oblique.png": "a4d1e70c12816d15039b1b3c3d21bc43624beef482ccf3f6fb501cd23bc3decc",
+    "oblique_mm.png": "39072b67e28156acbe6358d9fb0c23224aff080c6a1fc51aa13dbdaaca400e26",
+    "obs.json": "f1fc39e9944fb790fe6dfd6a38ea2c49211e923b95664486d82232eb41cf6b68",
+    "top.png": "29d79c60de4bdaaea50e14c80e505c09161a8c57237fa76cb421ca6f1c9bb890",
+    "top_mm.png": "acbfabaacb5cd371ac03d81831e6337b62a354a63bfec860e721fcd5d53686a9"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       0.179,
+       -0.0515,
+       0.867,
+       226,
+       1
+      ]
+     ],
+     [
+      19,
+      [
+       0.179,
+       -0.0515,
+       0.867,
+       226,
+       -1
+      ]
+     ],
+     [
+      22,
+      [
+       0.179,
+       -0.0515,
+       1.004,
+       226,
+       -1
+      ]
+     ],
+     [
+      34,
+      [
+       -0.047,
+       0.04,
+       1.035,
+       184,
+       -1
+      ]
+     ],
+     [
+      20,
+      [
+       -0.047,
+       0.04,
+       1.035,
+       184,
+       -1
+      ]
+     ]
+    ],
+    "note": "The round peg passes through the opening. Release the nut onto the base and withdraw.",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 427,
+   "arms": [
+    {
+     "xyz": [
+      -0.04677,
+      0.03987,
+      1.03514
+     ],
+     "gap": 0.07993,
+     "closing_axis": [
+      -0.9975,
+      -0.07,
+      0.0008
+     ],
+     "fingers_point": [
+      -0.0008,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.02721,
+      0.26489,
+      0.10023,
+      -2.34901,
+      -0.05142,
+      2.61128,
+      -0.74107
+     ]
+    }
+   ],
+   "elapsed_s": 70.626,
+   "sha256": {
+    "front.png": "8242f6c97bb4f55165ba09393928f70d098e262e528cd3c7b61e8e71279aea9e",
+    "front_mm.png": "2a1d81daff551a4d03b6acfc86e4a7616b8ca2549df6234646ea51081db37194",
+    "oblique.png": "e02a20d3f3f6e3d643b7353d6d2dea327b3ab544563ef09a442e60d2cdf48686",
+    "oblique_mm.png": "5e5ec51452a1766730ee31640c53e3f7e4dae40581e1f1bd0d936a6b69144597",
+    "obs.json": "4d17d49f7a5fef56de375d7db73c8c77af40c410b88056113388eee4c3966598",
+    "top.png": "bd8d02bd3b390eb04ea9d83c5ee3da0bfe7c9988fe18a527ac136b81d46bf683",
+    "top_mm.png": "b744a31e4049efdc36d23bc1bdfbeedea85ab3614f1a26902c66d51fdc102eca"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "The nut sits flat around the round peg on the tabletop with the fingers withdrawn.",
+    "seq": 8
+   },
+   "frame": "f09",
+   "step": 427,
+   "arms": [
+    {
+     "xyz": [
+      -0.04677,
+      0.03987,
+      1.03514
+     ],
+     "gap": 0.07993,
+     "closing_axis": [
+      -0.9975,
+      -0.07,
+      0.0008
+     ],
+     "fingers_point": [
+      -0.0008,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.02721,
+      0.26489,
+      0.10023,
+      -2.34901,
+      -0.05142,
+      2.61128,
+      -0.74107
+     ]
+    }
+   ],
+   "elapsed_s": 74.763,
+   "sha256": {
+    "front.png": "8242f6c97bb4f55165ba09393928f70d098e262e528cd3c7b61e8e71279aea9e",
+    "front_mm.png": "2a1d81daff551a4d03b6acfc86e4a7616b8ca2549df6234646ea51081db37194",
+    "oblique.png": "e02a20d3f3f6e3d643b7353d6d2dea327b3ab544563ef09a442e60d2cdf48686",
+    "oblique_mm.png": "5e5ec51452a1766730ee31640c53e3f7e4dae40581e1f1bd0d936a6b69144597",
+    "obs.json": "c38281816e7ffe33fda60f3a8f99e3f952076c33de3204673cc21ba6ee51c968",
+    "top.png": "bd8d02bd3b390eb04ea9d83c5ee3da0bfe7c9988fe18a527ac136b81d46bf683",
+    "top_mm.png": "b744a31e4049efdc36d23bc1bdfbeedea85ab3614f1a26902c66d51fdc102eca"
+   }
+  }
+ ],
+ "done": true
+}

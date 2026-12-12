@@ -1,0 +1,1 @@
+{"task": "PickPlaceBread", "goal": "Pick up the bread in the source bin and place it in the target grid, +x -y quadrant of the grid relative to its center. Release and withdraw.", "moves": 7, "requests": 8, "steps": 299, "ever": 1, "final": 1, "hold": 1, "positive_ticks": 67, "files_verified": 63, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

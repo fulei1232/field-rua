@@ -1,0 +1,366 @@
+{
+ "task": "Lift",
+ "seed": 1911,
+ "goal": "Lift the red block at least 10 cm off the table and hold it.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.10277,
+      0.0,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.229,
+   "sha256": {
+    "front.png": "182107e69739e9fa633aecc6b7bd81ce4ba7510e5031bd56ad21b07f77365595",
+    "front_mm.png": "2c4046657a7fb8701fbda3807d56ceb74d953b1bacd191c1546072225a1fb781",
+    "oblique.png": "ba8d7fe5ca283439434c7e92cee275754e01bd6e04f0196ec237577a6f92617a",
+    "oblique_mm.png": "610d129c1cd80b83a0a7ebc8bf2e145f5aa4e69f0fb605ec2f8a80f248e72c19",
+    "obs.json": "261a54bbf5b4e0cb2ed6d17917b9c4f4ac3535f98764c88892a4983a276a308b",
+    "top.png": "7c1ad0e611d78a47b33839af9f813dd675bf65fcfdb4b95d95ed5be37a5232d4",
+    "top_mm.png": "f8330db625e974a37e05bec90d3c48db09edefb8456ef131bc84090dce970661"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.001,
+       0.026,
+       0.935,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Red top surface near (0, 0.026, 0.852). Approach with open pads.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 25,
+   "arms": [
+    {
+     "xyz": [
+      -0.00217,
+      0.02609,
+      0.93428
+     ],
+     "gap": 0.07876,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0034,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.02269,
+      0.59657,
+      0.02093,
+      -2.14981,
+      -0.03086,
+      2.74948,
+      0.85479
+     ]
+    }
+   ],
+   "elapsed_s": 46.738,
+   "sha256": {
+    "front.png": "d1a4e607035606d9bbce58d2b9f1e71f324366a5a3d7f08bad7fe37eb170fefd",
+    "front_mm.png": "b1e2ddfd16819ea295d9fd5da26d018436f9d6e250c691278ef1ccebdf029e31",
+    "oblique.png": "8a3639eccea3ac1c21bc3819118a363c937b3e2aaa99355f6b9e7ef263cb6b2a",
+    "oblique_mm.png": "bc3c839ea313b9c0802b504c21f5a1f85731f1980e34887b5c47f78f8d96cc6d",
+    "obs.json": "82c22b0b56f5009f178a3546b2071b2a0ca49a0f7d0d25a75ae05e96318f14a3",
+    "top.png": "7aff5ff4cc09e34e154a199a95ddabd2668ab9c84ffe65f10b0cee3239e52e81",
+    "top_mm.png": "d18943f21ac94f1d68f80c5135d744cc2f9340d878090ea8ecddc8777d9a6b5d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       0,
+       0.0265,
+       0.824,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Block has settled to table height. Lower the open pads around its midpoint.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 43,
+   "arms": [
+    {
+     "xyz": [
+      -7e-05,
+      0.02675,
+      0.82403
+     ],
+     "gap": 0.07944,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0003
+     ],
+     "fingers_point": [
+      0.0002,
+      -0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.03239,
+      0.89195,
+      0.01085,
+      -1.99999,
+      -0.03524,
+      2.89197,
+      0.85957
+     ]
+    }
+   ],
+   "elapsed_s": 50.638,
+   "sha256": {
+    "front.png": "032735b7cdd693e9558e2a849bbeb4d7363f6394348a8d7d2a0e5c69f23126eb",
+    "front_mm.png": "91260a622970b1e40767246139681aca418de9d73ff525dbc679cf524a95279c",
+    "oblique.png": "ab5343692927cb021605cc6dfd6539e6e6d03250d3cab3c4e1801ff0134a8e9a",
+    "oblique_mm.png": "6b5c9ce709d80e3611b36fb30196843b1a8b233278865ada088fb2e98ecd06a5",
+    "obs.json": "7e8b4cafcda59558ddedf39ae7ec3e9c0297a04126d0661ae95045989b976a57",
+    "top.png": "e40879c9524a9901d36e159d617d899b5a3a9735a494d1764f2d198bfdaa9dc1",
+    "top_mm.png": "49a00e617bc9adb1a0beb2d744c10ccf225ee2d68521d0b3d51b7612177e5d7e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       0,
+       0.0265,
+       0.824,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Block centered in front view. Close fingers and hold position.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 59,
+   "arms": [
+    {
+     "xyz": [
+      1e-05,
+      0.02672,
+      0.82405
+     ],
+     "gap": 0.0402,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      -0.0002
+     ],
+     "fingers_point": [
+      0.0,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.0324,
+      0.89201,
+      0.01081,
+      -1.99967,
+      -0.0349,
+      2.89153,
+      0.8591
+     ]
+    }
+   ],
+   "elapsed_s": 54.713,
+   "sha256": {
+    "front.png": "c08814e8ccabe1f9703db305b6961a01594f319670ceeb9293e04b3699eeea83",
+    "front_mm.png": "b833afc11f0ec961981fdea893a32b041f3f7a5bad5c00fabedc571fef3d20d9",
+    "oblique.png": "228af1a65050261371f769d13805575928b2d2681fbcb223646e9dc88155a79d",
+    "oblique_mm.png": "8b37c96faf53475a7e18cfa5295682a9506e3feff601074335bed152e8bf20ce",
+    "obs.json": "80ef2336bf54f4c2af3d8fa05452fc4ea3c2495ad69a04e2bc7c43a510995195",
+    "top.png": "79bd1b081267816d72a7e8b5a110ffb0e60e84ec3b253d45557388102bb90c34",
+    "top_mm.png": "fd031e83ff04d12cb6040643d87051ad210f63243c781a6e0c85b581d47bce93"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      6,
+      [
+       0,
+       0.0265,
+       0.85,
+       90,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       0.0265,
+       0.9,
+       90,
+       1
+      ]
+     ],
+     [
+      8,
+      [
+       0,
+       0.0265,
+       0.951,
+       90,
+       1
+      ]
+     ],
+     [
+      24,
+      [
+       0,
+       0.0265,
+       0.99,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Gap is 40 mm with both fingers touching the block. Lift in stages and hold.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 105,
+   "arms": [
+    {
+     "xyz": [
+      7e-05,
+      0.02653,
+      0.98992
+     ],
+     "gap": 0.04009,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0008,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.02163,
+      0.4659,
+      0.02418,
+      -2.1733,
+      -0.02256,
+      2.63815,
+      0.84926
+     ]
+    }
+   ],
+   "elapsed_s": 59.29,
+   "sha256": {
+    "front.png": "4d058aef006b5df28d207ba3de93745092e2960cd67227ceb4f07c67a9683fbc",
+    "front_mm.png": "b9b2a009e79c05f999fd68ade80c2424cf659a6f528113b0cd1f186dfb5061a6",
+    "oblique.png": "9bd9185209ec9db7d3bb93ff851618907f53aa3098b34187e8b55a254eaab6f0",
+    "oblique_mm.png": "49411652d80cb918afc07c4a8fbf83a16f93632601227e94afd0c6dc4bbfdb0e",
+    "obs.json": "5d24354c21fd78286a56dd207cd9a17c5d1d1b3b6b3db87fa02c9d9dc3bfe6e7",
+    "top.png": "16d0d13e0dfa85edb728ab41b72120451a6742b223a676933c98e1897111a6de",
+    "top_mm.png": "4a4c11ac97a2f96aadb9d8b2ed5821406c93fca4a7eb8d027955b77104f4cbb6"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Front and oblique depth show the block held about 16 cm above the table. The gap remains 40 mm.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 105,
+   "arms": [
+    {
+     "xyz": [
+      7e-05,
+      0.02653,
+      0.98992
+     ],
+     "gap": 0.04009,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0008,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.02163,
+      0.4659,
+      0.02418,
+      -2.1733,
+      -0.02256,
+      2.63815,
+      0.84926
+     ]
+    }
+   ],
+   "elapsed_s": 63.038,
+   "sha256": {
+    "front.png": "4d058aef006b5df28d207ba3de93745092e2960cd67227ceb4f07c67a9683fbc",
+    "front_mm.png": "b9b2a009e79c05f999fd68ade80c2424cf659a6f528113b0cd1f186dfb5061a6",
+    "oblique.png": "9bd9185209ec9db7d3bb93ff851618907f53aa3098b34187e8b55a254eaab6f0",
+    "oblique_mm.png": "49411652d80cb918afc07c4a8fbf83a16f93632601227e94afd0c6dc4bbfdb0e",
+    "obs.json": "8c8448790b8c5a8fa0fc4995c16bb644622b01c0734193c8831e9c4bb7642114",
+    "top.png": "16d0d13e0dfa85edb728ab41b72120451a6742b223a676933c98e1897111a6de",
+    "top_mm.png": "4a4c11ac97a2f96aadb9d8b2ed5821406c93fca4a7eb8d027955b77104f4cbb6"
+   }
+  }
+ ],
+ "done": true
+}

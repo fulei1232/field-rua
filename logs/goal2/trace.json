@@ -1,0 +1,465 @@
+{
+ "task": "goal2",
+ "seed": 0,
+ "goal": "put the wine bottle on top of the cabinet. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.21222,
+      -0.01862,
+      1.15661
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0149,
+      0.9998,
+      -0.011
+     ],
+     "fingers_point": [
+      -0.0862,
+      -0.0097,
+      -0.9962
+     ],
+     "joints": [
+      -0.00066,
+      -0.12909,
+      -0.03688,
+      -2.45184,
+      -0.02237,
+      2.2368,
+      0.77879
+     ]
+    }
+   ],
+   "elapsed_s": 0.368,
+   "sha256": {
+    "front.png": "23c6bc04b03fd42ef1701af71f1177c567d621d94f6bffa803a49b10134d9e30",
+    "front_mm.png": "c734262d10683a191d08b53edd101969555ed093805cb0bc0e060c670a6e8537",
+    "oblique.png": "0e0ec3ae1b547b1b623a84cde356f52187a3846e88cff29dba21fb3d295289b2",
+    "oblique_mm.png": "a21452eff57fdb46dfcc401b0e68c59a737a6f49061ddc427281cb1fda557342",
+    "obs.json": "2c790a6c30313b65c602213d13d3be820c6de321fa405a5edd3d725f36fc59c8",
+    "top.png": "697f8d239037839f1eaade0fb2a03cccdad0e91edb4233fc7991ff5dc70688bf",
+    "top_mm.png": "51fa6c93306ff60d510d80bc1cfb572e1c37352cccb92822f8665c4d3f87e119"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.14,
+       0.095,
+       1.195,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Clear the bottle from the overhead view and let the objects settle.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 25,
+   "arms": [
+    {
+     "xyz": [
+      -0.14036,
+      0.09507,
+      1.19471
+     ],
+     "gap": 0.07878,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.0012,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      0.04186,
+      0.00034,
+      0.13917,
+      -2.20969,
+      -0.00044,
+      2.21121,
+      0.96751
+     ]
+    }
+   ],
+   "elapsed_s": 8.135,
+   "sha256": {
+    "front.png": "b9dd355eeeacf449a5ab51c6cfdae85bbb8e111e841ca00d481168d98b59060c",
+    "front_mm.png": "806fef7911ead2d3cd3e3e043be6aee07d01cdec9573c0047a6c3f73d76f5180",
+    "oblique.png": "ca159a20ec7d66ef395c24d814221d6f3004ce550436abc54ac059089a21b28f",
+    "oblique_mm.png": "29c794d612843a331ca67df9f6b634ca9261bafbd5041cccca9e310223986f6a",
+    "obs.json": "9626bc0df3145feebfff0166c0effbfb468b00feda4b11df48be8e8886e25709",
+    "top.png": "663091d30b28c470e8805994e3a783caa5f823c5c200a117cf6affe61456fd15",
+    "top_mm.png": "e9489f40b443f93a5dd09908385b82f1d5e6dd4f33bcff9f1c88c22fbbec71a4"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      22,
+      [
+       -0.195,
+       -0.039,
+       1.091,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Bottle cap projects near x \u22120.195, y \u22120.039. Approach vertically.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 47,
+   "arms": [
+    {
+     "xyz": [
+      -0.19641,
+      -0.03905,
+      1.09004
+     ],
+     "gap": 0.07954,
+     "closing_axis": [
+      -0.0007,
+      1.0,
+      0.0
+     ],
+     "fingers_point": [
+      0.005,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.01933,
+      0.01659,
+      -0.06461,
+      -2.51151,
+      0.00269,
+      2.53297,
+      0.69906
+     ]
+    }
+   ],
+   "elapsed_s": 14.01,
+   "sha256": {
+    "front.png": "eec1140819f5a480f63178ec1d04d19ad795c4e8c61b8b462e4e92ca9ccdec42",
+    "front_mm.png": "0d1ed5924a068b1629417f403fecf7fbb01e75e8fc1ba77c02c2f449598d3ca4",
+    "oblique.png": "b332da1d79b18f5d71ab9fde433d5121d002de27bee87df7cc81134abef5c674",
+    "oblique_mm.png": "a733e88979cb3c815f12d0d097792734e486c443c4836e0ceea1a2d15e0fe341",
+    "obs.json": "738e7e4d00f7fff163572d25acebf81da2835eb3fe1c7eb26d60bd7fd11d86e4",
+    "top.png": "3ecef38a7291b347772f04f3042773caef1d54d1c774fac0a0f2c8cbd7a55a15",
+    "top_mm.png": "e588e2647143e69708df2806a40252596ca4267e6857d27efe2a4985f273913a"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      19,
+      [
+       -0.195,
+       -0.039,
+       1.033,
+       90,
+       -1
+      ]
+     ],
+     [
+      15,
+      [
+       -0.195,
+       -0.039,
+       1.033,
+       90,
+       1
+      ]
+     ],
+     [
+      20,
+      [
+       -0.195,
+       -0.039,
+       1.14,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Cap height is 1.058 m. Grip the neck and test the lift.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 101,
+   "arms": [
+    {
+     "xyz": [
+      -0.19451,
+      -0.03898,
+      1.14035
+     ],
+     "gap": 0.01496,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      -0.0
+     ],
+     "fingers_point": [
+      -0.0019,
+      -0.0,
+      -1.0
+     ],
+     "joints": [
+      -0.01888,
+      -0.08322,
+      -0.06478,
+      -2.46846,
+      -0.00808,
+      2.38349,
+      0.70855
+     ]
+    }
+   ],
+   "elapsed_s": 19.109,
+   "sha256": {
+    "front.png": "9248abe2378c537a037e12a67be71a151350cf6e288ff1d4910f752eba58ccf4",
+    "front_mm.png": "630590a89e0473d03d15c19fa0ce6536a68047c0d130d4b507f95c36caf0b857",
+    "oblique.png": "d6d00d2e6436383affa99849a4bdfc6e0276b2b7462de33c753c21a65926de76",
+    "oblique_mm.png": "14b945750d03df3989fefa3fa990975dcb9c5cf943fbd7f1717570ada1ce2967",
+    "obs.json": "bab84e07321c352fb2adb1a57537f84c73ee9c3be821b3f3ebc3ec957e5c1560",
+    "top.png": "c8154cf646029d133f5ac410bb9e86c1512bb7d069fb433b4ad64cb95ab80da2",
+    "top_mm.png": "c10c157d853561e19750cad66a1dc83d172afa5e1f06765aa09df93e08d85416"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      28,
+      [
+       -0.143,
+       -0.081,
+       1.304,
+       90,
+       1
+      ]
+     ],
+     [
+      23,
+      [
+       -0.055,
+       -0.17,
+       1.304,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Bottle remains upright in the grip. Raise its base above z 1.126 m before crossing the edge.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 152,
+   "arms": [
+    {
+     "xyz": [
+      -0.05094,
+      -0.17157,
+      1.30821
+     ],
+     "gap": 0.01495,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      0.0071
+     ],
+     "fingers_point": [
+      -0.0195,
+      0.0071,
+      -0.9998
+     ],
+     "joints": [
+      -0.08634,
+      0.24963,
+      -0.21557,
+      -1.58393,
+      0.0555,
+      1.8071,
+      0.47576
+     ]
+    }
+   ],
+   "elapsed_s": 24.274,
+   "sha256": {
+    "front.png": "343abb8dd7c84eee16a78bad8c5e9c424e1d2f4d46d11d391cef4da144fcf0cc",
+    "front_mm.png": "4429c6e0d95505b9012bfde83d4f3c0b678c3319b8ef1657ac795cadd426e8be",
+    "oblique.png": "6b9d98946cfd0028247d2c4d469f0f3ac3adf8f9606cd396e42e89bbb42a1d01",
+    "oblique_mm.png": "454f9907662637cbf621c6f65b4f50bdea52663af1db2d8f5a3d3cb4ab4bb39e",
+    "obs.json": "55e4cbfe7caf98ef3fc54ace41d785240a1439c78da11a9ce2470556fc44f1f8",
+    "top.png": "3e6f42607569cb6d8b14a1d35b9656b7a78fb5f1e793f734a035662191d3f89b",
+    "top_mm.png": "4f68fb9813960b6fb30c81eb7f12cf702c3024b0e98979d140fb12749a402bc1"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      24,
+      [
+       0.02,
+       -0.25,
+       1.299,
+       90,
+       1
+      ]
+     ],
+     [
+      17,
+      [
+       0.02,
+       -0.25,
+       1.268,
+       90,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       0.02,
+       -0.25,
+       1.26,
+       90,
+       1
+      ]
+     ],
+     [
+      20,
+      [
+       0.02,
+       -0.25,
+       1.26,
+       90,
+       -1
+      ]
+     ],
+     [
+      20,
+      [
+       0.02,
+       -0.25,
+       1.326,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Base clears the cabinet. Lower onto its center, release and lift the gripper away.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 248,
+   "arms": [
+    {
+     "xyz": [
+      0.02171,
+      -0.25085,
+      1.32806
+     ],
+     "gap": 0.07924,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      0.0041
+     ],
+     "fingers_point": [
+      -0.0096,
+      0.0041,
+      -0.9999
+     ],
+     "joints": [
+      -0.2374,
+      0.66036,
+      -0.20945,
+      -0.90642,
+      0.12793,
+      1.54574,
+      0.38361
+     ]
+    }
+   ],
+   "elapsed_s": 30.503,
+   "sha256": {
+    "front.png": "95ff33b05c04dad46f922e32d6a47adc6ec757c902f033fa85fb9f0a5e58f235",
+    "front_mm.png": "523cead03837971e210c2cdeed2f5665a535789dc762ed7f0248d774ca69942a",
+    "oblique.png": "4124c302c7b5d75aec9fdc2c1b849468d0c52b44991fc1c984a5dea16891319e",
+    "oblique_mm.png": "7a035f2c531fcabb568cfc6ca5569225aa916a022c3e9578bee7f879a83eeb03",
+    "obs.json": "830f9c3820ee5d71696a6aebb0d1d457ac0bef6f86afbb07a902b16d9266300f",
+    "top.png": "ba1563ba6c91e0ba7861250718cbea011cc166ea7fdff8e0c2e9a601b33e85f5",
+    "top_mm.png": "63990f1290a99169323e45f00579d165b86a0cb064341210fa878e1568c16fb2"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Bottle upright on cabinet top in both views after release.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 248,
+   "arms": [
+    {
+     "xyz": [
+      0.02171,
+      -0.25085,
+      1.32806
+     ],
+     "gap": 0.07924,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      0.0041
+     ],
+     "fingers_point": [
+      -0.0096,
+      0.0041,
+      -0.9999
+     ],
+     "joints": [
+      -0.2374,
+      0.66036,
+      -0.20945,
+      -0.90642,
+      0.12793,
+      1.54574,
+      0.38361
+     ]
+    }
+   ],
+   "elapsed_s": 33.864,
+   "sha256": {
+    "front.png": "95ff33b05c04dad46f922e32d6a47adc6ec757c902f033fa85fb9f0a5e58f235",
+    "front_mm.png": "523cead03837971e210c2cdeed2f5665a535789dc762ed7f0248d774ca69942a",
+    "oblique.png": "4124c302c7b5d75aec9fdc2c1b849468d0c52b44991fc1c984a5dea16891319e",
+    "oblique_mm.png": "7a035f2c531fcabb568cfc6ca5569225aa916a022c3e9578bee7f879a83eeb03",
+    "obs.json": "38a272d798b0c1fe0d29cdf81d16f33e544e3e070710b2a41fc7d2b37ef38e8b",
+    "top.png": "ba1563ba6c91e0ba7861250718cbea011cc166ea7fdff8e0c2e9a601b33e85f5",
+    "top_mm.png": "63990f1290a99169323e45f00579d165b86a0cb064341210fa878e1568c16fb2"
+   }
+  }
+ ],
+ "done": true
+}

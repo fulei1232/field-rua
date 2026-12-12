@@ -1,0 +1,927 @@
+{
+ "task": "goal9",
+ "seed": 0,
+ "goal": "put the wine bottle on the rack. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.21184,
+      -0.00126,
+      1.16982
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0233,
+      0.9997,
+      -0.0114
+     ],
+     "fingers_point": [
+      -0.0623,
+      -0.0128,
+      -0.998
+     ],
+     "joints": [
+      -0.00633,
+      -0.16259,
+      0.0073,
+      -2.45513,
+      -0.01462,
+      2.23013,
+      0.77311
+     ]
+    }
+   ],
+   "elapsed_s": 0.345,
+   "sha256": {
+    "front.png": "ff87e73fb8c601fb1cd83693691ecc0f53ab5f9ee9be59d42c3026081923698d",
+    "front_mm.png": "303c807b851b310ce868299b0c98e32df683c67e6d5a2270c55f60a9cee99c86",
+    "oblique.png": "478d5f3d9fc85956b31878f88484bcef060e0d2b33a4a74885a385ee1d9b1f5c",
+    "oblique_mm.png": "a27346f39eda302efad91cf8b4f94ac56da35e91fc7482893e5ee091a2d5d73a",
+    "obs.json": "a50247930f05abbe8bc36bda9eb9ce0228a3e9515e173a83af703d9ca2cf1920",
+    "top.png": "60aee2e3d5783810badfb2a35decfcd824b56ddf260ce9ecfd6d1087beb94a7c",
+    "top_mm.png": "41475a49249fc13871c643b3ac67c47096450c2854ecf41b6a1eeec653d46323"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       -0.15,
+       0.13,
+       1.14,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Expose the bottle neck and both sloping rack surfaces for depth measurements.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 26,
+   "arms": [
+    {
+     "xyz": [
+      -0.15027,
+      0.13001,
+      1.13979
+     ],
+     "gap": 0.07886,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0
+     ],
+     "fingers_point": [
+      0.0008,
+      -0.0,
+      -1.0
+     ],
+     "joints": [
+      0.05766,
+      0.0777,
+      0.19301,
+      -2.27201,
+      -0.02122,
+      2.34899,
+      1.05117
+     ]
+    }
+   ],
+   "elapsed_s": 8.471,
+   "sha256": {
+    "front.png": "2a7264813488db2743c2e6791ad2c8e6c34278703065cd72e51505d501cff2fc",
+    "front_mm.png": "1bcd06c3b2bd666952acc1511d0ddceb6af4de724ce864372f8cf6b2d2d6b3c3",
+    "oblique.png": "def58bfbda173e7eba7b9a1bdb2e913d8ce475513a09fe55d874d46190271d43",
+    "oblique_mm.png": "20e855eefe259520af228b720f72d7dc8d5c2eb2d1ce4ecbb34ef2909a615c4b",
+    "obs.json": "b7911a4eca3fabc169ff9afd3228792c86b1b534c994264c223ba6ec16567aab",
+    "top.png": "93e6fd7244818ff72c905844503ba1527a051a389433b082f5df0bda2dda196a",
+    "top_mm.png": "109955a072f17a3759a7ab1dc5c9f8922f1434a159c289ec62bf32c9ba8f6062"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.194,
+       -0.037,
+       1.088,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The cap is at x \u22120.194, y \u22120.037. Center open pads above the neck.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 51,
+   "arms": [
+    {
+     "xyz": [
+      -0.19391,
+      -0.0371,
+      1.08808
+     ],
+     "gap": 0.07963,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      -0.0002,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.01872,
+      0.0286,
+      -0.06048,
+      -2.50106,
+      0.00343,
+      2.52939,
+      0.70361
+     ]
+    }
+   ],
+   "elapsed_s": 22.264,
+   "sha256": {
+    "front.png": "985e7af9f1610e23cb6e9c600be03a3f73fe5b13bf9b0d7eade5ddad17851f0d",
+    "front_mm.png": "4110ab3f495717319b3ef2d3adf7a5285f03b3288dd7bd017e8d425a03bbe12d",
+    "oblique.png": "7a59a627c7f5b0c4ba3bc90434ed33ce07c120c2bdf85e57ce5b0a8d819e40bb",
+    "oblique_mm.png": "d86dd08a49b2ba335ee24a281c201caece2f96daa1844292381a80823c2a82a2",
+    "obs.json": "faa5c6dcbc1d1334ef57622a12e1a38bb5ddb24abd6ecbce39c162750cbe33b0",
+    "top.png": "62cf03e91cc1e642da7b02aed40557cec74382fc82f2344a479b062396c5ab81",
+    "top_mm.png": "99c06773ebd0550217ea3944318779ce0450d4cd6152c01d7c62c380e2db7e9e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      21,
+      [
+       -0.194,
+       -0.037,
+       1.083,
+       0,
+       -1
+      ]
+     ],
+     [
+      16,
+      [
+       -0.194,
+       -0.037,
+       1.034,
+       0,
+       -1
+      ]
+     ],
+     [
+      15,
+      [
+       -0.194,
+       -0.037,
+       1.034,
+       0,
+       1
+      ]
+     ],
+     [
+      24,
+      [
+       -0.194,
+       -0.037,
+       1.182,
+       0,
+       1
+      ]
+     ]
+    ],
+    "note": "Align the closing axis with the rack length, grip the neck and lift.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 127,
+   "arms": [
+    {
+     "xyz": [
+      -0.19353,
+      -0.03705,
+      1.18237
+     ],
+     "gap": 0.01428,
+     "closing_axis": [
+      -1.0,
+      -0.0004,
+      0.002
+     ],
+     "fingers_point": [
+      -0.002,
+      0.0004,
+      -1.0
+     ],
+     "joints": [
+      -0.00943,
+      -0.15372,
+      -0.06919,
+      -2.42291,
+      -0.0135,
+      2.26752,
+      -0.8544
+     ]
+    }
+   ],
+   "elapsed_s": 33.059,
+   "sha256": {
+    "front.png": "28e8da6ff83849052430c5a7e5b734d859456cbde1b47ea28d529ef4c6333558",
+    "front_mm.png": "7411c7e1b77c56f09b8b7662082baf9df665ce8055516c86f7af1793248d1ddc",
+    "oblique.png": "bdf5778ef24d19d3352fde45a44684d8aa8d208c3dd90251be48992a98c7e8b3",
+    "oblique_mm.png": "ca4c07fb2b4640e4eaf6c0517468c4d7ac5e5cd89f6e12eda894c1e055b20276",
+    "obs.json": "9a858aac7e2a0622c80098545ea30559c6f4656aa5219282eafaa9f2c16907f4",
+    "top.png": "1a8e5bbdbe498804ccebbf3a05623cd2028f8bd4ef845499e13cef7f7e954663",
+    "top_mm.png": "f6f0d72a6072c51d50d5aa8b72dc6139c3e27372e2307d14d97cd22f22793864"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       -0.165,
+       -0.057,
+       1.307,
+       0,
+       1
+      ]
+     ],
+     [
+      14,
+      [
+       -0.165,
+       -0.066,
+       1.313,
+       0,
+       1,
+       23,
+       0
+      ]
+     ]
+    ],
+    "note": "Neck gap is 14 mm. Lift well above the upper rack and begin tilting along x.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 161,
+   "arms": [
+    {
+     "xyz": [
+      -0.1531,
+      -0.06721,
+      1.31953
+     ],
+     "gap": 0.01428,
+     "closing_axis": [
+      -0.901,
+      -0.0005,
+      0.4338
+     ],
+     "fingers_point": [
+      -0.4338,
+      0.0065,
+      -0.901
+     ],
+     "joints": [
+      -0.01609,
+      0.14495,
+      -0.10512,
+      -1.65099,
+      -0.03265,
+      1.34875,
+      -0.9074
+     ]
+    }
+   ],
+   "elapsed_s": 39.171,
+   "sha256": {
+    "front.png": "3a42d956ecfd39a6f10eac7481f846f0f38c213d3d47e10498b522ab1ccbc3f1",
+    "front_mm.png": "a822a337eac1eba162b9b96426860bc23cf04987c1620412eb09b41e6021bdac",
+    "oblique.png": "608b7e8ec8842ef252831a98c53002eccfaadef5515dc5c303f7b2c8c27622d0",
+    "oblique_mm.png": "49527d84e1f9612e7911f183c99ac4cc7d55970d1096c0b0a6b3f9d3fd5da345",
+    "obs.json": "1ce4759da92a9c39187ed499dd53d505e2b069b7cae13000969ccaf0200f53b8",
+    "top.png": "e44f0a899df31d31bfd567a88c180daee6003db27bc158738ec1e9fdd7425336",
+    "top_mm.png": "ac0aa15b974303ac3d1033d2ba1128df20dd8f4b0993eb1472284205f36e8471"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       -0.171,
+       -0.075,
+       1.294,
+       0,
+       1,
+       40,
+       0
+      ]
+     ],
+     [
+      12,
+      [
+       -0.183,
+       -0.084,
+       1.284,
+       0,
+       1,
+       56,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.195,
+       -0.106,
+       1.267,
+       0,
+       1,
+       76,
+       0
+      ]
+     ]
+    ],
+    "note": "The bottle followed the first tilt. Rotate closer to horizontal before crossing the shelf edge.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 199,
+   "arms": [
+    {
+     "xyz": [
+      -0.19053,
+      -0.10679,
+      1.2655
+     ],
+     "gap": 0.01428,
+     "closing_axis": [
+      -0.2176,
+      -0.002,
+      0.976
+     ],
+     "fingers_point": [
+      -0.976,
+      0.0073,
+      -0.2175
+     ],
+     "joints": [
+      -0.10255,
+      0.69153,
+      -0.04641,
+      -1.20102,
+      -0.23027,
+      0.5579,
+      -1.04253
+     ]
+    }
+   ],
+   "elapsed_s": 46.666,
+   "sha256": {
+    "front.png": "cf671ad6672cbed3c5632b62c1f8f5a6351e93f9e7eaa3f016ef184bdf190567",
+    "front_mm.png": "79bf3c1da4b2f5550ca2bfa87454818b24aa21570cd18605b4942375b79f7649",
+    "oblique.png": "f9f40b013b2313222ee42459e92b940f128d48b1929e93da2a492f72261b3cd2",
+    "oblique_mm.png": "6704d9298336e3ad11896d2bfca8dff588ecd7b8d86d790b15bb6980c41c591e",
+    "obs.json": "6eb53c83ad2e99c25c86a0e6b4ea33d882cca09874995ed1c17f1cbbf550bacd",
+    "top.png": "be9020e3219f30f3925074ecb05171bca01dab86145c9c4a1eb213774a290b85",
+    "top_mm.png": "937bc24b920fa95709b8d6dd78def47a70238557847c171782d40afbe0522cf8"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      13,
+      [
+       -0.2,
+       -0.144,
+       1.257,
+       0,
+       1,
+       86,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.204,
+       -0.191,
+       1.255,
+       0,
+       1,
+       88,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.206,
+       -0.224,
+       1.242,
+       0,
+       1,
+       89,
+       0
+      ]
+     ]
+    ],
+    "note": "Fingers point along negative x. Carry the horizontal bottle across the low rail of the upper rack.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 240,
+   "arms": [
+    {
+     "xyz": [
+      -0.20459,
+      -0.20659,
+      1.25142
+     ],
+     "gap": 0.01428,
+     "closing_axis": [
+      -0.0275,
+      -0.0357,
+      0.999
+     ],
+     "fingers_point": [
+      -0.9996,
+      -0.0065,
+      -0.0277
+     ],
+     "joints": [
+      -0.16616,
+      0.82839,
+      -0.11724,
+      -1.13137,
+      -0.54096,
+      0.4981,
+      -1.40221
+     ]
+    }
+   ],
+   "elapsed_s": 55.74,
+   "sha256": {
+    "front.png": "0da50d2198bf66fa8cf8a364d7c4e6a619f6912c805206e0d8f9be2f3c499207",
+    "front_mm.png": "9bc9d2ae261b7f9b8338570d4bdb9e5cf0f0a3f93d1978f55655ae0431c53aff",
+    "oblique.png": "0b6c891fc4cf3b11bdfcb408689254cc33188b2444dd6e3973d7cb75cf2266fa",
+    "oblique_mm.png": "89549a7d93fbaa1e7f12da19d84a2134de60151af404d0513ea9554164b10624",
+    "obs.json": "1ba7f531e290f798f56564b9314f827f157ae629a4704f72fb1d5330b16852f8",
+    "top.png": "85bd291f2826fe97a8fab4a7f13d53c78c78b61971724055a4e13f47bcaf0f87",
+    "top_mm.png": "2a6e4094bbabe02c32a90a70af5be8b36d59c4d450eec3a9d3b08b1f5addef05"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       -0.205,
+       -0.242,
+       1.218,
+       0,
+       1,
+       86,
+       0
+      ]
+     ],
+     [
+      16,
+      [
+       -0.201,
+       -0.249,
+       1.19,
+       0,
+       1,
+       84,
+       0
+      ]
+     ]
+    ],
+    "note": "Bottle lies over the shelf in the oblique view. Lower the base gently onto the incline.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 270,
+   "arms": [
+    {
+     "xyz": [
+      -0.1838,
+      -0.19449,
+      1.25996
+     ],
+     "gap": 0.01861,
+     "closing_axis": [
+      0.1192,
+      -0.0331,
+      0.9923
+     ],
+     "fingers_point": [
+      -0.973,
+      0.1952,
+      0.1234
+     ],
+     "joints": [
+      -0.25646,
+      1.18316,
+      0.01366,
+      -0.56799,
+      -0.74282,
+      0.07569,
+      -1.51608
+     ]
+    }
+   ],
+   "elapsed_s": 63.708,
+   "sha256": {
+    "front.png": "b609aee77a8914785a01a9b8bbf98f9e0d1342aaa439a0377d81797978110fd8",
+    "front_mm.png": "38f870a4f39d416ca101a2699e21ae14d46840b760c2c86191afea7d810d9331",
+    "oblique.png": "82ef33a146bf98ead3d44e17566c3e835701602311ef7e7bceb5ea5504d4681f",
+    "oblique_mm.png": "95714d5d398a0bf5da339f185e5c6851c1079aec77af21761a777b3c03489e80",
+    "obs.json": "15eb50e65314cbbbf09c2072f843effec402d7b2b82bdcdb1bfdecda2406a871",
+    "top.png": "01b4a39ff97878a79bd69193a7ccf4b34111c2e6252f2e9a2919b9fd7969f276",
+    "top_mm.png": "c53437720d1102f79e940f54e3f64fcc696efcacff08027526dd5559863bdd20"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       -0.182,
+       -0.181,
+       1.271,
+       16,
+       1,
+       82,
+       0
+      ]
+     ],
+     [
+      18,
+      [
+       -0.181,
+       -0.193,
+       1.234,
+       22,
+       1,
+       75,
+       0
+      ]
+     ]
+    ],
+    "note": "The wrist stopped high and the bottle moved toward the rail. Angle the base farther onto the rack.",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 306,
+   "arms": [
+    {
+     "xyz": [
+      -0.18371,
+      -0.19291,
+      1.23438
+     ],
+     "gap": 0.01426,
+     "closing_axis": [
+      -0.249,
+      -0.0989,
+      0.9634
+     ],
+     "fingers_point": [
+      -0.8902,
+      -0.3686,
+      -0.2679
+     ],
+     "joints": [
+      -0.06387,
+      0.59794,
+      -0.08358,
+      -1.44985,
+      -0.63405,
+      0.91701,
+      -1.4064
+     ]
+    }
+   ],
+   "elapsed_s": 73.181,
+   "sha256": {
+    "front.png": "eb21eff002c15a81e147f16d920f507b21580f979736513067d101535cd05635",
+    "front_mm.png": "ec949ef51d8947d1c7090494b5c0d28672fa844bfef1823cd6d4adbaf1808436",
+    "oblique.png": "7a882a259eccf4cfcee6f9c73c55d365f1f1971055293b6614efa5a10f14e23f",
+    "oblique_mm.png": "84ab117a26f08fc57e93966e2e37bfc14d7775413fe6516778f8aeda09ed2187",
+    "obs.json": "aceb42135bf046ef62666de2d9e2f94a8b7f23ddaab26f096fa4cf4fd87a65e1",
+    "top.png": "bfcbb3f483fc8557a95b03a155416f375bccd44cfbd15c071ed222646a5d3707",
+    "top_mm.png": "954fd51336aa3fe19c85383323df6d2a0755405e9265c3565106627d7a31f344"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       -0.195,
+       -0.201,
+       1.21,
+       16,
+       1,
+       81,
+       0
+      ]
+     ],
+     [
+      17,
+      [
+       -0.194,
+       -0.21,
+       1.195,
+       13,
+       1,
+       84,
+       0
+      ]
+     ]
+    ],
+    "note": "The base is above the wooden slats. Reduce yaw to align it more closely with the retaining rail.",
+    "seq": 8
+   },
+   "frame": "f09",
+   "step": 338,
+   "arms": [
+    {
+     "xyz": [
+      -0.18187,
+      -0.18857,
+      1.23355
+     ],
+     "gap": 0.01428,
+     "closing_axis": [
+      -0.149,
+      -0.0565,
+      0.9872
+     ],
+     "fingers_point": [
+      -0.9581,
+      -0.2386,
+      -0.1582
+     ],
+     "joints": [
+      -0.07956,
+      0.73939,
+      -0.09958,
+      -1.26679,
+      -0.59422,
+      0.7235,
+      -1.40988
+     ]
+    }
+   ],
+   "elapsed_s": 83.706,
+   "sha256": {
+    "front.png": "1c87919eeb3e2e581b809a8c4d3e654590351726861309be07e4fca3d6943870",
+    "front_mm.png": "5a398c2049efc0529e65e029379c9a73a1a2fe034d9706f072ce102b511ed2c8",
+    "oblique.png": "b1d7575a7e432e8cbbe074849ac3d6c20496d2555e11ce836587a873e053ea34",
+    "oblique_mm.png": "954affb9d26ad0a9b8664f0701904bb6496cd713d619eb73f0a3432801e9ba5d",
+    "obs.json": "27853de72a6b832f9979f29a23814c5652b2a77f302e1aa8561f79b4f66bef1c",
+    "top.png": "fde93be0fc598bf319f2d6ac2b26b70a61a99f876eeb165a93c53a70c1508374",
+    "top_mm.png": "7e89421997573e13184113405e82ffba8e4723cc70345fb7cce5a01deb560a64"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       -0.197,
+       -0.203,
+       1.224,
+       19,
+       1,
+       72,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.197,
+       -0.203,
+       1.224,
+       19,
+       -1,
+       72,
+       0
+      ]
+     ],
+     [
+      20,
+      [
+       -0.105,
+       -0.144,
+       1.247,
+       19,
+       -1,
+       72,
+       0
+      ]
+     ],
+     [
+      30,
+      [
+       -0.137,
+       0.046,
+       1.232,
+       28,
+       -1,
+       18,
+       0
+      ]
+     ]
+    ],
+    "note": "The housing limits further descent. Seat the bottle base on the slope, release and withdraw along the neck.",
+    "seq": 9
+   },
+   "frame": "f10",
+   "step": 416,
+   "arms": [
+    {
+     "xyz": [
+      -0.02698,
+      0.04834,
+      1.26928
+     ],
+     "gap": 0.07921,
+     "closing_axis": [
+      -0.7532,
+      -0.4149,
+      0.5105
+     ],
+     "fingers_point": [
+      -0.4948,
+      -0.1541,
+      -0.8552
+     ],
+     "joints": [
+      0.12201,
+      1.18197,
+      -0.02241,
+      -0.06943,
+      -0.12075,
+      0.71896,
+      -1.22124
+     ]
+    }
+   ],
+   "elapsed_s": 93.374,
+   "sha256": {
+    "front.png": "5d30b9b18b365a9c46be103b760652c03496eaa9da18fc054e9c623d4d6dacec",
+    "front_mm.png": "1f098cfec9048f767838bbcf96530392445572924da878e045b52385f55ed06e",
+    "oblique.png": "87f0e1778fe3d20a6dbddcfb706350dd01d3d24b1521d9eb5dbedb01a0f62902",
+    "oblique_mm.png": "5415a3c838d4d66d20925783a340219730ce0ff07c646ab50e1d5ce7e43ea5f3",
+    "obs.json": "3d9b4a9ef81562f772b16c0fada9f7d71dd9bf91eb3cd2748fec15318c30037d",
+    "top.png": "198572e4c3c70bce03f3d3c4917f1acdcf24039e9d06bee5472835e0f221170b",
+    "top_mm.png": "0066a6bc4cba3c277819b772333d63f30c52e55cae365ce9e29f1cadb6ce03cd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      28,
+      [
+       -0.101,
+       0.108,
+       1.21,
+       60,
+       -1
+      ]
+     ],
+     [
+      30,
+      null
+     ]
+    ],
+    "note": "Bottle lies across the lower shelf. Keep the gripper clear and check for rolling over 58 ticks.",
+    "seq": 10
+   },
+   "frame": "f11",
+   "step": 474,
+   "arms": [
+    {
+     "xyz": [
+      0.02048,
+      0.13272,
+      1.30094
+     ],
+     "gap": 0.07979,
+     "closing_axis": [
+      -0.4851,
+      -0.8631,
+      0.1407
+     ],
+     "fingers_point": [
+      -0.2062,
+      -0.0435,
+      -0.9775
+     ],
+     "joints": [
+      0.19248,
+      1.13464,
+      0.02729,
+      -0.06948,
+      -0.02981,
+      0.99176,
+      -1.63935
+     ]
+    }
+   ],
+   "elapsed_s": 100.878,
+   "sha256": {
+    "front.png": "1f327b150bedfc31d922d65b749d13d27c28e157b416bda94150a001b3313cf8",
+    "front_mm.png": "9c1c7c1b3e59d92b34c79dee8e76e0a59a933e264326f9b708700cff9d747427",
+    "oblique.png": "2d91ae95fc1068a2405bd850e618d8257599ea2a20d71d177d31fb8c2ab14b52",
+    "oblique_mm.png": "d583946eaf081b4075dee03c3d5e6bdab707d35a94c478285601b6946f367139",
+    "obs.json": "3068c96cbc315d718caefe69d913da90c764686c3541d7c2ac56a7aabad23299",
+    "top.png": "c559773935031fc9dc1bcab771f7bb2c97bed753221932219ce96e3bde0f4353",
+    "top_mm.png": "c686516118abf1fc095ad664314e051c209870d82682846b8a72ca08f55b46f9"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Bottle lies horizontally on the lower rack against the front edge, steady over 58 ticks.",
+    "seq": 11
+   },
+   "frame": "f12",
+   "step": 474,
+   "arms": [
+    {
+     "xyz": [
+      0.02048,
+      0.13272,
+      1.30094
+     ],
+     "gap": 0.07979,
+     "closing_axis": [
+      -0.4851,
+      -0.8631,
+      0.1407
+     ],
+     "fingers_point": [
+      -0.2062,
+      -0.0435,
+      -0.9775
+     ],
+     "joints": [
+      0.19248,
+      1.13464,
+      0.02729,
+      -0.06948,
+      -0.02981,
+      0.99176,
+      -1.63935
+     ]
+    }
+   ],
+   "elapsed_s": 105.8,
+   "sha256": {
+    "front.png": "1f327b150bedfc31d922d65b749d13d27c28e157b416bda94150a001b3313cf8",
+    "front_mm.png": "9c1c7c1b3e59d92b34c79dee8e76e0a59a933e264326f9b708700cff9d747427",
+    "oblique.png": "2d91ae95fc1068a2405bd850e618d8257599ea2a20d71d177d31fb8c2ab14b52",
+    "oblique_mm.png": "d583946eaf081b4075dee03c3d5e6bdab707d35a94c478285601b6946f367139",
+    "obs.json": "166652979bcf3bc953a8a1ca23b53088f07b8f980e228d42cf1f0dd3ce611072",
+    "top.png": "c559773935031fc9dc1bcab771f7bb2c97bed753221932219ce96e3bde0f4353",
+    "top_mm.png": "c686516118abf1fc095ad664314e051c209870d82682846b8a72ca08f55b46f9"
+   }
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,1 @@
+{"task": "goal5", "goal": "push the plate to the front of the stove. End with stable completion and hold the final state.", "moves": 12, "requests": 13, "steps": 591, "ever": 0, "final": 0, "hold": 0, "positive_ticks": 0, "files_verified": 98, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

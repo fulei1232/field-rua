@@ -1,0 +1,406 @@
+{
+ "task": "Lift",
+ "seed": 1911,
+ "goal": "Lift the red block at least 10 cm off the table and hold it.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.10277,
+      0.0,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.177,
+   "sha256": {
+    "front.png": "182107e69739e9fa633aecc6b7bd81ce4ba7510e5031bd56ad21b07f77365595",
+    "front_mm.png": "2c4046657a7fb8701fbda3807d56ceb74d953b1bacd191c1546072225a1fb781",
+    "oblique.png": "ba8d7fe5ca283439434c7e92cee275754e01bd6e04f0196ec237577a6f92617a",
+    "oblique_mm.png": "610d129c1cd80b83a0a7ebc8bf2e145f5aa4e69f0fb605ec2f8a80f248e72c19",
+    "obs.json": "c25222243d42eaa3aa57e87548a548504b90fb9915b6531e0a298f07590945a9",
+    "top.png": "7c1ad0e611d78a47b33839af9f813dd675bf65fcfdb4b95d95ed5be37a5232d4",
+    "top_mm.png": "f8330db625e974a37e05bec90d3c48db09edefb8456ef131bc84090dce970661"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       0,
+       0.003,
+       0.896,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Open and approach the red block near table center",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 25,
+   "arms": [
+    {
+     "xyz": [
+      -0.00055,
+      0.00289,
+      0.89566
+     ],
+     "gap": 0.07876,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      0.0015,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00376,
+      0.69784,
+      0.00116,
+      -2.10662,
+      -0.0016,
+      2.80596,
+      0.79177
+     ]
+    }
+   ],
+   "elapsed_s": 44.046,
+   "sha256": {
+    "front.png": "b8663b4e1d6d97bbf74d3e9c0bc7558130d6d8bb7fe282c6509706db21730576",
+    "front_mm.png": "8b7831ed3bd8ed23994fa864874768b0de45249431d14f7b209f92eb94c8a572",
+    "oblique.png": "64de349eb05c610d2701539eb223a45ad0e9e20d78131b2dbceee3fbb41efe9e",
+    "oblique_mm.png": "bdffdcaa40b9f411091a8a560350158c607269e50121e12fef4f806f43bee8ab",
+    "obs.json": "0d3418899076e9d33232240a4bbb6e5340fe36f96474874dbfe5bf4d2ed2ac44",
+    "top.png": "c483533612031d9fb4252ee914d74b4fb7bda4b9f15cfef1d0dc60ba15cee1fb",
+    "top_mm.png": "58fddddb5e599e594612e81ff6049577c70ea1c0b599e68022b9c424c2ddeb4c"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       -0.004,
+       0.025,
+       0.867,
+       90,
+       -1
+      ]
+     ],
+     [
+      14,
+      [
+       -0.004,
+       0.025,
+       0.822,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Correct lateral alignment from front view and descend around cube",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 51,
+   "arms": [
+    {
+     "xyz": [
+      -0.00425,
+      0.02505,
+      0.82193
+     ],
+     "gap": 0.0796,
+     "closing_axis": [
+      -0.0,
+      1.0,
+      0.0
+     ],
+     "fingers_point": [
+      0.0007,
+      0.0,
+      -1.0
+     ],
+     "joints": [
+      0.0307,
+      0.89198,
+      0.00992,
+      -2.01236,
+      -0.03298,
+      2.90493,
+      0.85483
+     ]
+    }
+   ],
+   "elapsed_s": 53.253,
+   "sha256": {
+    "front.png": "23531f6481c2526189cfb22797a97273ddbd06061802eb4edbeb085bb1e350d1",
+    "front_mm.png": "6effa6b2f99598e9e08ad31f451dface8f930705e2bbc38eda308f81c6390426",
+    "oblique.png": "3db4604009fcc858aaf5682f8256283240be2616d3cf4fda09c5cc8bda2c682f",
+    "oblique_mm.png": "f8c1896d4683038d76627d2889c396ad8266996220dea9e86c81fae2aa29eaf6",
+    "obs.json": "b00bdeaeecb8fa077225f9629b7205bdc34e007f06a6981dcf94325680a8d651",
+    "top.png": "a2412b4380fa84785511746dd2c77d50cd0dd1d38fd5893d9eeea0ca68484da2",
+    "top_mm.png": "be20c1a21b4f46924bb37cc3a4e3069ba3fbd6e62d987ec014f5a9bae7199f99"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       0.001,
+       0.026,
+       0.82,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Both pads flank the cube. Close at mid-height",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 68,
+   "arms": [
+    {
+     "xyz": [
+      0.00114,
+      0.02614,
+      0.8201
+     ],
+     "gap": 0.04017,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      -0.0
+     ],
+     "fingers_point": [
+      -0.0007,
+      -0.0,
+      -1.0
+     ],
+     "joints": [
+      0.03243,
+      0.90436,
+      0.01,
+      -1.98844,
+      -0.03189,
+      2.89201,
+      0.85503
+     ]
+    }
+   ],
+   "elapsed_s": 58.41,
+   "sha256": {
+    "front.png": "9a9b2391382478ae0e7ac74d3368daddbf689cd61b946bcaa70fd38d11f78cfe",
+    "front_mm.png": "30a7ee0da1483ab42cc93d283166855bb47be4bd140b402a441fafdd5b1f17d0",
+    "oblique.png": "7149b650093c31dc0a9141fc508da1d02d8b5c40faa1ab7425bd1261b04228de",
+    "oblique_mm.png": "6905648e07182be3ffd72930066a51f2f92ab1d8321000fb05a96b629c9e45ba",
+    "obs.json": "cb3562d4202c418f348d09513309bee1c5e4c8a991a42888984faa551ec0e804",
+    "top.png": "2f31486d89ba5911f9f3f494499b2893d94d6a5a99e86f51156c2cac39159890",
+    "top_mm.png": "104ee0cbe00259478244468b208c8f835d42e18492de6a728c9c0b4da4977deb"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      7,
+      [
+       0.001,
+       0.026,
+       0.842,
+       90,
+       1
+      ]
+     ],
+     [
+      7,
+      [
+       0.001,
+       0.026,
+       0.867,
+       90,
+       1
+      ]
+     ],
+     [
+      7,
+      [
+       0.001,
+       0.026,
+       0.894,
+       90,
+       1
+      ]
+     ],
+     [
+      7,
+      [
+       0.001,
+       0.026,
+       0.921,
+       90,
+       1
+      ]
+     ],
+     [
+      7,
+      [
+       0.001,
+       0.026,
+       0.948,
+       90,
+       1
+      ]
+     ],
+     [
+      7,
+      [
+       0.001,
+       0.026,
+       0.977,
+       90,
+       1
+      ]
+     ],
+     [
+      25,
+      [
+       0.001,
+       0.026,
+       0.99,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Grip gap is 40 mm. Raise in increments then maintain closed hold",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 135,
+   "arms": [
+    {
+     "xyz": [
+      0.0009,
+      0.02608,
+      0.98977
+     ],
+     "gap": 0.04008,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0002
+     ],
+     "fingers_point": [
+      -0.0,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.02083,
+      0.46769,
+      0.02414,
+      -2.17084,
+      -0.02289,
+      2.6383,
+      0.84873
+     ]
+    }
+   ],
+   "elapsed_s": 63.606,
+   "sha256": {
+    "front.png": "b893637868db0b9814a9e7e88ab47699aa9af1093ab58d4b0010e589b511c2ab",
+    "front_mm.png": "958ca6dbb640a94c96e5d3d3a0d6d46cedac7fedf8c74c7162c4953fa1aabf2b",
+    "oblique.png": "0b260f34374205a74dd6246ea49d2118946fd9e756ab952f735270a4551ae960",
+    "oblique_mm.png": "fa1f93608adf755c8f7d21d45b8aa81e1ee0de8927554fc354885a265cf6377c",
+    "obs.json": "eeb3c74d01270643c1890f042216cbb93b67771ee2d9096c0f7694f2f6e1a122",
+    "top.png": "e114722bf9e18576eeb01fe9f93fb1fe9cbc54a3be45d417353b31ac48a9c4a4",
+    "top_mm.png": "ab758c272ead1ccf8656cf98eb2f3be77de77e7b0844c84efb645eb077144456"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Red cube remains between the pads after a 17 cm lift and hold",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 135,
+   "arms": [
+    {
+     "xyz": [
+      0.0009,
+      0.02608,
+      0.98977
+     ],
+     "gap": 0.04008,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0002
+     ],
+     "fingers_point": [
+      -0.0,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.02083,
+      0.46769,
+      0.02414,
+      -2.17084,
+      -0.02289,
+      2.6383,
+      0.84873
+     ]
+    }
+   ],
+   "elapsed_s": 66.747,
+   "sha256": {
+    "front.png": "b893637868db0b9814a9e7e88ab47699aa9af1093ab58d4b0010e589b511c2ab",
+    "front_mm.png": "958ca6dbb640a94c96e5d3d3a0d6d46cedac7fedf8c74c7162c4953fa1aabf2b",
+    "oblique.png": "0b260f34374205a74dd6246ea49d2118946fd9e756ab952f735270a4551ae960",
+    "oblique_mm.png": "fa1f93608adf755c8f7d21d45b8aa81e1ee0de8927554fc354885a265cf6377c",
+    "obs.json": "ddc301297830c99729443da52adacb4e4cc76f72825243c5a311e431b01a3cfb",
+    "top.png": "e114722bf9e18576eeb01fe9f93fb1fe9cbc54a3be45d417353b31ac48a9c4a4",
+    "top_mm.png": "ab758c272ead1ccf8656cf98eb2f3be77de77e7b0844c84efb645eb077144456"
+   }
+  }
+ ],
+ "done": true
+}

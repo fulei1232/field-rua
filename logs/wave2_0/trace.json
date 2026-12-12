@@ -1,0 +1,465 @@
+{
+ "task": "Stack",
+ "seed": 1914,
+ "goal": "Stack the small red cube on the green cube. Release it completely and move clear.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.10277,
+      0.0,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.187,
+   "sha256": {
+    "front.png": "f0cfcc76196099869afb9d7de8ddcf1a70dd7170030ec4018334d2d2eb4542ef",
+    "front_mm.png": "0cdef830e0b2a58ec7f087d2a5f7467b107532239cf66fb2c1f8ff62e1d52fd9",
+    "oblique.png": "4b2619e3e5b49702fc65f45725ce5bb351e8cf4dc159bf8869319b79e73c5132",
+    "oblique_mm.png": "b914628cf7681bd850917a176c52886eba472f687a05b8dbb434c4cd131de29a",
+    "obs.json": "45923e3595422608af70c48f7c92ffe54cbf38c1d24572dce80ca5ccd02d97a3",
+    "top.png": "83b30d7e20ecdcb929ea9b83aba2d5899fd3be6ce41f3ab4d3d9f7e405c4fa82",
+    "top_mm.png": "5f1a76b67dc0503b4d481e0d49a6fb60093ed2c45346f508e718c9d2d69a1844"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      32,
+      [
+       -0.0016,
+       -0.0396,
+       0.915,
+       61,
+       -1
+      ]
+     ]
+    ],
+    "note": "Align the open pads above the red cube.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 32,
+   "arms": [
+    {
+     "xyz": [
+      -0.00214,
+      -0.03981,
+      0.91471
+     ],
+     "gap": 0.07911,
+     "closing_axis": [
+      0.4845,
+      0.8748,
+      0.0009
+     ],
+     "fingers_point": [
+      0.0016,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.0022,
+      0.64948,
+      -0.0584,
+      -2.12666,
+      0.09919,
+      2.77527,
+      1.15032
+     ]
+    }
+   ],
+   "elapsed_s": 60.308,
+   "sha256": {
+    "front.png": "08983b659e32d0ccea953df00699b81b51882f3eb5a47358c049a2d0f6a26efb",
+    "front_mm.png": "e233b9819daf0ac72c40b7281a55976d278a6e0b3f2730a2709d40f3b836ab59",
+    "oblique.png": "e3b01eb848b546b63f8f8519f7c87d70b86713f52688451c90a1434ed60d8328",
+    "oblique_mm.png": "d448fbc642f740d4d4380aac8483d05fafb9efaeb205d9f98876ebe56a84cd8d",
+    "obs.json": "cf78a9f4046644f2c59b06a5350f1ba44dc3e8003bfcc070dd73491f721dfc65",
+    "top.png": "ec73cb50398418b7f134af898a196edc2e055ae919a6f72f13c38676d38cf490",
+    "top_mm.png": "bf9d62f457a89f767e6dc0408d94a8dac8462cd09e8bf1674b5282c9371a2030"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      23,
+      [
+       -0.001,
+       -0.0395,
+       0.821,
+       61,
+       -1
+      ]
+     ],
+     [
+      16,
+      [
+       -0.001,
+       -0.0395,
+       0.821,
+       61,
+       1
+      ]
+     ]
+    ],
+    "note": "The red cube has settled. Lower the pads and close at mid-height.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 71,
+   "arms": [
+    {
+     "xyz": [
+      -0.00115,
+      -0.03966,
+      0.82097
+     ],
+     "gap": 0.03863,
+     "closing_axis": [
+      0.4845,
+      0.8748,
+      0.0003
+     ],
+     "fingers_point": [
+      0.0004,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.01778,
+      0.90091,
+      -0.03742,
+      -1.99471,
+      0.12059,
+      2.89396,
+      1.13375
+     ]
+    }
+   ],
+   "elapsed_s": 64.499,
+   "sha256": {
+    "front.png": "726f99a08e93491f6994f947f2d5a032949d5a9516c7e321d8bbc9096b9b5e43",
+    "front_mm.png": "a5680cc867654643c7413426c5979bd58f55eb4b14ee38a46caacca944a23759",
+    "oblique.png": "b35f7a452f1be6cffdaaaf205a9e19acde02a3b82bd9bad4f65026bb7d642028",
+    "oblique_mm.png": "d9476bcdb4476b595fd2345e15126e0f537ca2191d209a3cc1733e4d5b2575e5",
+    "obs.json": "49489d327d937f704610ddc8856eacbe34164ada3ed432c7a23392816d15bcf0",
+    "top.png": "b97e72da15710292bd51691e3510cd8ccfe9ff68db3af8a79754984fa9899598",
+    "top_mm.png": "20eace07d980be6299c8e9c946b833e787bfff170b043fe9375f61eca89b6211"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       -0.001,
+       -0.0395,
+       0.85,
+       61,
+       1
+      ]
+     ],
+     [
+      16,
+      [
+       -0.001,
+       -0.0395,
+       0.909,
+       61,
+       1
+      ]
+     ],
+     [
+      10,
+      [
+       -0.015,
+       -0.004,
+       0.909,
+       61,
+       1
+      ]
+     ],
+     [
+      15,
+      [
+       -0.029,
+       0.031,
+       0.909,
+       61,
+       1
+      ]
+     ]
+    ],
+    "note": "The fingers straddle the red cube with a 39 mm gap. Lift and transfer over green.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 124,
+   "arms": [
+    {
+     "xyz": [
+      -0.02958,
+      0.03156,
+      0.90862
+     ],
+     "gap": 0.03863,
+     "closing_axis": [
+      0.4855,
+      0.8742,
+      0.0
+     ],
+     "fingers_point": [
+      0.0013,
+      -0.0007,
+      -1.0
+     ],
+     "joints": [
+      0.0679,
+      0.61948,
+      -0.00677,
+      -2.2216,
+      0.01089,
+      2.84228,
+      1.34481
+     ]
+    }
+   ],
+   "elapsed_s": 69.186,
+   "sha256": {
+    "front.png": "35dec774fcc42e4ad5942c5988226334d6507ddabfd96a13e06cdfe2c40424bc",
+    "front_mm.png": "477d9a338106b1b53b0477e49f6ab28d09b3aa88c9aac7f040e7e2365abb52d8",
+    "oblique.png": "90962a7f2adcaddbe54f386115588be6104df208a7d1d4a5643090d5ee2686b9",
+    "oblique_mm.png": "95f857403e2f455ca06d2ae16eba239b15ef51914198cf18734ce722300d1973",
+    "obs.json": "b1b8e6e6a89bc8cf8205e04d42b6881f6e20912832d90d25348333677c1cdd7d",
+    "top.png": "df0cef29bfc0d7561b84a1110f18d28b1f1634926c8bc903c9b307c1b058c4a0",
+    "top_mm.png": "c680ed99be28191c91be4e68eabfeed7b248c23da74fe9679b882007a4dc57b5"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       -0.029,
+       0.031,
+       0.882,
+       61,
+       1
+      ]
+     ],
+     [
+      10,
+      [
+       -0.029,
+       0.031,
+       0.873,
+       61,
+       1
+      ]
+     ],
+     [
+      17,
+      [
+       -0.029,
+       0.031,
+       0.873,
+       61,
+       -1
+      ]
+     ]
+    ],
+    "note": "The cube centers appear aligned. Lower red onto green and open the fingers.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 163,
+   "arms": [
+    {
+     "xyz": [
+      -0.02911,
+      0.03117,
+      0.87294
+     ],
+     "gap": 0.07781,
+     "closing_axis": [
+      0.4851,
+      0.8745,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.0001,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.07157,
+      0.71818,
+      -0.0093,
+      -2.17681,
+      0.02442,
+      2.89498,
+      1.33326
+     ]
+    }
+   ],
+   "elapsed_s": 74.086,
+   "sha256": {
+    "front.png": "41ee532a19830078fb719a9b222496d0e406524d0a36b288bcb70de65ce6f531",
+    "front_mm.png": "7f6134646e4de5da474b102736d7dfd70a0d1452db5e6f5d5b7a361bb4f96272",
+    "oblique.png": "502264f819f3db95c3090318acd168b80467d798140b214b4021638983bd17fe",
+    "oblique_mm.png": "f1a69416ee0cf963354a6d6e5d48cf8975dbdacf6d35ac238d870ecb59e9fdff",
+    "obs.json": "3566f1f272e535cad46ed61ab0ee30f6ae093445916d48271f3126cce58ad77b",
+    "top.png": "966628e9e2905377bb6f11fb7b87d0102ab4dbb2666650faa7d197887b536f0c",
+    "top_mm.png": "a5f8b336594e42ac0b15ef6544b2303b3c77aa7ef7b4f44b17119246c03880d6"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      22,
+      [
+       -0.029,
+       0.031,
+       0.98,
+       61,
+       -1
+      ]
+     ],
+     [
+      35,
+      [
+       -0.13,
+       -0.11,
+       1.02,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "The red cube rests on green. Retract upward and park away from the stack.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 220,
+   "arms": [
+    {
+     "xyz": [
+      -0.12982,
+      -0.10988,
+      1.02013
+     ],
+     "gap": 0.07982,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0004,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.07383,
+      0.15567,
+      -0.16514,
+      -2.58557,
+      0.06446,
+      2.73808,
+      0.48994
+     ]
+    }
+   ],
+   "elapsed_s": 79.033,
+   "sha256": {
+    "front.png": "1f7d6cd99ff860f73db90d737a6dc1dbf23bc9fef2011e1503ff546999dfbac2",
+    "front_mm.png": "03851053a7b725659483a596b42c44dee069febfa86ac08e43a553d87ad8e4df",
+    "oblique.png": "9ff6e132c20a5a8918cb608ecc0d2b2ec71791f3b1c95c05b435216079ae5676",
+    "oblique_mm.png": "81aa8b5eac0c86eeade9bcc09382420b4c5df3eefb199cd413b012e65cb267fc",
+    "obs.json": "2530210121015e2676566c7cdd0da043f4522c5a721b1a4bc336d63bcc164c96",
+    "top.png": "b571854a593abdc4df5a9ddbae0069624790868021030a2517a2cbf3d5fc40ef",
+    "top_mm.png": "b24b6fee5041f7aaed03dde825a9955db832754b470370f20c93c989e0a109a7"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Red is centered on green. The open gripper is clear.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 220,
+   "arms": [
+    {
+     "xyz": [
+      -0.12982,
+      -0.10988,
+      1.02013
+     ],
+     "gap": 0.07982,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      -0.0004,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.07383,
+      0.15567,
+      -0.16514,
+      -2.58557,
+      0.06446,
+      2.73808,
+      0.48994
+     ]
+    }
+   ],
+   "elapsed_s": 83.259,
+   "sha256": {
+    "front.png": "1f7d6cd99ff860f73db90d737a6dc1dbf23bc9fef2011e1503ff546999dfbac2",
+    "front_mm.png": "03851053a7b725659483a596b42c44dee069febfa86ac08e43a553d87ad8e4df",
+    "oblique.png": "9ff6e132c20a5a8918cb608ecc0d2b2ec71791f3b1c95c05b435216079ae5676",
+    "oblique_mm.png": "81aa8b5eac0c86eeade9bcc09382420b4c5df3eefb199cd413b012e65cb267fc",
+    "obs.json": "adab0965d0d36aa7d5889afbb4109da8a6f33097f712c7b8f4960dbb8fe21821",
+    "top.png": "b571854a593abdc4df5a9ddbae0069624790868021030a2517a2cbf3d5fc40ef",
+    "top_mm.png": "b24b6fee5041f7aaed03dde825a9955db832754b470370f20c93c989e0a109a7"
+   }
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,1 @@
+{"task": "Door", "goal": "Open the hinged door by pulling its handle. Leave the door open at least 18 degrees.", "moves": 18, "requests": 18, "steps": 600, "ever": 0, "final": 0, "hold": 0, "positive_ticks": 0, "files_verified": 133, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

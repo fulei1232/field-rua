@@ -1,0 +1,1 @@
+{"task": "goal0", "goal": "open the middle drawer of the cabinet. End with stable completion and hold the final state.", "moves": 4, "requests": 6, "steps": 184, "ever": 0, "final": 0, "hold": 0, "positive_ticks": 0, "files_verified": 49, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

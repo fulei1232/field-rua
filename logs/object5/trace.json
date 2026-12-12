@@ -1,0 +1,583 @@
+{
+ "task": "object5",
+ "seed": 0,
+ "goal": "pick up the tomato sauce and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.15696,
+      -0.00105,
+      0.25642
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0167,
+      0.9995,
+      0.0258
+     ],
+     "fingers_point": [
+      -0.0597,
+      0.0267,
+      -0.9979
+     ],
+     "joints": [
+      -0.00158,
+      -0.1764,
+      -0.00864,
+      -2.47474,
+      0.03132,
+      2.23808,
+      0.77168
+     ]
+    }
+   ],
+   "elapsed_s": 0.366,
+   "sha256": {
+    "front.png": "6b00fd648c89e3752dc0c9031cf2cbfddfd782b2f8136ca71dec66aa65e97742",
+    "front_mm.png": "1c4588cdabfb27324be0a248e010b502a1db65ff4a59be5e5e1d510693de9505",
+    "oblique.png": "b86dd307072afab967355d8979be7c1db98afbbce293f21a64c27a7936650747",
+    "oblique_mm.png": "5ce4f10499ecc7d48e30c1c819a48c1eb8e36ad9495eae483acede74d50f075a",
+    "obs.json": "a3006b77ec01bdc630dea2f163ea0413355e7ff3de98484b1f8829f2c2f48fc3",
+    "top.png": "0b0b02b0372ff077e22ad240f5b7abadf51e5cea448744fb2b4a5ecc2bc99984",
+    "top_mm.png": "4cbf34b21367be47eab29a271286aee498f78aa07f3bc23ab6cab8fef8d33ed2"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      36,
+      [
+       -0.246,
+       0.17,
+       0.264,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Clear the overhead view to distinguish the orange packet from the canned item",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 36,
+   "arms": [
+    {
+     "xyz": [
+      -0.24582,
+      0.17009,
+      0.26418
+     ],
+     "gap": 0.07928,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      -0.0003
+     ],
+     "fingers_point": [
+      -0.0008,
+      -0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.11564,
+      -0.39552,
+      0.33675,
+      -2.65804,
+      0.16785,
+      2.27477,
+      1.10426
+     ]
+    }
+   ],
+   "elapsed_s": 10.221,
+   "sha256": {
+    "front.png": "0be9e1ede28e5cd00ecf7c0e81f99b0065a0c91720f8909d526fa4b1f9bdec72",
+    "front_mm.png": "3645fc7acf98f2ccd1c0454bd754e758af85ee42e401c872d07c430eb1b43d87",
+    "oblique.png": "766fffdbfa964866238bce7eddde8ff20669952297fb3b0fcfc4df42e763dd47",
+    "oblique_mm.png": "411a443f68ab61dee0d5f6676cce11b15b7fc3403a4f2f66beb6f67d2e9c0ef8",
+    "obs.json": "074370727969790ffcb348b5449b846dbb6284849122af5ddcaaa3d268d36db1",
+    "top.png": "f67c688400d5600327572009957b117e2a84558a0dfbeb5380110f2ad637425b",
+    "top_mm.png": "d989e73330e5f2223abf0e36611d0511c4350c7ae354cf4544597f1d7461e665"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      36,
+      [
+       0.045,
+       -0.094,
+       0.184,
+       90,
+       -1
+      ]
+     ],
+     [
+      21,
+      [
+       0.05,
+       -0.1,
+       0.12,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the red and green can between the cartons",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 93,
+   "arms": [
+    {
+     "xyz": [
+      0.04996,
+      -0.10017,
+      0.12
+     ],
+     "gap": 0.07994,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0003
+     ],
+     "fingers_point": [
+      0.0002,
+      0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.07391,
+      0.60277,
+      -0.08656,
+      -1.78672,
+      0.072,
+      2.38658,
+      0.58781
+     ]
+    }
+   ],
+   "elapsed_s": 27.194,
+   "sha256": {
+    "front.png": "8d57bf9d910361ee204bdb082c35aa3e88f349d41d09e98732c64a8869fbc7b0",
+    "front_mm.png": "19f98da60ed2cf2dbbccb43281f9f8f59fc0648c77e917dad1c48c405575720f",
+    "oblique.png": "79fbc4ba3aa47976e3cded678f50e3ca121b92a5144f0e6c90ed8010cb6f861a",
+    "oblique_mm.png": "4ec4253f8acd892be615affa936e066fc27d1cd570f8653bd590935863e2b284",
+    "obs.json": "3a5d992d109cda01f47c48f48ef0b64a4eb0a9ece70bc57874459d45feb14ed8",
+    "top.png": "b779f060a54911d2232e9cefb2e9cd411e80a4cb8959726c314851f6f3343003",
+    "top_mm.png": "1cc508fe9828dc310811c656b6968e5d1819789e1fec174b4c8e573a23f6a99d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      21,
+      [
+       0.05,
+       -0.1,
+       0.044,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       0.05,
+       -0.1,
+       0.044,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Close on the can below the lid",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 132,
+   "arms": [
+    {
+     "xyz": [
+      0.04998,
+      -0.10056,
+      0.04438
+     ],
+     "gap": 0.06221,
+     "closing_axis": [
+      -0.0,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0004,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.08557,
+      0.75087,
+      -0.072,
+      -1.75749,
+      0.08306,
+      2.50575,
+      0.58075
+     ]
+    }
+   ],
+   "elapsed_s": 33.387,
+   "sha256": {
+    "front.png": "d3e99b2ec6af076a0c270b55555a56e2436830c5973e530ae172b653d772052d",
+    "front_mm.png": "45d364f7a1936e5185d5ab2cbe733bc83fd85ce8dddceec878e513984c80b4b8",
+    "oblique.png": "7cecc28ae86c71a1ddd22d2ce394b481a98995f3a783e006be7ab572abda7177",
+    "oblique_mm.png": "815fe20ad756a51fa4b6732b9a1cfcdd099a5a08e155bb288bbf68e8ec31b2ad",
+    "obs.json": "988d37c368dabc05df82797d9e4bea68f3ea45e13b356953f1bfd59c07cd798d",
+    "top.png": "ee1792e03fa194c5bb884943bb15ff3d9739855d8cd9930e8a161f2147b0f88a",
+    "top_mm.png": "adc0589e4d6c1208444c85a0ef2d853144506efc09ca680c82018539c157d1b8"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       0.05,
+       -0.1,
+       0.132,
+       90,
+       1
+      ]
+     ],
+     [
+      35,
+      [
+       0.05,
+       -0.1,
+       0.27,
+       145,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift and turn the can to expose its green label",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 183,
+   "arms": [
+    {
+     "xyz": [
+      0.05039,
+      -0.09986,
+      0.27027
+     ],
+     "gap": 0.0622,
+     "closing_axis": [
+      -0.8189,
+      0.5739,
+      0.0014
+     ],
+     "fingers_point": [
+      -0.0018,
+      -0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.09938,
+      0.39043,
+      -0.06059,
+      -1.70313,
+      0.0261,
+      2.091,
+      -0.34204
+     ]
+    }
+   ],
+   "elapsed_s": 37.85,
+   "sha256": {
+    "front.png": "1d758308290d2e107353f206ed46989aa63fd4c647bcf952cef89e5f8d5e259b",
+    "front_mm.png": "014e13ec2daa1db7becb5cb59b4f8ad19d4cc490bf732201fd1c989f6e069cf2",
+    "oblique.png": "9d66fd3eb8fc8bdcbf45af150149424cdfe1fb683f5f7bfb63de66bac459c0d8",
+    "oblique_mm.png": "6d33c53fda4c013bddd60ea967b2cd88dc3c218ac5dda80bb3f030f900a48a75",
+    "obs.json": "b92e9103c9de089c39ced888fc44249af23c4732cefc85b2475fd82a4a9a6604",
+    "top.png": "8ec4c1c6be21b599a7316ecc8a692361ca2a3815ce0760f26416cc51612bb2b7",
+    "top_mm.png": "9725c2d8b97cbc7e6b427c0f0fead18f7294c58c46551a447ef77fcb898245f4"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      45,
+      [
+       0.055,
+       0.02,
+       0.238,
+       28,
+       1
+      ]
+     ]
+    ],
+    "note": "Turn the exposed side toward the front camera above the table",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 228,
+   "arms": [
+    {
+     "xyz": [
+      0.05515,
+      0.02017,
+      0.23806
+     ],
+     "gap": 0.0622,
+     "closing_axis": [
+      -0.8831,
+      -0.4691,
+      0.001
+     ],
+     "fingers_point": [
+      -0.0009,
+      -0.0004,
+      -1.0
+     ],
+     "joints": [
+      -0.0473,
+      0.41834,
+      0.08844,
+      -1.74864,
+      -0.04374,
+      2.16413,
+      -1.21517
+     ]
+    }
+   ],
+   "elapsed_s": 44.388,
+   "sha256": {
+    "front.png": "ba626bcf3240eb6207dcbfebc0c295cb40ff244e2f70efb44bcb32bf322575d6",
+    "front_mm.png": "c4a69577c38109bf68fe7ff1d80e4bf436d1ec3203d52cf6947df8ee49f437ea",
+    "oblique.png": "c7d686e0228e92606a7fd76d7809ed72ae687a6c659011fd02073aa5f1e82899",
+    "oblique_mm.png": "752e5e19893963e8adfa23d3d6beb3a90693e92e0f0bf4ca964cec70579acea5",
+    "obs.json": "d64aa8038d3150238130650cec34db56fc9ea72e5abc0fc93895ceebd2ed66b1",
+    "top.png": "076cad38d9cfaa696dd8d4209afb3f39d5dc12efd88882211e6e184f669b3b4f",
+    "top_mm.png": "217422d07801584a7f70240ac1e7180ceb5a95d974cc354ddcc36ff9328259eb"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      28,
+      [
+       0.023,
+       0.12,
+       0.263,
+       -25,
+       1
+      ]
+     ],
+     [
+      37,
+      [
+       -0.003,
+       0.263,
+       0.25,
+       -20,
+       1
+      ]
+     ]
+    ],
+    "note": "Align can over basket with gripper facing forward",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 293,
+   "arms": [
+    {
+     "xyz": [
+      -0.00328,
+      0.26304,
+      0.24972
+     ],
+     "gap": 0.06219,
+     "closing_axis": [
+      -0.9396,
+      0.3423,
+      -0.0007
+     ],
+     "fingers_point": [
+      0.0008,
+      -0.0,
+      -1.0
+     ],
+     "joints": [
+      0.14005,
+      0.40994,
+      0.31162,
+      -1.75306,
+      -0.14607,
+      2.14108,
+      0.07098
+     ]
+    }
+   ],
+   "elapsed_s": 49.151,
+   "sha256": {
+    "front.png": "f506e22a88d19e1904c7d6fcd28dce9135a1d4de04ea2d6ad54ff004ddcf587b",
+    "front_mm.png": "7a28fb7b34873d02eff84ada1437d9b6165477b8c05f953b13d15ce4e277cbba",
+    "oblique.png": "e74fd160ccc37b12b91b9f6b28155e752d4ee03e54d98a16710f3b8b1cdeddbf",
+    "oblique_mm.png": "efc75b77629776adc6d6424e171c5959bf3e84c94b7243d4d38ea1f5c7f4b62a",
+    "obs.json": "ed8fbebf01acd1d6a5e598bd6fa2f696be6297d01c61806a4b7591b65c6b1e04",
+    "top.png": "b0faf0c281f1b5ff8c471008dfe07572d6c7a55a9759f24eea4b168fbb29d463",
+    "top_mm.png": "b8eedaada6a87007a32402fea10200248c633207939c095fec61a36b9279d09d"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      28,
+      [
+       -0.003,
+       0.263,
+       0.122,
+       -20,
+       1
+      ]
+     ],
+     [
+      19,
+      [
+       -0.003,
+       0.263,
+       0.122,
+       -20,
+       -1
+      ]
+     ],
+     [
+      27,
+      [
+       -0.003,
+       0.263,
+       0.28,
+       -20,
+       -1
+      ]
+     ],
+     [
+      48,
+      [
+       -0.145,
+       0.0,
+       0.26,
+       -52,
+       -1
+      ]
+     ]
+    ],
+    "note": "Lower the tomato can through the opening, release and withdraw",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 415,
+   "arms": [
+    {
+     "xyz": [
+      -0.14491,
+      -7e-05,
+      0.26008
+     ],
+     "gap": 0.07993,
+     "closing_axis": [
+      -0.6159,
+      0.7878,
+      0.0005
+     ],
+     "fingers_point": [
+      -0.0004,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.01315,
+      -0.1751,
+      -0.01332,
+      -2.4768,
+      -0.00279,
+      2.30128,
+      0.12428
+     ]
+    }
+   ],
+   "elapsed_s": 55.131,
+   "sha256": {
+    "front.png": "1ee535c4cfec7ddd9753acb00238d0d420b012361e6eb939dde19a60830ea561",
+    "front_mm.png": "170d73e643c9b9843bcf06e7b56f67ddf9a81fee6db8b45f561ddc5f2f49cf29",
+    "oblique.png": "948be947cff82a30396d7f19ea47c2c2b14d229c60bf53044401d4e788cb976b",
+    "oblique_mm.png": "a083e7b7a629314e1f0790ee35dd84ffc8e46c956db072811024fb031bd11fd1",
+    "obs.json": "73bb87c4e3047a29c86759a8f7c2d1d95d9f2a748ff06b75496da0b8818b374f",
+    "top.png": "3e0cd48a9673340a278d65d219ee0adcfc7dfcf7a84b6c87b978e540c945565d",
+    "top_mm.png": "9c4eb28f64504ccb43935de3826a40deaded516d1875a5a1eb116a87ca34fced"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Red and green can stands in the basket after release",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 415,
+   "arms": [
+    {
+     "xyz": [
+      -0.14491,
+      -7e-05,
+      0.26008
+     ],
+     "gap": 0.07993,
+     "closing_axis": [
+      -0.6159,
+      0.7878,
+      0.0005
+     ],
+     "fingers_point": [
+      -0.0004,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.01315,
+      -0.1751,
+      -0.01332,
+      -2.4768,
+      -0.00279,
+      2.30128,
+      0.12428
+     ]
+    }
+   ],
+   "elapsed_s": 58.714,
+   "sha256": {
+    "front.png": "1ee535c4cfec7ddd9753acb00238d0d420b012361e6eb939dde19a60830ea561",
+    "front_mm.png": "170d73e643c9b9843bcf06e7b56f67ddf9a81fee6db8b45f561ddc5f2f49cf29",
+    "oblique.png": "948be947cff82a30396d7f19ea47c2c2b14d229c60bf53044401d4e788cb976b",
+    "oblique_mm.png": "a083e7b7a629314e1f0790ee35dd84ffc8e46c956db072811024fb031bd11fd1",
+    "obs.json": "fce90747487906e2ae115317a1bbec2a0ff8ece07d08249c96c6420b17fbe6da",
+    "top.png": "3e0cd48a9673340a278d65d219ee0adcfc7dfcf7a84b6c87b978e540c945565d",
+    "top_mm.png": "9c4eb28f64504ccb43935de3826a40deaded516d1875a5a1eb116a87ca34fced"
+   }
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,465 @@
+{
+ "task": "object4",
+ "seed": 0,
+ "goal": "pick up the ketchup and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.14848,
+      0.01047,
+      0.26461
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0191,
+      0.9998,
+      0.0012
+     ],
+     "fingers_point": [
+      -0.0474,
+      0.0003,
+      -0.9989
+     ],
+     "joints": [
+      0.03171,
+      -0.17059,
+      -0.00884,
+      -2.4474,
+      -0.00018,
+      2.22938,
+      0.78989
+     ]
+    }
+   ],
+   "elapsed_s": 0.378,
+   "sha256": {
+    "front.png": "1c75a021bc76d1747731dddd4fc6e681610fbd46568a083b416b889e3accf562",
+    "front_mm.png": "639c583fb9ee969c18687a7926911879da01618185b5634567ca9ffb42121e01",
+    "oblique.png": "d3f9add538c1115b2d0745691bea108bb30335d7f7b76c9bbd62a416d9d3de1e",
+    "oblique_mm.png": "b27ad0e7775f35abac7ffb86424308ace126989a3017941e1600dedce47a198e",
+    "obs.json": "287c977a22e3edb420286a23fe77be8b4439864569a1167047d03b79c3a0d075",
+    "top.png": "7882c1727e863b6f1a8b011987db830a080953287579889abdef36f1228940f2",
+    "top_mm.png": "af3fd29386872ece826ee7dbee97252f4e1944a81a663c178b7fa409b31fb348"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      42,
+      [
+       -0.119,
+       -0.24,
+       0.192,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the white cap on the red bottle",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 42,
+   "arms": [
+    {
+     "xyz": [
+      -0.11936,
+      -0.23995,
+      0.19172
+     ],
+     "gap": 0.07943,
+     "closing_axis": [
+      -0.0002,
+      1.0,
+      -0.0004
+     ],
+     "fingers_point": [
+      0.0013,
+      -0.0004,
+      -1.0
+     ],
+     "joints": [
+      -0.12697,
+      0.17957,
+      -0.33689,
+      -2.25515,
+      0.09027,
+      2.42409,
+      0.25882
+     ]
+    }
+   ],
+   "elapsed_s": 5.176,
+   "sha256": {
+    "front.png": "4b66cd8677f6162479bde8d284f4483d5d8b47cf9d2fcb1b794005eea068d68e",
+    "front_mm.png": "563e5d8606e8da7eb6413969e5cad2f13209348202cc0e311a4940efc77d318a",
+    "oblique.png": "adf15f3a699f52987423da800617fd7f11f8dc6cca9222cfd370daaa6c6a692a",
+    "oblique_mm.png": "474adcba5d211e2f53a228b308051ac85441baa08ab9a1d1e5a2638c93f14525",
+    "obs.json": "6f850bf229b5e15765f5cd5e8a194c8be6f5b067d52e42ba20f96534c0728255",
+    "top.png": "ebd05a117049371453ba7a5c0b2f70654f66aafda971a2292743c9dc6cda2d30",
+    "top_mm.png": "ee0e291ab2d60635b1a6424056b7a02c992cc2bbcf1ac9e5c128c0f84f07f992"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      23,
+      [
+       -0.119,
+       -0.24,
+       0.111,
+       90,
+       -1
+      ]
+     ],
+     [
+      18,
+      [
+       -0.119,
+       -0.24,
+       0.111,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Grip ketchup bottle near the white cap",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 83,
+   "arms": [
+    {
+     "xyz": [
+      -0.1168,
+      -0.24096,
+      0.11436
+     ],
+     "gap": 0.0341,
+     "closing_axis": [
+      -0.0002,
+      1.0,
+      0.0004
+     ],
+     "fingers_point": [
+      0.0,
+      0.0004,
+      -1.0
+     ],
+     "joints": [
+      -0.16756,
+      0.35315,
+      -0.28334,
+      -2.25628,
+      0.18586,
+      2.58854,
+      0.19271
+     ]
+    }
+   ],
+   "elapsed_s": 9.377,
+   "sha256": {
+    "front.png": "15eeb1c8b077b384646f2bdaa91f57a6c6fbad7b2b535f2506016693fc4a5f2e",
+    "front_mm.png": "69d60657354304b8501b7f4539cc2b387bc685a6bf21b1e45bd9e383a05fb1eb",
+    "oblique.png": "18e6f0b65c8c34e2d7ae076bb2b17d3ba49ba2bfad5235eb868467e351d3991d",
+    "oblique_mm.png": "a28fc073c9c133fc26bafc93a1a2719a2eed4e37209696a1657ccc1a8af40a10",
+    "obs.json": "f3522cc9abde805485cacebb213a4145c918c9e3a983d2326cfc02020481f5a7",
+    "top.png": "b16fdf611067373281b5bc5e5bbda46ef505425cfc88533a518fe840d9c2008b",
+    "top_mm.png": "cb5e1d2cdd386c8539989b8cf395e2689a2b92bb92a9686234af9236bfd76edd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       -0.117,
+       -0.24,
+       0.19,
+       90,
+       1
+      ]
+     ],
+     [
+      29,
+      [
+       -0.117,
+       -0.24,
+       0.312,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift the bottle above surrounding objects",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 129,
+   "arms": [
+    {
+     "xyz": [
+      -0.11698,
+      -0.24003,
+      0.31198
+     ],
+     "gap": 0.03365,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0004
+     ],
+     "fingers_point": [
+      -0.0002,
+      0.0004,
+      -1.0
+     ],
+     "joints": [
+      -0.11014,
+      -0.00132,
+      -0.35101,
+      -2.13071,
+      -0.00025,
+      2.12907,
+      0.32462
+     ]
+    }
+   ],
+   "elapsed_s": 13.8,
+   "sha256": {
+    "front.png": "fd92b94d39f98e44ef82caa1310f66bf315cd46176556dc77f7361b3c48e64dc",
+    "front_mm.png": "882d03d8ab8657490d2b7a2c6a02f76ed9efdeb05e76e6de39477507c1108f40",
+    "oblique.png": "3a6b357e9d841aeed7ef1bb9a3e48e875fd87ba321c3997fd22029c682667db1",
+    "oblique_mm.png": "ff165a8fd576b0cf6ddda335a6fb9c15548e1eae2679a13079a07ef7adf8fd50",
+    "obs.json": "92e051e63b1d808e66e7f9e2b681f45fa21f4157e4aed7a1fac8f0821f779d7f",
+    "top.png": "4be08178c64f78e6969880b964b54b7fecaca50080cd32336c426a401889ded0",
+    "top_mm.png": "193b3eacd072f7d920222948f32e925d4260f058441526ee33b54267cda1a1ba"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.07,
+       -0.06,
+       0.312,
+       90,
+       1
+      ]
+     ],
+     [
+      24,
+      [
+       -0.03,
+       0.101,
+       0.312,
+       90,
+       1
+      ]
+     ],
+     [
+      33,
+      [
+       0.002,
+       0.268,
+       0.312,
+       90,
+       1
+      ]
+     ],
+     [
+      27,
+      [
+       0.002,
+       0.268,
+       0.157,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Carry the suspended ketchup diagonally over basket and descend",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 238,
+   "arms": [
+    {
+     "xyz": [
+      0.0021,
+      0.26824,
+      0.15708
+     ],
+     "gap": 0.03365,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0007
+     ],
+     "fingers_point": [
+      -0.0006,
+      -0.0007,
+      -1.0
+     ],
+     "joints": [
+      0.19996,
+      0.55639,
+      0.24473,
+      -1.77395,
+      -0.17431,
+      2.30846,
+      1.31314
+     ]
+    }
+   ],
+   "elapsed_s": 19.859,
+   "sha256": {
+    "front.png": "d9e4b18e2922ef2857c338abde1f7e0a3c54427c00ada7e479cca00419eb5818",
+    "front_mm.png": "acced625a940d60eb9767f5370b70de267ef1584d121c600d240eaa36f8e8678",
+    "oblique.png": "df4df49a65ec182767270b8f372a03049fa22a91f9af082ce7fb276a020c993f",
+    "oblique_mm.png": "304c9c1eb4a870000ff2502e92df149346ea3f8d6feaaf58b9e534ab777fa328",
+    "obs.json": "25b19b9bd426f6bd459ccca4d1c3a78161c6ffa01f6b7d3d141559a1f891141f",
+    "top.png": "56ab4fde1222d0b94a067b9a8516ba30ca14821ea9e40ddeb8aa820aaa2957fe",
+    "top_mm.png": "cd9a43c44e83d7ff9b9c7277c5c66f228176b7ce8d5a9b9ad07be61c1bcd6a2b"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       0.002,
+       0.268,
+       0.153,
+       90,
+       -1
+      ]
+     ],
+     [
+      25,
+      [
+       0.002,
+       0.268,
+       0.287,
+       90,
+       -1
+      ]
+     ],
+     [
+      43,
+      [
+       -0.146,
+       0.0,
+       0.26,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Release ketchup and return to clear view",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 324,
+   "arms": [
+    {
+     "xyz": [
+      -0.1456,
+      -8e-05,
+      0.26033
+     ],
+     "gap": 0.0799,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0015,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00214,
+      -0.17705,
+      -0.00237,
+      -2.47792,
+      -0.00026,
+      2.29936,
+      0.78561
+     ]
+    }
+   ],
+   "elapsed_s": 25.262,
+   "sha256": {
+    "front.png": "ec54e48db46ae810d5f0401be4b2285ff5e3734408d41d479de8fb5ae7f152a1",
+    "front_mm.png": "a962a66f1aa2f910943cac1657f571b059d63a077027e4871445c788b106c1ac",
+    "oblique.png": "1639343f3647850b450a9c3efe6d9d6c206c0c34d20b49fbb055ab317ada797a",
+    "oblique_mm.png": "a12b87fc844d79f2281cf1faa88a2f1dcf2eb60afcfd789f0fdfa2b3e15590b7",
+    "obs.json": "3c3483c6c53ab8583ab60481c69c574bd5e9018b13589e3f3fbb9a2d5e385af5",
+    "top.png": "6207674c5ab7c5ff329bcb39a19e059d0753a20f2db8091f4727fa04b90d5c55",
+    "top_mm.png": "85d0b36d24d3333389de88162e5ed54ca523ee96ea7a6f6cb12deb7edb15a053"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "White-capped ketchup bottle stands in basket after withdrawal",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 324,
+   "arms": [
+    {
+     "xyz": [
+      -0.1456,
+      -8e-05,
+      0.26033
+     ],
+     "gap": 0.0799,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0015,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00214,
+      -0.17705,
+      -0.00237,
+      -2.47792,
+      -0.00026,
+      2.29936,
+      0.78561
+     ]
+    }
+   ],
+   "elapsed_s": 28.295,
+   "sha256": {
+    "front.png": "ec54e48db46ae810d5f0401be4b2285ff5e3734408d41d479de8fb5ae7f152a1",
+    "front_mm.png": "a962a66f1aa2f910943cac1657f571b059d63a077027e4871445c788b106c1ac",
+    "oblique.png": "1639343f3647850b450a9c3efe6d9d6c206c0c34d20b49fbb055ab317ada797a",
+    "oblique_mm.png": "a12b87fc844d79f2281cf1faa88a2f1dcf2eb60afcfd789f0fdfa2b3e15590b7",
+    "obs.json": "2ff73c5b2b669220dbdcda128e3dfabedda29cd6416bd4f2338d33e9a52ff94c",
+    "top.png": "6207674c5ab7c5ff329bcb39a19e059d0753a20f2db8091f4727fa04b90d5c55",
+    "top_mm.png": "85d0b36d24d3333389de88162e5ed54ca523ee96ea7a6f6cb12deb7edb15a053"
+   }
+  }
+ ],
+ "done": true
+}

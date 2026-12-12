@@ -1,0 +1,1187 @@
+{
+ "task": "Door",
+ "seed": 17,
+ "goal": "Open the hinged door by pulling its handle. Leave the door open at least 18 degrees.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.10277,
+      0.0,
+      1.01104
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      -0.0001
+     ],
+     "fingers_point": [
+      0.1269,
+      0.0,
+      -0.9919
+     ],
+     "joints": [
+      0.0,
+      0.19635,
+      0.0,
+      -2.61799,
+      0.0,
+      2.94159,
+      0.7854
+     ]
+    }
+   ],
+   "elapsed_s": 0.24,
+   "sha256": {
+    "front.png": "29b44f5f85a85a51a7b570a399ee63aea0d6610a77086e5cf47f65cd9e048bf6",
+    "front_mm.png": "9cf95f2e8e795812e5da43a669a1ae361f0ba8887dc7f8f5d73f6e65fda3b0d4",
+    "oblique.png": "349acc10abe04f9119ab620ad8e221e7134105fcf38128e7da8cc3b8f43d5f01",
+    "oblique_mm.png": "9aad977345188f30202be3316d47b42f595027cce0e698670d227d0be79e3715",
+    "obs.json": "a3e96fdb098f32cf400961572ecdc5c0f44b5aa57df245db78d3215726b8f77e",
+    "top.png": "8a5c3ff55fd7684b87ad1da97f12b26208514d3047e19d9e3ecc3aced12201cf",
+    "top_mm.png": "f0f5548ca59f54f473d84c89a5ab309ebdb5da947ba66738bd349fdd73097260"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      30,
+      [
+       -0.092,
+       -0.137,
+       1.176,
+       87,
+       -1,
+       25,
+       0
+      ]
+     ]
+    ],
+    "note": "The horizontal brass lever is visible on the near side. Raise the open gripper above it.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 30,
+   "arms": [
+    {
+     "xyz": [
+      -0.09091,
+      -0.13678,
+      1.17682
+     ],
+     "gap": 0.07901,
+     "closing_axis": [
+      0.047,
+      0.9051,
+      -0.4226
+     ],
+     "fingers_point": [
+      -0.0264,
+      -0.4218,
+      -0.9063
+     ],
+     "joints": [
+      -0.04042,
+      -0.09023,
+      -0.12986,
+      -2.3926,
+      -0.5924,
+      2.26062,
+      1.06198
+     ]
+    }
+   ],
+   "elapsed_s": 247.791,
+   "sha256": {
+    "front.png": "1b004a45c99415bb2aa71f0bcfdeb5ea9c30f9422c30f24a529f83b01205c920",
+    "front_mm.png": "86276c8ba926593286ffb81e8c015eee510ac05ea9ce6ea7a44df6ae27ea90d2",
+    "oblique.png": "b8850b2f2f129246b9ddfdf02a5d2fa957bfff1cff5ef05fa1ce9ab4eea467dd",
+    "oblique_mm.png": "40a316df398b514fc5d661b4715b3277572dc044638238ce4601d52ddb8e1bee",
+    "obs.json": "6cd176a1cff6430bcf43e3c2b7b53bfef8bbf34ae0359237bb4938643114417b",
+    "top.png": "1e028e464ac260d5fe36e426231ea71c76f0ab0a0b3c8ac8af5123b989887e6e",
+    "top_mm.png": "c5e40ac682a0bfbaafd71ea93caf5c21071ab4ede1a6ad490b5889314dc90916"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      22,
+      [
+       -0.099,
+       -0.236,
+       1.144,
+       87,
+       -1,
+       17,
+       0
+      ]
+     ],
+     [
+      18,
+      [
+       -0.099,
+       -0.255,
+       1.08,
+       87,
+       -1,
+       17,
+       0
+      ]
+     ]
+    ],
+    "note": "Lever top is near 1.095 m. Lower the open fingers to straddle it.",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 70,
+   "arms": [
+    {
+     "xyz": [
+      -0.09701,
+      -0.24914,
+      1.08162
+     ],
+     "gap": 0.07956,
+     "closing_axis": [
+      0.0544,
+      0.9539,
+      -0.2951
+     ],
+     "fingers_point": [
+      -0.0129,
+      -0.2948,
+      -0.9555
+     ],
+     "joints": [
+      -0.08896,
+      0.17441,
+      -0.36933,
+      -2.3718,
+      -0.43129,
+      2.61439,
+      0.75856
+     ]
+    }
+   ],
+   "elapsed_s": 256.599,
+   "sha256": {
+    "front.png": "e9937cc3a5d8d9ac7c4c79a6498a5347e1472317af7260c9e435e9713be603d1",
+    "front_mm.png": "e3cf897b62cd87342613696f6572518796c35b64f8a71d4f9d51773b92866644",
+    "oblique.png": "cf4a2d677829ef69525a37558e7589ce1981c378ef4abe7414f837f928efd67f",
+    "oblique_mm.png": "3e5e83a4e9aa562c1c6a6b9fd2d38ec6567718cf912007f68c5b8f1deb083e1e",
+    "obs.json": "c3a137067c62f047aba07a9bc320782bfbd581162bd94d6ec369be8ab5172be8",
+    "top.png": "70fc65590b9543ba22b63b30c3cc8eb361afd8283d50ccc4ba11c3cdd9b9da62",
+    "top_mm.png": "dc06504601d7eedf7a322a2f3978485320acf46d2597ac4487cbb403b06f375e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       -0.099,
+       -0.255,
+       1.074,
+       87,
+       1,
+       16,
+       0
+      ]
+     ]
+    ],
+    "note": "The lever remains horizontal between the fingers. Close and check the measured gap.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 86,
+   "arms": [
+    {
+     "xyz": [
+      -0.09652,
+      -0.24815,
+      1.07668
+     ],
+     "gap": 0.03735,
+     "closing_axis": [
+      0.0556,
+      0.9587,
+      -0.2789
+     ],
+     "fingers_point": [
+      -0.0122,
+      -0.2787,
+      -0.9603
+     ],
+     "joints": [
+      -0.08388,
+      0.18689,
+      -0.37418,
+      -2.37113,
+      -0.39513,
+      2.62476,
+      0.73196
+     ]
+    }
+   ],
+   "elapsed_s": 260.965,
+   "sha256": {
+    "front.png": "42b35eca9d783bed8a8317e2b5aa4cdcf8c9523463abd0142fb5527dbed3b853",
+    "front_mm.png": "8f62faa534909e5695dadcd2082b1882fbd70d823e650bae801e0b946323ed6c",
+    "oblique.png": "9253ce8e19cb4efebcf59388f6e873e280af827c62aaacc720fbc39683ccc3e9",
+    "oblique_mm.png": "9a5b16d58711f2e8c1421117696f3d7748c70cda8bdbc41cf8dc8bb858e8cb6d",
+    "obs.json": "d9a65571faf68112421ac45c4f9accb031767cdca96779c8b3cdb0d8e51dbea7",
+    "top.png": "70dc3e88069d8c9f8a3ad4855a7b0807801d3404734ed965252bc3bf309510c9",
+    "top_mm.png": "727029a1ed0436f4f2e19b8314e11930a020f4db0196a68c6d0ade8da4423f0f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      12,
+      [
+       -0.103,
+       -0.232,
+       1.073,
+       90,
+       1,
+       16,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.109,
+       -0.211,
+       1.073,
+       94,
+       1,
+       16,
+       0
+      ]
+     ]
+    ],
+    "note": "The closed gap is 37 mm. Pull the lever about 4 cm toward the robot.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 112,
+   "arms": [
+    {
+     "xyz": [
+      -0.10304,
+      -0.22747,
+      1.07529
+     ],
+     "gap": 0.04177,
+     "closing_axis": [
+      -0.0751,
+      0.9593,
+      -0.2724
+     ],
+     "fingers_point": [
+      0.0131,
+      -0.2722,
+      -0.9622
+     ],
+     "joints": [
+      -0.07614,
+      0.14795,
+      -0.35884,
+      -2.43007,
+      -0.42626,
+      2.65966,
+      0.65099
+     ]
+    }
+   ],
+   "elapsed_s": 267.375,
+   "sha256": {
+    "front.png": "384d5df4d18dd6c36ac6beb9fb037a63e45b6a286e24459d106671639f181ed4",
+    "front_mm.png": "7519be94d2b486c7f176f7861d344a3d7c2ed79dff258150e30c07459b5586ba",
+    "oblique.png": "05c93e8540c63dc8a9e202a420f004c05fd208d020cda09c7c8cd569802b9deb",
+    "oblique_mm.png": "3c07c6418d57c0240de61661cbbc53fba2c647c482540f600684388aef9f3b66",
+    "obs.json": "421b4470bd20b912451cc9b54887d980047ae516e296f1e99e8d3d44b74f2352",
+    "top.png": "3bcfe55ec7baa72a96825ff931044bb7d1e64eacecc166d2745e67f4ddfdc40c",
+    "top_mm.png": "79ed3afb5e1cf8df85f964bfe90fdd0e5775d2197b2189f190229e6f8a3ca221"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       -0.117,
+       -0.183,
+       1.066,
+       98,
+       1,
+       14,
+       0
+      ]
+     ]
+    ],
+    "note": "The panel edge moved slightly. Continue pulling while keeping the lever under the palm.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 138,
+   "arms": [
+    {
+     "xyz": [
+      -0.10705,
+      -0.2256,
+      1.07849
+     ],
+     "gap": 0.04227,
+     "closing_axis": [
+      -0.1392,
+      0.9618,
+      -0.2358
+     ],
+     "fingers_point": [
+      0.0237,
+      -0.2348,
+      -0.9718
+     ],
+     "joints": [
+      -0.08414,
+      0.1275,
+      -0.35538,
+      -2.44673,
+      -0.35403,
+      2.66333,
+      0.51646
+     ]
+    }
+   ],
+   "elapsed_s": 272.141,
+   "sha256": {
+    "front.png": "949e61f9b5b03ade7f62548eb0ba540ee5ce24b2449633fbb8745cca9b5b20e9",
+    "front_mm.png": "e0e6dbfc37bcc1641f53cf2c916b889441149779eda729613a87d750fba0dfc6",
+    "oblique.png": "88cb9987688b4d9a2603a30cfa29ddfc3f07d79c1958c8c7ef84b58cabcb41f3",
+    "oblique_mm.png": "82731d7dd12c6223d11fbe7b412b5170bdcac7f2a1c6cd5b559f451e2e4d51bc",
+    "obs.json": "a6c17b2609b22ef508e4ae16dfe7ff365d03e5d067dab2b68f29a468f515cc9d",
+    "top.png": "11c18c39022c249597a22a388f19ff00a61c2ced55d53584a43933fa00fd7ad8",
+    "top_mm.png": "00a7085e740f4ee7d2707bf495041b9f13020bef9906b3babf8cf9a20fa888a6"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       -0.101,
+       -0.245,
+       1.051,
+       88,
+       1,
+       14,
+       -12
+      ]
+     ],
+     [
+      21,
+      [
+       -0.094,
+       -0.245,
+       1.026,
+       88,
+       1,
+       14,
+       -24
+      ]
+     ]
+    ],
+    "note": "The handle stopped translating. Ease tension and press the lever down.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 174,
+   "arms": [
+    {
+     "xyz": [
+      -0.07972,
+      -0.24411,
+      1.0404
+     ],
+     "gap": 0.0375,
+     "closing_axis": [
+      0.0173,
+      0.9708,
+      -0.2393
+     ],
+     "fingers_point": [
+      0.4105,
+      -0.2251,
+      -0.8836
+     ],
+     "joints": [
+      -0.38047,
+      0.30651,
+      -0.10572,
+      -2.5358,
+      -0.10044,
+      3.32878,
+      0.3809
+     ]
+    }
+   ],
+   "elapsed_s": 281.234,
+   "sha256": {
+    "front.png": "692ad0acdb64b81c71332a68e43cf1c82f17477c4ad6dce4913d41ecaea91371",
+    "front_mm.png": "e1eb6524afd27bb58fd0957e8721930be80abda658e317b774c0db4706c5902d",
+    "oblique.png": "7fda0f0424bf23f53c7c77519bffd40c44013353ac87937aa58fd957019a440d",
+    "oblique_mm.png": "7ed90c70ea49b288021186fefbed8a5d5b6ed1cd1de1ebf2f93ec005fe564688",
+    "obs.json": "3a4009ba785fce13167dd868ad1ca16c645dd4f6b13beaf8d5ef26574741b469",
+    "top.png": "1ea59787c895813d3b5aeab85209faec717e11de9810176ec6230ddfba211a39",
+    "top_mm.png": "966ae8e4aeb573b615bb2decf48afce81c494380028224393e7aa0911b324e12"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       -0.085,
+       -0.243,
+       1.011,
+       88,
+       1,
+       14,
+       -27
+      ]
+     ],
+     [
+      18,
+      [
+       -0.091,
+       -0.214,
+       1.013,
+       92,
+       1,
+       14,
+       -24
+      ]
+     ]
+    ],
+    "note": "The lever tilted downward. Hold that rotation and resume pulling.",
+    "seq": 6
+   },
+   "frame": "f07",
+   "step": 207,
+   "arms": [
+    {
+     "xyz": [
+      -0.07926,
+      -0.22699,
+      1.02259
+     ],
+     "gap": 0.04139,
+     "closing_axis": [
+      -0.0399,
+      0.9692,
+      -0.243
+     ],
+     "fingers_point": [
+      0.412,
+      -0.2056,
+      -0.8877
+     ],
+     "joints": [
+      -0.30616,
+      0.35338,
+      -0.20223,
+      -2.53169,
+      -0.34497,
+      3.37125,
+      0.56902
+     ]
+    }
+   ],
+   "elapsed_s": 286.435,
+   "sha256": {
+    "front.png": "9ef3fe88dca2ea26d35b2e78076865c343bc061548dfa90f7535cb260800455b",
+    "front_mm.png": "a2c97239b8f2c6a4934f12ed7a2edb4bf2bb7077929199b7618c2514378f3536",
+    "oblique.png": "e3cd15f13f70a0c4d0e9e1551f75dfb69b04a4ab94a79dc5ca86b671bf62e8eb",
+    "oblique_mm.png": "210c4deec4b3c71b41ee37460e3a1003dcc63ccbd9e5ac1ad3d069b3325a2228",
+    "obs.json": "82026edfbc25dc48127f737fe6f639fba04118937b48d5ba1d985431c78df8ce",
+    "top.png": "959e358ccd17ad04f4890da0cc03dd050515cb8d74642266a73527ae54f8b47f",
+    "top_mm.png": "1ee7491f1f33f2c6ea2d715016c25fb7bfa049e5d76ff5c0cb04377d8f47cf24"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      19,
+      [
+       -0.077,
+       -0.238,
+       0.993,
+       89,
+       1,
+       12,
+       -22
+      ]
+     ],
+     [
+      24,
+      [
+       -0.086,
+       -0.196,
+       0.997,
+       95,
+       1,
+       12,
+       -19
+      ]
+     ]
+    ],
+    "note": "The panel still sits near its post. Press farther down and pull again.",
+    "seq": 7
+   },
+   "frame": "f08",
+   "step": 250,
+   "arms": [
+    {
+     "xyz": [
+      -0.08175,
+      -0.22157,
+      1.00246
+     ],
+     "gap": 0.04155,
+     "closing_axis": [
+      -0.0893,
+      0.9751,
+      -0.203
+     ],
+     "fingers_point": [
+      0.3353,
+      -0.1624,
+      -0.928
+     ],
+     "joints": [
+      -0.41511,
+      0.37502,
+      -0.05164,
+      -2.50716,
+      -0.17902,
+      3.26555,
+      0.38336
+     ]
+    }
+   ],
+   "elapsed_s": 292.591,
+   "sha256": {
+    "front.png": "622031422cad8c31966c6f20d9d013b85e66d20b9ff62eca8cb190db049887c7",
+    "front_mm.png": "f50a478dbb3496c9c797d78ad218d2ae449d5250e4d47100268a14f525582c97",
+    "oblique.png": "7ce62a801ffb7373725aec19ef3136195bb1199e7ed72c6b8098cc67b112794f",
+    "oblique_mm.png": "a529f5c225bbffcd2fb13f11d8a1605b6f1b6b83ac012e49791ce08174a46579",
+    "obs.json": "0ea0a6df4df8b0ff573270cefa33162db2a8b31aea525ab682d68b84060f9d5f",
+    "top.png": "c684cba7251ec20c1cfdc69d9f621551c5c232a41cc55ead34588c544dd0f819",
+    "top_mm.png": "360522c076891cf48df16977fc30b619fb2e16e6d187aa3d07f28fd3f44d88a9"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      20,
+      [
+       -0.064,
+       -0.226,
+       0.982,
+       89,
+       1,
+       11,
+       -20
+      ]
+     ],
+     [
+      30,
+      [
+       -0.07,
+       -0.175,
+       0.981,
+       97,
+       1,
+       11,
+       -17
+      ]
+     ]
+    ],
+    "note": "The tip is tilted more steeply. Follow its arc toward the handle hub and draw outward.",
+    "seq": 8
+   },
+   "frame": "f09",
+   "step": 300,
+   "arms": [
+    {
+     "xyz": [
+      -0.07444,
+      -0.1804,
+      0.98182
+     ],
+     "gap": 0.03572,
+     "closing_axis": [
+      -0.1196,
+      0.9737,
+      -0.1937
+     ],
+     "fingers_point": [
+      0.3182,
+      -0.1472,
+      -0.9365
+     ],
+     "joints": [
+      -0.25485,
+      0.42116,
+      -0.12178,
+      -2.51053,
+      -0.15843,
+      3.28819,
+      0.43766
+     ]
+    }
+   ],
+   "elapsed_s": 298.093,
+   "sha256": {
+    "front.png": "ee9d8c12c4ee2cae864dd9ab310ce0579b87deff32aaadb38f2de7d9f3c19692",
+    "front_mm.png": "8f27faee1be4778ff8d97365e2bd19db4a51f675e62f73d4534d41d5577395df",
+    "oblique.png": "21089f58232f541ed001b4c83bf491dd698f9221330188279e7b4603b6fa3056",
+    "oblique_mm.png": "6cacbaa7852d3e51bd6ec7b20adcdd83eac42ffeb27d4f849c9097bfbe5ea1b3",
+    "obs.json": "dfd297a693b1709b0f75523f5d8f9b9297111ef4fb9f2cb32c1a822abff2820c",
+    "top.png": "f432754d9dcdf078ea0478e9d6ca0dd40fee4d852641954342ce1bd7902f8fb8",
+    "top_mm.png": "fe68bcc8f205ee07f014fd61a70c21b8a47f3c8f24aa1494fd926f45ee6eb22e"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      14,
+      [
+       -0.09,
+       -0.143,
+       0.98,
+       103,
+       1,
+       11,
+       -14
+      ]
+     ],
+     [
+      15,
+      [
+       -0.114,
+       -0.109,
+       0.981,
+       109,
+       1,
+       12,
+       -11
+      ]
+     ],
+     [
+      20,
+      [
+       -0.139,
+       -0.077,
+       0.982,
+       115,
+       1,
+       13,
+       -8
+      ]
+     ]
+    ],
+    "note": "A gap has opened beside the post. Pull along the circular path around the far hinge.",
+    "seq": 9
+   },
+   "frame": "f10",
+   "step": 349,
+   "arms": [
+    {
+     "xyz": [
+      -0.13903,
+      -0.09119,
+      0.98456
+     ],
+     "gap": 0.04162,
+     "closing_axis": [
+      -0.3942,
+      0.8904,
+      -0.2276
+     ],
+     "fingers_point": [
+      0.2148,
+      -0.1515,
+      -0.9648
+     ],
+     "joints": [
+      0.28696,
+      0.28948,
+      -0.47587,
+      -2.73823,
+      -0.15305,
+      3.23805,
+      0.3515
+     ]
+    }
+   ],
+   "elapsed_s": 305.721,
+   "sha256": {
+    "front.png": "6692742fec3fd684097e12e8f058135fc855c927c5a89faa48b83121f0de66c9",
+    "front_mm.png": "a641bf9b0e4e283c95585e82c8f4cfcf959c8811474bdb997b95bea8bea8512d",
+    "oblique.png": "a0cdfabe975f5f8bc16cab824ac72c7a069cbaeda4a4b006f5ffb2a6a838a0bc",
+    "oblique_mm.png": "abb20e37c76b39472c18800249b3fd39e15d7874727671ab2d776b34f80ccffb",
+    "obs.json": "ca2ed4acd83a43b3741045638fd77ded06f0ad703b1a90c3cc3cd91132616e51",
+    "top.png": "d504d659d3d6ee43a7dd18ebe04287eca53e18a873a050d72fa85ac0c797379b",
+    "top_mm.png": "607bcbe6a8210d516f987868145752aaa4695264730dbf92aa88f59d150897ba"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       -0.162,
+       -0.059,
+       0.993,
+       119,
+       1,
+       13,
+       -7
+      ]
+     ],
+     [
+      25,
+      [
+       -0.181,
+       -0.04,
+       1.011,
+       122,
+       1,
+       13,
+       -5
+      ]
+     ]
+    ],
+    "note": "The panel spans a wider angle in the top image. Pull a little farther and hold steady.",
+    "seq": 10
+   },
+   "frame": "f11",
+   "step": 391,
+   "arms": [
+    {
+     "xyz": [
+      -0.1726,
+      -0.10259,
+      1.01735
+     ],
+     "gap": 0.04216,
+     "closing_axis": [
+      -0.4932,
+      0.8363,
+      -0.2393
+     ],
+     "fingers_point": [
+      0.2182,
+      -0.1473,
+      -0.9647
+     ],
+     "joints": [
+      0.07341,
+      0.10322,
+      -0.47819,
+      -2.7851,
+      -0.90144,
+      3.13612,
+      0.74378
+     ]
+    }
+   ],
+   "elapsed_s": 312.749,
+   "sha256": {
+    "front.png": "361ecc9a2a152e3650f1020c031d940c596487f628cea92769800f08887039b9",
+    "front_mm.png": "c0b912a548b132f928286e1be32ae2e08b2a0c81e959ac37ddac818cddab5208",
+    "oblique.png": "134b0a55115d8fda8f6f7a0a6cf0fa11acaa2f6ad2e274129a556f4091581a4e",
+    "oblique_mm.png": "3738e6bc21a912be27c13e17268edb36ce3f9ee5ea230a69b1b1e852d703206c",
+    "obs.json": "c15c29fe69cb4aecc6ef9ae55cff90cba95d85e1221da8813571c32e081f1d6a",
+    "top.png": "478a7a1e95fc648dffbc49f570cdfd7a54bbcaac50d89343d563f789f63c8baf",
+    "top_mm.png": "cf611596f81e58a8105e78002a9584b825f8e4bfac1e95e8a818c19ba00c8094"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      null
+     ]
+    ],
+    "note": "The door face measures about 23 degrees from its initial heading. Hold and check for drift.",
+    "seq": 11
+   },
+   "frame": "f12",
+   "step": 406,
+   "arms": [
+    {
+     "xyz": [
+      -0.18269,
+      -0.10413,
+      1.06414
+     ],
+     "gap": 0.04124,
+     "closing_axis": [
+      -0.449,
+      0.8935,
+      0.0077
+     ],
+     "fingers_point": [
+      -0.3642,
+      -0.1751,
+      -0.9147
+     ],
+     "joints": [
+      -0.005,
+      0.04139,
+      -0.17754,
+      -2.51303,
+      -0.28755,
+      2.18695,
+      0.34552
+     ]
+    }
+   ],
+   "elapsed_s": 329.999,
+   "sha256": {
+    "front.png": "4f1a57974745396a4d4b4dc1af1fa6b732813ea4d1514f1541701c26872b6fdf",
+    "front_mm.png": "e8730be7d820de3eb189e292f5fc77f243d63ccb23a9df03cc7941b4680f7fe2",
+    "oblique.png": "b8a5b46f3896cabd0cd26431a2c4797eaea924044912faef96604d94583f3f7d",
+    "oblique_mm.png": "6fc87a38f83d058942ccb09191c8b0c20204d97d094c25eada97fdaf10084b8e",
+    "obs.json": "92e8958a592753f57351d04fda2ab84deea9f387afe91d81747aaaa068f2e0be",
+    "top.png": "28cc22c95220cb7534838782379c15a70b074e454dce3a242e8814102263c809",
+    "top_mm.png": "5918966c40085830c4f964a532564964e22aae7e9a312d1e119bec2e0f8c6f06"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      16,
+      [
+       -0.18,
+       -0.103,
+       1.068,
+       111,
+       -1,
+       5,
+       12
+      ]
+     ],
+     [
+      21,
+      [
+       -0.2,
+       -0.085,
+       1.16,
+       111,
+       -1,
+       4,
+       4
+      ]
+     ],
+     [
+      28,
+      [
+       -0.17,
+       0.025,
+       1.16,
+       100,
+       -1,
+       0,
+       0
+      ]
+     ]
+    ],
+    "note": "The lever returned toward horizontal while the panel stayed open. Release it and withdraw upward.",
+    "seq": 12
+   },
+   "frame": "f13",
+   "step": 471,
+   "arms": [
+    {
+     "xyz": [
+      -0.16989,
+      0.02503,
+      1.16011
+     ],
+     "gap": 0.07974,
+     "closing_axis": [
+      -0.1739,
+      0.9848,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0005,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.0211,
+      -0.35106,
+      0.04427,
+      -2.68659,
+      0.02135,
+      2.3352,
+      0.65901
+     ]
+    }
+   ],
+   "elapsed_s": 338.378,
+   "sha256": {
+    "front.png": "b4d3706b53a4a20e66920c363c9c5e9b0848d97e70b601a96d6c6ffbb3dd0316",
+    "front_mm.png": "71d7bc462edebd32a680974aa8ffca9275e9788079fb9e44f0bb6bde2acc9a8e",
+    "oblique.png": "6c73336c1b30373d3559f1b996f4f8ca96fd8a2a5ca0516e9465f5d01affd83f",
+    "oblique_mm.png": "d6ed4f7d7f2b422ce75bc28778681a96c408cbfc1d4fa4dea1917a23e68abaf8",
+    "obs.json": "f0e2d79eee15a9842138214a9caafa9d961e2694eb93d96763dbcee8ded752ce",
+    "top.png": "963a274fd24975ede10017a00a2bc9b6184c77a5890a0435046ccb90b386cfb9",
+    "top_mm.png": "d12e6366f1992bd82407bfc958bb2421343e9ec3e5cbc7926b3fe89e73ff5c16"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      22,
+      [
+       -0.133,
+       -0.147,
+       1.142,
+       102,
+       -1,
+       17,
+       0
+      ]
+     ],
+     [
+      17,
+      [
+       -0.129,
+       -0.17,
+       1.082,
+       102,
+       -1,
+       17,
+       0
+      ]
+     ],
+     [
+      14,
+      [
+       -0.129,
+       -0.17,
+       1.077,
+       102,
+       1,
+       16,
+       0
+      ]
+     ]
+    ],
+    "note": "The panel swung partly back upon release. Regrasp the now horizontal lever at its new location.",
+    "seq": 13
+   },
+   "frame": "f14",
+   "step": 524,
+   "arms": [
+    {
+     "xyz": [
+      -0.12903,
+      -0.17056,
+      1.07756
+     ],
+     "gap": 0.03723,
+     "closing_axis": [
+      -0.1974,
+      0.9409,
+      -0.2753
+     ],
+     "fingers_point": [
+      0.0567,
+      -0.2694,
+      -0.9614
+     ],
+     "joints": [
+      -0.08607,
+      0.02056,
+      -0.28027,
+      -2.58585,
+      -0.55613,
+      2.69973,
+      0.70744
+     ]
+    }
+   ],
+   "elapsed_s": 356.007,
+   "sha256": {
+    "front.png": "899af1108551660d5969901d1a3fca44bcfab13e72ec8ef0e886a8bff3162743",
+    "front_mm.png": "af1c0c818c74eea30a7e1fe14cd0435bfd9c16b371636efa6977ed55a27b4d6d",
+    "oblique.png": "01001a902492a4b95b5263b8267262314afd50c2b9ab51ad49bfb7967f5f2dfd",
+    "oblique_mm.png": "9796a1b0439b31115d36e8e4969eb97045cefc7c5fb2d137985d69f02f993863",
+    "obs.json": "429a4350b4bc5a82fda4e0c2edbc74f59b0162eaafdcc1c7ccb14495b557f9fb",
+    "top.png": "a35878171a833336cd7fe18e14741b2d2902b874e5ad6c46400ead9b75e8017d",
+    "top_mm.png": "1bab8e5b33b86ff1ffe53d15b81115440927ba4bb75f5f80ee233c565c4f5a0f"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       -0.147,
+       -0.14,
+       1.077,
+       106,
+       1,
+       16,
+       0
+      ]
+     ],
+     [
+      15,
+      [
+       -0.164,
+       -0.116,
+       1.077,
+       110,
+       1,
+       16,
+       0
+      ]
+     ],
+     [
+      20,
+      [
+       -0.181,
+       -0.099,
+       1.077,
+       112,
+       1,
+       16,
+       0
+      ]
+     ]
+    ],
+    "note": "The gap is 37 mm again. Draw the handle along the hinge arc and maintain the grip.",
+    "seq": 14
+   },
+   "frame": "f15",
+   "step": 574,
+   "arms": [
+    {
+     "xyz": [
+      -0.16705,
+      -0.1023,
+      1.08559
+     ],
+     "gap": 0.0412,
+     "closing_axis": [
+      -0.3677,
+      0.8884,
+      -0.2748
+     ],
+     "fingers_point": [
+      0.0999,
+      -0.256,
+      -0.9615
+     ],
+     "joints": [
+      -0.08777,
+      -0.15313,
+      -0.1704,
+      -2.76494,
+      -0.62648,
+      2.70647,
+      0.69561
+     ]
+    }
+   ],
+   "elapsed_s": 361.74,
+   "sha256": {
+    "front.png": "b2cf78f842d4c94b7b0f4ce049db68010eeb5ff149e27bdf0df9530cab8f90ee",
+    "front_mm.png": "a87d565d072604a3ae020c337603ba4a02ffabf6e26c9ea5ed1c1df76e698dea",
+    "oblique.png": "1149cf1b074f093c2dd38dec6fd8e96c186eec91dc7bfc63e40094bb4a3b10d5",
+    "oblique_mm.png": "e714401f77442930378c7eea98f6b9e7250091d6d093d22c101549605ea8e502",
+    "obs.json": "c372816acf84606ac26857dd62802220e3c0dac59dd0fc6602c52fa7920cd8a2",
+    "top.png": "097e50da8cfc6f79b3c158eec2ee0e0554b21ba4061a3ff8a90c9d38f62278b9",
+    "top_mm.png": "84168b94ed2cda36b5d2492a1bd35c9dfc643239c62759d457d15ece6c0a98fc"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Depth fits to the panel changed from -2.98 to 20.01 degrees, about 23 degrees of opening. The gripper holds the lever after a 20-tick final target.",
+    "seq": 15
+   },
+   "frame": "f16",
+   "step": 574,
+   "arms": [
+    {
+     "xyz": [
+      -0.16705,
+      -0.1023,
+      1.08559
+     ],
+     "gap": 0.0412,
+     "closing_axis": [
+      -0.3677,
+      0.8884,
+      -0.2748
+     ],
+     "fingers_point": [
+      0.0999,
+      -0.256,
+      -0.9615
+     ],
+     "joints": [
+      -0.08777,
+      -0.15313,
+      -0.1704,
+      -2.76494,
+      -0.62648,
+      2.70647,
+      0.69561
+     ]
+    }
+   ],
+   "elapsed_s": 374.599,
+   "sha256": {
+    "front.png": "b2cf78f842d4c94b7b0f4ce049db68010eeb5ff149e27bdf0df9530cab8f90ee",
+    "front_mm.png": "a87d565d072604a3ae020c337603ba4a02ffabf6e26c9ea5ed1c1df76e698dea",
+    "oblique.png": "1149cf1b074f093c2dd38dec6fd8e96c186eec91dc7bfc63e40094bb4a3b10d5",
+    "oblique_mm.png": "e714401f77442930378c7eea98f6b9e7250091d6d093d22c101549605ea8e502",
+    "obs.json": "8b9ff7c1d98350d7f3843e9332bc2fec80a671c07516ea73420fb53fec7f62ea",
+    "top.png": "097e50da8cfc6f79b3c158eec2ee0e0554b21ba4061a3ff8a90c9d38f62278b9",
+    "top_mm.png": "84168b94ed2cda36b5d2492a1bd35c9dfc643239c62759d457d15ece6c0a98fc"
+   }
+  }
+ ],
+ "done": true
+}

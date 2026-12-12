@@ -1,0 +1,465 @@
+{
+ "task": "object6",
+ "seed": 0,
+ "goal": "pick up the butter and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.15393,
+      -0.00065,
+      0.25359
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      0.0146,
+      0.9999,
+      -0.0049
+     ],
+     "fingers_point": [
+      -0.0815,
+      -0.0037,
+      -0.9967
+     ],
+     "joints": [
+      -0.00394,
+      -0.15231,
+      0.0036,
+      -2.45213,
+      -0.004,
+      2.21821,
+      0.80288
+     ]
+    }
+   ],
+   "elapsed_s": 0.337,
+   "sha256": {
+    "front.png": "acfa0d8ef4843f40e74c091cd54ed2072fb98c35665aa5644a09fe47710be702",
+    "front_mm.png": "3d0807c850feda86a1c2979b37ad0dc5e3cc0413396396218c4807189abd0768",
+    "oblique.png": "ed3996c9b31472669c76a1deb29c08caf17f00247bfaf9b7267b545cd170cf9f",
+    "oblique_mm.png": "8fce1219609c4b108540dda550c3a819672d44db602439510f990b3724090144",
+    "obs.json": "89cfc611348f49869fd36198552ebd0e7bca4148e0760477ec3323a8362a5d16",
+    "top.png": "2269d5ec09269ff82578a0efa4214dc314e01fa13a887caf000c1a3e0a889b51",
+    "top_mm.png": "41d4956228ca0c3853249ddea22e0f80b43e2b8e1c37ed8d5e921fee3e3c6920"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      43,
+      [
+       -0.12,
+       -0.245,
+       0.085,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the flat orange butter packet marked with a cow",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 43,
+   "arms": [
+    {
+     "xyz": [
+      -0.12023,
+      -0.24514,
+      0.08486
+     ],
+     "gap": 0.07945,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      0.0003,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      -0.18642,
+      0.42152,
+      -0.26634,
+      -2.25201,
+      0.23058,
+      2.64944,
+      0.15114
+     ]
+    }
+   ],
+   "elapsed_s": 9.269,
+   "sha256": {
+    "front.png": "fc8d9e928efabb7562535e2444212ecdd78aea3fb75490a532a29a5aa47dc8a9",
+    "front_mm.png": "0d83abb13824431863f92cc89a66650022a503998ca3b236440a2b0d1b4f6b2d",
+    "oblique.png": "e01bf3dc68a71247cf11de750f6b48057270ee40ca4c0718309987a2d32d12bd",
+    "oblique_mm.png": "4e009dd69b774e62c418bf986a837c8bbd62ee3fe875998a2500a50b268998b0",
+    "obs.json": "b7452e85b34de4d5e34378b7243ccb47992665b824407eaec9d55949fcd9e9f9",
+    "top.png": "28fa1eae58ee551f42bb000d0d90a4bca0d78031ce900bc719b7e66be4d629e1",
+    "top_mm.png": "a0ab0540eb78732ed560fce13db35cac1f5275dc0f146e04f320b20711c7e4fd"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.12,
+       -0.245,
+       0.007,
+       90,
+       -1
+      ]
+     ],
+     [
+      19,
+      [
+       -0.12,
+       -0.245,
+       0.007,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lower to the narrow butter packet edges and close",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 87,
+   "arms": [
+    {
+     "xyz": [
+      -0.12037,
+      -0.24645,
+      0.00917
+     ],
+     "gap": 0.0386,
+     "closing_axis": [
+      -0.0005,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0002,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.25419,
+      0.61172,
+      -0.18339,
+      -2.19678,
+      0.30558,
+      2.78552,
+      0.09306
+     ]
+    }
+   ],
+   "elapsed_s": 14.062,
+   "sha256": {
+    "front.png": "bf05b14f07e32fdffe0ca805a0a2e18100658a4ce4588c98bd9bbfeebe3531bd",
+    "front_mm.png": "be669d3e517d7d92c685c1346833ba1a04878becc1d8ad433364a5d9f13710f6",
+    "oblique.png": "2cbf086763576de26848288b520fb6a329ccb517ccb6429919d037b02aaa5a48",
+    "oblique_mm.png": "46fd5be496c1f71f76ce2850991d581006790d2e2a711925e4cbfd9a743e72b6",
+    "obs.json": "fb1be5c894f97c5ab1b7d52261b009dc0395547e9531184764b925abdda4b549",
+    "top.png": "aa48179440f31b2b0001ea0280023b02e76b230e61bae8b553a4b4331bcf3a30",
+    "top_mm.png": "24f1e5a7b0c9ad9442c696f8d2e09b2600998c6433c9a1b4d085a06e42523d37"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      17,
+      [
+       -0.12,
+       -0.246,
+       0.071,
+       90,
+       1
+      ]
+     ],
+     [
+      34,
+      [
+       -0.12,
+       -0.246,
+       0.249,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift the pinched packet vertically",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 138,
+   "arms": [
+    {
+     "xyz": [
+      -0.11991,
+      -0.24597,
+      0.24905
+     ],
+     "gap": 0.03895,
+     "closing_axis": [
+      0.0002,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      -0.0003,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.12496,
+      0.08408,
+      -0.35199,
+      -2.20514,
+      0.03824,
+      2.28335,
+      0.28523
+     ]
+    }
+   ],
+   "elapsed_s": 19.472,
+   "sha256": {
+    "front.png": "6d745ec4844b3126e66a099cccfcb73a9e4bcc314c351e1813e72d740ee414e5",
+    "front_mm.png": "6a6d06a1a1f1c1a9ab028d142fad2b1c3ef6d51da4ce16376cf35ea0499947e6",
+    "oblique.png": "b25cb835df44a23b3cadc8de48455868cfcb5bb1a02e84ebba1e52560f67e18d",
+    "oblique_mm.png": "8d60d54d4ec9654bbdfabac2ea3c3651faff7bdefce3e87aa34b4054eab4e4f7",
+    "obs.json": "03c5ddd5ca73caa43ade9a9270ad5a41d2c6de9673d6bee7ee906feb3135a1a5",
+    "top.png": "4bb5d3a1a575503bc4ff964e6c9f21d0b502f888bdb968836e70f86ff3160f5c",
+    "top_mm.png": "718b0ded556c277b3e9663e2dd3cd4df079c30161bfb82cb8a0f3d5910c165d7"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       -0.074,
+       -0.071,
+       0.249,
+       90,
+       1
+      ]
+     ],
+     [
+      25,
+      [
+       -0.03,
+       0.097,
+       0.249,
+       90,
+       1
+      ]
+     ],
+     [
+      33,
+      [
+       0.013,
+       0.264,
+       0.249,
+       90,
+       1
+      ]
+     ],
+     [
+      24,
+      [
+       0.013,
+       0.264,
+       0.119,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Carry butter across the table and lower it into the basket",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 245,
+   "arms": [
+    {
+     "xyz": [
+      0.01293,
+      0.26413,
+      0.11896
+     ],
+     "gap": 0.03895,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0002
+     ],
+     "fingers_point": [
+      0.0002,
+      -0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.2107,
+      0.64182,
+      0.21933,
+      -1.73849,
+      -0.18634,
+      2.36006,
+      1.3066
+     ]
+    }
+   ],
+   "elapsed_s": 25.043,
+   "sha256": {
+    "front.png": "5b5f51601ee0da94f73bdd470fc7eba432ad4ee3d0bcc255793bed2446bd1d6e",
+    "front_mm.png": "181f9646224a915a0571272a79fec66452fa3b64bdee2653381aa1989e1fbb3d",
+    "oblique.png": "ca84c448b7c32e27a24cc276dbdfd0472f1889b8e8eba5ec6ac270c90f3716ed",
+    "oblique_mm.png": "34b5cc234b1c6a20084ab16a4f6d8953355e03ebf39268dfc52ee7bc4aef894e",
+    "obs.json": "b6af4cf81b5664f27fae2050d8e95bf45c11548715bafc60ad8233345a15a14f",
+    "top.png": "32a2514fecc992f0ab3dcabf2714da288669515fde2f9405451f2e7bf4e61916",
+    "top_mm.png": "b86514076b3955d51efd382af86dbf9fb3986ed35d839c4702dbf58e0d9ddfa6"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      18,
+      [
+       0.013,
+       0.264,
+       0.119,
+       90,
+       -1
+      ]
+     ],
+     [
+      21,
+      [
+       0.013,
+       0.264,
+       0.26,
+       90,
+       -1
+      ]
+     ],
+     [
+      44,
+      [
+       -0.148,
+       0.0,
+       0.26,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Release packet and clear the top camera",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 328,
+   "arms": [
+    {
+     "xyz": [
+      -0.14766,
+      -8e-05,
+      0.26029
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0013,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00218,
+      -0.18311,
+      -0.00241,
+      -2.4846,
+      -0.00032,
+      2.30016,
+      0.78565
+     ]
+    }
+   ],
+   "elapsed_s": 29.55,
+   "sha256": {
+    "front.png": "26363b64ada829b04f8988e22cdca25ab69a9afcc7182b752aa8aefeeb1f4be5",
+    "front_mm.png": "160faaf1b4dba257df80e276536f9a087053ad31660394a640f61fdfb59f364f",
+    "oblique.png": "43e0fb2ba74134f88c175f422eddc46a11f078056bd07ebaa5e9c0fa234ee1ca",
+    "oblique_mm.png": "2947c10509f8163c7911c1bc62a646e948eaf967766b1b4999abe635ba33d156",
+    "obs.json": "dd45c90d6ea0ec83d2dbdc1d0e5066475e21f3c804c481a38fe17d914dbc1c2d",
+    "top.png": "fe8aafc2681790048a257bf8ff4f8ee5e387c8a85c6c36971221eb18e4b33a99",
+    "top_mm.png": "00e754aaa1affb556c8204cf42baf61e8996c5c9c876cd6b4226bb3aabe8f271"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Butter packet lies flat inside basket",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 328,
+   "arms": [
+    {
+     "xyz": [
+      -0.14766,
+      -8e-05,
+      0.26029
+     ],
+     "gap": 0.07989,
+     "closing_axis": [
+      -0.0003,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0013,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00218,
+      -0.18311,
+      -0.00241,
+      -2.4846,
+      -0.00032,
+      2.30016,
+      0.78565
+     ]
+    }
+   ],
+   "elapsed_s": 33.168,
+   "sha256": {
+    "front.png": "26363b64ada829b04f8988e22cdca25ab69a9afcc7182b752aa8aefeeb1f4be5",
+    "front_mm.png": "160faaf1b4dba257df80e276536f9a087053ad31660394a640f61fdfb59f364f",
+    "oblique.png": "43e0fb2ba74134f88c175f422eddc46a11f078056bd07ebaa5e9c0fa234ee1ca",
+    "oblique_mm.png": "2947c10509f8163c7911c1bc62a646e948eaf967766b1b4999abe635ba33d156",
+    "obs.json": "6002f1d0007387fd51e054c9b1e9111624c00b4f2a9a394af37b5c70eab7b9f9",
+    "top.png": "fe8aafc2681790048a257bf8ff4f8ee5e387c8a85c6c36971221eb18e4b33a99",
+    "top_mm.png": "00e754aaa1affb556c8204cf42baf61e8996c5c9c876cd6b4226bb3aabe8f271"
+   }
+  }
+ ],
+ "done": true
+}

@@ -1,0 +1,538 @@
+{
+ "task": "goal0",
+ "seed": 0,
+ "goal": "open the middle drawer of the cabinet. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.21858,
+      0.01291,
+      1.1713
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.063,
+      0.9979,
+      -0.0176
+     ],
+     "fingers_point": [
+      -0.0538,
+      -0.0211,
+      -0.9983
+     ],
+     "joints": [
+      0.01076,
+      -0.18816,
+      0.02412,
+      -2.48006,
+      -0.01868,
+      2.23736,
+      0.76957
+     ]
+    }
+   ],
+   "elapsed_s": 0.379,
+   "sha256": {
+    "front.png": "3fbdb2e4cc84ffbd56ff3fe10ad9d9d07c597a2b6f34c23f5d5fa69a398e0f0d",
+    "front_mm.png": "6ca4aa218d6cfe1d90f0d4e6291d354fdfae2f3beabef4c1ea416bee5beea726",
+    "oblique.png": "4ca4b3b52497afb0c5c10a131de69a40f39a1a278c8b3a88bf484713a13034a8",
+    "oblique_mm.png": "5f6aa6d65e25bb86d86f014418bf8c5a3dc199798307ebd676f277973577337c",
+    "obs.json": "1d56727b0d2aefff3c2d38169db080996c27330bbc754547cf1b3f85b8360408",
+    "top.png": "7c901e7ebe437fe8c452f82618d6982c9f988fa48a7a99a48de3c0074034e94c",
+    "top_mm.png": "c7b32b51e381239ab3d8bf2b1f6b42d1e1d05ed01dff2ad5add562b35d5c7ec1"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      28,
+      [
+       -0.04,
+       0.015,
+       1.14,
+       90,
+       -1,
+       60,
+       0
+      ]
+     ],
+     [
+      23,
+      [
+       0.023,
+       -0.045,
+       1.035,
+       90,
+       -1,
+       89,
+       0
+      ]
+     ]
+    ],
+    "note": "Approach the middle handle horizontally with pads above and below it.",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 51,
+   "arms": [
+    {
+     "xyz": [
+      0.03104,
+      -0.0372,
+      1.03071
+     ],
+     "gap": 0.07886,
+     "closing_axis": [
+      -0.0059,
+      -0.0082,
+      -0.9999
+     ],
+     "fingers_point": [
+      -0.0382,
+      -0.9992,
+      0.0084
+     ],
+     "joints": [
+      0.29547,
+      1.16196,
+      -0.0582,
+      -1.16944,
+      -1.3225,
+      1.37762,
+      1.55489
+     ]
+    }
+   ],
+   "elapsed_s": 128.626,
+   "sha256": {
+    "front.png": "4b61a861f46fafcccfa31bd13f3b2d32f38e97e2d791253779f5e0ec3a040a7a",
+    "front_mm.png": "adbe7436a06c041973d491b88533d4b9a96a55ef1bc680068fec30d645e2f0b6",
+    "oblique.png": "9e79a33454acaafad7b4ca6caef6befef14e72fcb3c76ee75106fccf508596cb",
+    "oblique_mm.png": "38b6cbdbc96691fb52d605d83b787d0fe478d911e381225c5acf8133bf937a33",
+    "obs.json": "0ffc758db0e9dabad884daaf34b65279bb976e7feebf8af95df8a27848b135cd",
+    "top.png": "9bdcbf607c13ff2034d57e6b7d1bc17601af5c8b559607b932e527928186bb65",
+    "top_mm.png": "272f1125aa85d5215a09be17282f853618f84c30450fcee17d5df1335ef194a1"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       0.024,
+       -0.096,
+       1.018,
+       90,
+       -0.45,
+       90,
+       0
+      ]
+     ],
+     [
+      16,
+      [
+       0.024,
+       -0.145,
+       1.018,
+       90,
+       -0.45,
+       90,
+       0
+      ]
+     ],
+     [
+      18,
+      [
+       0.024,
+       -0.145,
+       1.018,
+       90,
+       1,
+       90,
+       0
+      ]
+     ]
+    ],
+    "note": "Align with the observed bar at z 1.017 m and clamp.",
+    "seq": 1,
+    "error": "arm format [x,y,z,yaw,grip,optional tilt,optional roll]"
+   },
+   "frame": "f02",
+   "step": 51,
+   "arms": [
+    {
+     "xyz": [
+      0.03104,
+      -0.0372,
+      1.03071
+     ],
+     "gap": 0.07886,
+     "closing_axis": [
+      -0.0059,
+      -0.0082,
+      -0.9999
+     ],
+     "fingers_point": [
+      -0.0382,
+      -0.9992,
+      0.0084
+     ],
+     "joints": [
+      0.29547,
+      1.16196,
+      -0.0582,
+      -1.16944,
+      -1.3225,
+      1.37762,
+      1.55489
+     ]
+    }
+   ],
+   "elapsed_s": 133.265,
+   "sha256": {
+    "front.png": "4b61a861f46fafcccfa31bd13f3b2d32f38e97e2d791253779f5e0ec3a040a7a",
+    "front_mm.png": "adbe7436a06c041973d491b88533d4b9a96a55ef1bc680068fec30d645e2f0b6",
+    "oblique.png": "9e79a33454acaafad7b4ca6caef6befef14e72fcb3c76ee75106fccf508596cb",
+    "oblique_mm.png": "38b6cbdbc96691fb52d605d83b787d0fe478d911e381225c5acf8133bf937a33",
+    "obs.json": "910d7124095d3b9a7eab875f7b512689f2bee8fd0548696ad43beb7249b53a9f",
+    "top.png": "9bdcbf607c13ff2034d57e6b7d1bc17601af5c8b559607b932e527928186bb65",
+    "top_mm.png": "272f1125aa85d5215a09be17282f853618f84c30450fcee17d5df1335ef194a1"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       0.024,
+       -0.096,
+       1.018,
+       90,
+       -1,
+       89,
+       0
+      ]
+     ],
+     [
+      16,
+      [
+       0.024,
+       -0.145,
+       1.018,
+       90,
+       -1,
+       89,
+       0
+      ]
+     ],
+     [
+      18,
+      [
+       0.024,
+       -0.145,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ]
+    ],
+    "note": "Align with the observed bar at z 1.017 m and clamp.",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 100,
+   "arms": [
+    {
+     "xyz": [
+      0.0238,
+      -0.14506,
+      1.01749
+     ],
+     "gap": 0.01761,
+     "closing_axis": [
+      -0.0001,
+      0.0178,
+      -0.9998
+     ],
+     "fingers_point": [
+      0.0006,
+      -0.9998,
+      -0.0178
+     ],
+     "joints": [
+      0.1869,
+      1.07098,
+      -0.13642,
+      -1.36898,
+      -1.38985,
+      1.5964,
+      1.64254
+     ]
+    }
+   ],
+   "elapsed_s": 137.858,
+   "sha256": {
+    "front.png": "0075f74c9e363b3f6ed014b0c5a48a8edc3ff99c787dc0f26d8c326352d739f4",
+    "front_mm.png": "72fe6afcbeb1f28f4da068d4db8eb2765b59778639c63fb125e7127db3adeb7c",
+    "oblique.png": "5f7cb6afa58bcc1b0edd982a4a316e343d319fc85fd87cb670093411272ffe5e",
+    "oblique_mm.png": "3e6d3751b75234fe8a6d9842b35dd3895f1eb1c3761a69f3222df127ad66b464",
+    "obs.json": "024ad41eaeca1f33800c0721b647f404347bd0c08e0af4147024a9077f2129b0",
+    "top.png": "b211672dbf366b3146e3cecfe136df41314a74c3a227099dfad748ec44a664b7",
+    "top_mm.png": "765a8c4018e3ccdb797a7a7ed2359298fbf9f6e5d957ca1c9a4ec5e56ef19a3b"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      9,
+      [
+       0.024,
+       -0.127,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.024,
+       -0.10899999999999999,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.024,
+       -0.091,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.024,
+       -0.073,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.024,
+       -0.05499999999999999,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      9,
+      [
+       0.024,
+       -0.037000000000000005,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ]
+    ],
+    "note": "The pads stopped at 18 mm. Pull toward positive y in small increments.",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 154,
+   "arms": [
+    {
+     "xyz": [
+      0.02377,
+      -0.03713,
+      1.01741
+     ],
+     "gap": 0.01758,
+     "closing_axis": [
+      -0.0005,
+      0.0159,
+      -0.9999
+     ],
+     "fingers_point": [
+      -0.0005,
+      -0.9999,
+      -0.0159
+     ],
+     "joints": [
+      0.2924,
+      1.12809,
+      -0.0511,
+      -1.25263,
+      -1.33076,
+      1.42927,
+      1.60774
+     ]
+    }
+   ],
+   "elapsed_s": 142.671,
+   "sha256": {
+    "front.png": "09f58263024ef3c07523fb62366a03e438b574da7c0953c4e72efb485a163407",
+    "front_mm.png": "2a2763828327305ed1a35bd4305f5825003526216c60768639c48b62e36626ec",
+    "oblique.png": "5082b56eeffbc3dd55c2cf934f833f9743dd9b21da2a6d3a9fa3ebef8823f591",
+    "oblique_mm.png": "e47f1d7701cde58c555c08222fc55ab2c5a42c1b3bd7321652563ed4c3836926",
+    "obs.json": "f10d33cb43bd014499169bd41344c6429fb2fbc2cbbaf2f268c56c2a2be53c8d",
+    "top.png": "77ed339123d834faeb6d97979aafeecbdd5df7863d4101dc38728ee31df7b7bb",
+    "top_mm.png": "70f85a950cd781264d5c1dcd8bf3464ad019a5376da40a9a4b8c5670d5b5f057"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      10,
+      [
+       0.024,
+       -0.022,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ],
+     [
+      20,
+      [
+       0.024,
+       -0.01,
+       1.018,
+       90,
+       1,
+       89,
+       0
+      ]
+     ]
+    ],
+    "note": "Middle drawer extended 108 mm. Continue gently and hold the drawer open.",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 184,
+   "arms": [
+    {
+     "xyz": [
+      0.02377,
+      -0.00983,
+      1.01734
+     ],
+     "gap": 0.01758,
+     "closing_axis": [
+      -0.0,
+      0.0164,
+      -0.9999
+     ],
+     "fingers_point": [
+      -0.0003,
+      -0.9999,
+      -0.0164
+     ],
+     "joints": [
+      0.32821,
+      1.15418,
+      -0.04487,
+      -1.20342,
+      -1.30845,
+      1.39339,
+      1.59189
+     ]
+    }
+   ],
+   "elapsed_s": 147.516,
+   "sha256": {
+    "front.png": "376808e6c5848cc0c4e6fe13f39296b3035bf42b80c8ec87133206d018da632f",
+    "front_mm.png": "fdbeee63fd3433f7f3cfeaf9fae78bb0554566d17c01eb9db225d1c6427b8b22",
+    "oblique.png": "507f2532d6ce4a34d63cdf61b9371372e487622dcb22722529575d658f338f68",
+    "oblique_mm.png": "5135e365046fa5c473f8763d55a0841f31bd00f61d974ee2e18548ac10636a1f",
+    "obs.json": "8c6223d0a6829ef14f6a9a339db0cd7df665ddc72c41184f86148e4b42e12bc5",
+    "top.png": "cfcf7877ac979e8d7fd19ffb3df01d1138d67d86339b6f3a7d240d3229f57e78",
+    "top_mm.png": "4db3c8708c9f19b95a814b866918067e901acd2a1b8c7903428604f4e6a12924"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Middle drawer visibly open about 135 mm and held. Both other drawers closed.",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 184,
+   "arms": [
+    {
+     "xyz": [
+      0.02377,
+      -0.00983,
+      1.01734
+     ],
+     "gap": 0.01758,
+     "closing_axis": [
+      -0.0,
+      0.0164,
+      -0.9999
+     ],
+     "fingers_point": [
+      -0.0003,
+      -0.9999,
+      -0.0164
+     ],
+     "joints": [
+      0.32821,
+      1.15418,
+      -0.04487,
+      -1.20342,
+      -1.30845,
+      1.39339,
+      1.59189
+     ]
+    }
+   ],
+   "elapsed_s": 150.749,
+   "sha256": {
+    "front.png": "376808e6c5848cc0c4e6fe13f39296b3035bf42b80c8ec87133206d018da632f",
+    "front_mm.png": "fdbeee63fd3433f7f3cfeaf9fae78bb0554566d17c01eb9db225d1c6427b8b22",
+    "oblique.png": "507f2532d6ce4a34d63cdf61b9371372e487622dcb22722529575d658f338f68",
+    "oblique_mm.png": "5135e365046fa5c473f8763d55a0841f31bd00f61d974ee2e18548ac10636a1f",
+    "obs.json": "03395c6b05f4d23c7b54b87260e8ed1a1e83024f526e52e8225e4c306373a8bd",
+    "top.png": "cfcf7877ac979e8d7fd19ffb3df01d1138d67d86339b6f3a7d240d3229f57e78",
+    "top_mm.png": "4db3c8708c9f19b95a814b866918067e901acd2a1b8c7903428604f4e6a12924"
+   }
+  }
+ ],
+ "done": true
+}

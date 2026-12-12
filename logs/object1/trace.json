@@ -1,0 +1,455 @@
+{
+ "task": "object1",
+ "seed": 0,
+ "goal": "pick up the cream cheese and place it in the basket. End with stable completion and hold the final state.",
+ "history": [
+  {
+   "request": null,
+   "frame": "f00",
+   "step": 0,
+   "arms": [
+    {
+     "xyz": [
+      -0.13332,
+      0.00042,
+      0.2764
+     ],
+     "gap": 0.04167,
+     "closing_axis": [
+      -0.0082,
+      0.9999,
+      -0.0095
+     ],
+     "fingers_point": [
+      -0.0057,
+      -0.0095,
+      -0.9999
+     ],
+     "joints": [
+      0.01727,
+      -0.16444,
+      -0.01348,
+      -2.41676,
+      -0.01499,
+      2.24655,
+      0.79107
+     ]
+    }
+   ],
+   "elapsed_s": 0.28,
+   "sha256": {
+    "front.png": "0d7a8bf750a37e50b9f412cea3264b0734270c1a7f2a4cd9a07d67bfb066556c",
+    "front_mm.png": "aac856ca04d1856571e07dedb872d2f376b13402ec61497cb9e100a1037d3adc",
+    "oblique.png": "09541a381da574a268d881a87a6d3b1c53f58c733a3380a8f090c410acfc7fdf",
+    "oblique_mm.png": "79f2ed397955202651a3693bdae38774dcff17a084635677dd03f7d48623a45d",
+    "obs.json": "a898cf81942a0f439596f9f051d43f06f30679efa83811a8ea83e3a717764d2c",
+    "top.png": "029b4ff497bbf47d6be536a73960ff83f804e3313e2f28b65f77186bef005b2c",
+    "top_mm.png": "ba4b6478c821c1ef314f916ef6b9fcdfd97ec98089c0b1bd456dc786b09c12e9"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      39,
+      [
+       0.046,
+       -0.102,
+       0.095,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Approach the blue and white cream cheese packet",
+    "seq": 0
+   },
+   "frame": "f01",
+   "step": 39,
+   "arms": [
+    {
+     "xyz": [
+      0.04447,
+      -0.1019,
+      0.09392
+     ],
+     "gap": 0.07934,
+     "closing_axis": [
+      -0.0004,
+      1.0,
+      -0.0007
+     ],
+     "fingers_point": [
+      0.005,
+      -0.0007,
+      -1.0
+     ],
+     "joints": [
+      -0.07749,
+      0.63673,
+      -0.08497,
+      -1.80977,
+      0.07915,
+      2.44831,
+      0.57898
+     ]
+    }
+   ],
+   "elapsed_s": 4.573,
+   "sha256": {
+    "front.png": "cbe3541ab27d5bb3b7e5c3d158816de24767d9ba838d47b293d4394a91ee8a09",
+    "front_mm.png": "b6275b9c43b30dc265e38c53383dc9c70a3c165c71b05fd7958b802778199f95",
+    "oblique.png": "b5730ce9362e00e02b2e325a13b6978f7992c1c83043df0caa8fa0c75229b990",
+    "oblique_mm.png": "da33536e80808f09fcb05f03a59558c0c30703f0f14fd8c820d8f5fe5d153dac",
+    "obs.json": "34c52a7d224ae01bbe085a7d7f831812af004dbc812377a96d99a79195cb9e34",
+    "top.png": "2f9cbf0dfe2d327504e4ebfb2aa8d5d84ab0f9dca16bf2c880c63083bef804cf",
+    "top_mm.png": "b845cd0510bcc5c29e1da15d6d9036ba20f66b2dc07630071fec1804249487bb"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      26,
+      [
+       0.046,
+       -0.102,
+       0.007,
+       90,
+       -1
+      ]
+     ],
+     [
+      20,
+      [
+       0.046,
+       -0.102,
+       0.007,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lower fingers to packet edge and pinch across short sides",
+    "seq": 1
+   },
+   "frame": "f02",
+   "step": 85,
+   "arms": [
+    {
+     "xyz": [
+      0.04642,
+      -0.10263,
+      0.00919
+     ],
+     "gap": 0.0422,
+     "closing_axis": [
+      0.0001,
+      1.0,
+      0.0001
+     ],
+     "fingers_point": [
+      0.0002,
+      0.0001,
+      -1.0
+     ],
+     "joints": [
+      -0.09286,
+      0.82015,
+      -0.06682,
+      -1.74265,
+      0.08918,
+      2.56006,
+      0.57292
+     ]
+    }
+   ],
+   "elapsed_s": 8.624,
+   "sha256": {
+    "front.png": "0895906c1943bdb0662a3994eb65f185deb9b3c02d848fbdc2b56698d3ed6f06",
+    "front_mm.png": "0592536de160806c2e8879a92fb879367c1caf7d903adfafe7be218864e19e18",
+    "oblique.png": "2d03276d188ee18d3a5ae9a99c681155d8c4c1bc3a8b58140f8f3eeba1c95d29",
+    "oblique_mm.png": "ae523a6603b29bdf5bb6b85d63982a59f6977510fbdb9e0ed0df3dc2323a0204",
+    "obs.json": "e1a363847618c18978e2bd5606704b9690724293d8219c2ff145e022199b916f",
+    "top.png": "7d8d9ac1cb867a7f99c765cfeb21d593e0f44fd06cf8f47314aa148719197f05",
+    "top_mm.png": "c7450d4d89b90bb434eac6f42d8bee94c9281415c8b870a66a6f088fbeabdb45"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      15,
+      [
+       0.046,
+       -0.102,
+       0.06,
+       90,
+       1
+      ]
+     ],
+     [
+      38,
+      [
+       0.046,
+       -0.102,
+       0.253,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Lift with fingers held at the measured packet width",
+    "seq": 2
+   },
+   "frame": "f03",
+   "step": 138,
+   "arms": [
+    {
+     "xyz": [
+      0.04606,
+      -0.10185,
+      0.25303
+     ],
+     "gap": 0.04222,
+     "closing_axis": [
+      0.0004,
+      1.0,
+      -0.0003
+     ],
+     "fingers_point": [
+      -0.0003,
+      -0.0003,
+      -1.0
+     ],
+     "joints": [
+      -0.06766,
+      0.39682,
+      -0.1004,
+      -1.74171,
+      0.04549,
+      2.13598,
+      0.60157
+     ]
+    }
+   ],
+   "elapsed_s": 12.591,
+   "sha256": {
+    "front.png": "cb98e19c548b2e3a534a872adce28aa36faee947b6abb6b2a8eaad1d0a90444f",
+    "front_mm.png": "625f6e74482ca0f8d1bb7e8dc19460cbcec02a50e9c3c1af7e07363d53bef44d",
+    "oblique.png": "6c9ae56d00941bccfcc86b94f06211f8dfeb86e84a5b6795986ce8ba13117065",
+    "oblique_mm.png": "692ef485ebe1ff0f41871d4e14e1a415eecb05576a9c8a2afd849678de19c245",
+    "obs.json": "d74a11a43da629055c9a4efd78acc76d7a65a5944873ed242bcb7dfff1237d65",
+    "top.png": "4d737339d24e418003a26208cf7053753930b9b4e1f61e7c9b312f79b36d4461",
+    "top_mm.png": "9f30336035335390bac3cf73c392bafe16c3917dedbed1e4853db9dba4a6ca56"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      25,
+      [
+       0.02,
+       0.078,
+       0.253,
+       90,
+       1
+      ]
+     ],
+     [
+      35,
+      [
+       -0.009,
+       0.267,
+       0.251,
+       90,
+       1
+      ]
+     ],
+     [
+      25,
+      [
+       -0.009,
+       0.267,
+       0.129,
+       90,
+       1
+      ]
+     ]
+    ],
+    "note": "Carry visible packet above the basket and lower into the opening",
+    "seq": 3
+   },
+   "frame": "f04",
+   "step": 223,
+   "arms": [
+    {
+     "xyz": [
+      -0.00903,
+      0.26716,
+      0.129
+     ],
+     "gap": 0.04222,
+     "closing_axis": [
+      0.0003,
+      1.0,
+      -0.0003
+     ],
+     "fingers_point": [
+      -0.0,
+      -0.0003,
+      -1.0
+     ],
+     "joints": [
+      0.20483,
+      0.57611,
+      0.23864,
+      -1.82525,
+      -0.18798,
+      2.3793,
+      1.32902
+     ]
+    }
+   ],
+   "elapsed_s": 19.6,
+   "sha256": {
+    "front.png": "d5ff611f4b91e487858603cfd752ec51b1766a783605585a4c03b62e29475325",
+    "front_mm.png": "e94d6f0cb4002c5650b49d7a284fe0af52df772fb840e12500790af9abd31b74",
+    "oblique.png": "acfa3e1d03907a3b83b7f1af5d8a1b6c80f56699f858a71a431eebfd94fd25a7",
+    "oblique_mm.png": "c2ffa30d9206cace22da9fbe1d43b261229744846ece8798f4e827b4f7fb9f15",
+    "obs.json": "4cd9f49a87e9df2ca328ae740f12a87cc4d0fc869ca6e911b03eb95f0dccfc45",
+    "top.png": "79d49df7dca6f4290eff19fc4b839263ddcd70e6a3cc60e0ed8142545229798a",
+    "top_mm.png": "4fe58555b76a9c3e0c784f6af2837c164ec9860a3458ac51d6832b3e9e01a4fb"
+   }
+  },
+  {
+   "request": {
+    "rows": [
+     [
+      19,
+      [
+       -0.009,
+       0.267,
+       0.125,
+       90,
+       -1
+      ]
+     ],
+     [
+      23,
+      [
+       -0.009,
+       0.267,
+       0.254,
+       90,
+       -1
+      ]
+     ],
+     [
+      45,
+      [
+       -0.139,
+       0.0,
+       0.26,
+       90,
+       -1
+      ]
+     ]
+    ],
+    "note": "Release the packet and clear the overhead view",
+    "seq": 4
+   },
+   "frame": "f05",
+   "step": 310,
+   "arms": [
+    {
+     "xyz": [
+      -0.13878,
+      -8e-05,
+      0.26019
+     ],
+     "gap": 0.0799,
+     "closing_axis": [
+      -0.0002,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0009,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00218,
+      -0.15711,
+      -0.0024,
+      -2.45685,
+      -0.0002,
+      2.29883,
+      0.78558
+     ]
+    }
+   ],
+   "elapsed_s": 23.712,
+   "sha256": {
+    "front.png": "afa86d8e2ad47b6258dd4c541a8327ead0d8026003ca4190505f7d231815963f",
+    "front_mm.png": "dc05419669fa7513fa8e1df0865822a0d1709edded3cab41d10f70952a0f54b3",
+    "oblique.png": "58fadbc0f0cfc262e5844e7ff52d911356994edb465bf801ed2a2a323f7e3d36",
+    "oblique_mm.png": "2720caf6ac9df4f7e2d6021b51610c674afcb68023f64cc6bed5ae0fa5c145d0",
+    "obs.json": "1100ffc0428a3e79e0c7882df5113d66de134dac0ab71e94c15aad86186851cd",
+    "top.png": "083bcaabe9144407ca78b1dc107e88f1c24bad1e3de1f29825802ca453035e92",
+    "top_mm.png": "a715d8b84a572a83e489793536aa940c594594faab91b53c56826677a397a372"
+   }
+  },
+  {
+   "request": {
+    "stop": true,
+    "note": "Blue and white cream cheese packet lies flat inside the basket",
+    "seq": 5
+   },
+   "frame": "f06",
+   "step": 310,
+   "arms": [
+    {
+     "xyz": [
+      -0.13878,
+      -8e-05,
+      0.26019
+     ],
+     "gap": 0.0799,
+     "closing_axis": [
+      -0.0002,
+      1.0,
+      0.0002
+     ],
+     "fingers_point": [
+      -0.0009,
+      0.0002,
+      -1.0
+     ],
+     "joints": [
+      0.00218,
+      -0.15711,
+      -0.0024,
+      -2.45685,
+      -0.0002,
+      2.29883,
+      0.78558
+     ]
+    }
+   ],
+   "elapsed_s": 27.942,
+   "sha256": {
+    "front.png": "afa86d8e2ad47b6258dd4c541a8327ead0d8026003ca4190505f7d231815963f",
+    "front_mm.png": "dc05419669fa7513fa8e1df0865822a0d1709edded3cab41d10f70952a0f54b3",
+    "oblique.png": "58fadbc0f0cfc262e5844e7ff52d911356994edb465bf801ed2a2a323f7e3d36",
+    "oblique_mm.png": "2720caf6ac9df4f7e2d6021b51610c674afcb68023f64cc6bed5ae0fa5c145d0",
+    "obs.json": "16d7214e4724284885e4616be7cf5a0043ab89cbccb9505f78a1bb8bab54002d",
+    "top.png": "083bcaabe9144407ca78b1dc107e88f1c24bad1e3de1f29825802ca453035e92",
+    "top_mm.png": "a715d8b84a572a83e489793536aa940c594594faab91b53c56826677a397a372"
+   }
+  }
+ ],
+ "done": true
+}

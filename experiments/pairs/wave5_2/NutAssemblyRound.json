@@ -1,0 +1,1 @@
+{"task": "NutAssemblyRound", "goal": "Pick up the round nut and seat it on the matching round peg. Release and withdraw.", "moves": 8, "requests": 9, "steps": 427, "ever": 1, "final": 1, "hold": 1, "positive_ticks": 105, "files_verified": 70, "qpos_error": 0.0, "action_error": 0.0, "score_match": true}

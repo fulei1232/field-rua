@@ -5,6 +5,7 @@ import statistics
 from collections import Counter
 def table(path,head,rows,widths,font=8.5,pad=4):
     text=[f'#text(size:{font}pt)[#table(columns: ({widths}), align:(left,'+'right,'*(len(head)-1)+f'), stroke:none,inset:(x:3pt,y:{pad}pt),fill:(x,y)=>if y==0 {{rgb("#e8f2ea")}} else if calc.even(y) {{rgb("#f6f8f6")}} else {{white}},table.hline(stroke:.65pt),']
+    if path in ('object','spatial','goal'):text[0]=text[0].replace('align:(left,right,','align:(left,left,')
     text.append('table.header('+','.join('[*'+s+'*]' for s in head)+'),')
     for row in rows:
         assert len(row)==len(head)

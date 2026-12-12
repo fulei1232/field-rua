@@ -1,0 +1,12 @@
+#text(size:9.2pt)[#table(columns: (1.5fr,.8fr,.8fr,1fr,1.1fr,.9fr), align:(left,right,right,right,right,right,), stroke:none,inset:(x:3pt,y:3.5pt),fill:(x,y)=>if y==0 {rgb("#e8f2ea")} else if calc.even(y) {rgb("#f6f8f6")} else {white},table.hline(stroke:.65pt),
+table.header([*Task*],[*Moves*],[*Ticks*],[*Simulated s*],[*Passing ticks*],[*Final hold*]),
+[Lift],[6],[133],[6.65],[66],[Pass],
+[Stack],[6],[242],[12.10],[75],[Pass],
+[Door],[15],[574],[28.70],[140],[Pass],
+[Can],[7],[344],[17.20],[98],[Pass],
+[Bread],[7],[299],[14.95],[67],[Pass],
+[Square nut],[10],[412],[20.60],[94],[Pass],
+[Round nut],[10],[307],[15.35],[75],[Pass],
+[Pot lift],[6],[163],[8.15],[45],[Pass],
+[Handover],[11],[342],[17.10],[71],[Pass],
+table.hline(stroke:.65pt))]

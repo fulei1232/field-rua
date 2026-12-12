@@ -1,0 +1,13 @@
+#text(size:8.6pt)[#table(columns: (5%,60%,10%,9%,8%,8%), align:(left,left,right,right,right,right,), stroke:none,inset:(x:3pt,y:3.1pt),fill:(x,y)=>if y==0 {rgb("#e8f2ea")} else if calc.even(y) {rgb("#f6f8f6")} else {white},table.hline(stroke:.65pt),
+table.header([*ID*],[*Instruction*],[*Moves*],[*Ticks*],[*Any*],[*Held*]),
+[0],[Pick up the alphabet soup and place it in the basket],[5],[311],[No],[*No*],
+[1],[Pick up the cream cheese and place it in the basket],[5],[310],[Yes],[Yes],
+[2],[Pick up the salad dressing and place it in the basket],[5],[297],[Yes],[Yes],
+[3],[Pick up the bbq sauce and place it in the basket],[5],[296],[Yes],[Yes],
+[4],[Pick up the ketchup and place it in the basket],[5],[324],[Yes],[Yes],
+[5],[Pick up the tomato sauce and place it in the basket],[7],[415],[Yes],[Yes],
+[6],[Pick up the butter and place it in the basket],[5],[328],[Yes],[Yes],
+[7],[Pick up the milk and place it in the basket],[5],[323],[Yes],[Yes],
+[8],[Pick up the chocolate pudding and place it in the basket],[5],[329],[Yes],[Yes],
+[9],[Pick up the orange juice and place it in the basket],[5],[300],[Yes],[Yes],
+table.hline(stroke:.65pt))]

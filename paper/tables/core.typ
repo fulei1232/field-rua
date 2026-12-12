@@ -1,0 +1,13 @@
+#text(size:8.4pt)[#table(columns: (1.65fr,1fr,1fr,1fr,1fr,1fr,1fr), align:(left,right,right,right,right,right,right,), stroke:none,inset:(x:3pt,y:2.9pt),fill:(x,y)=>if y==0 {rgb("#e8f2ea")} else if calc.even(y) {rgb("#f6f8f6")} else {white},table.hline(stroke:.65pt),
+table.header([*Task*],[*Tape*],[*Clean*],[*Stale*],[*Sparse*],[*Refined*],[*Oracle*]),
+[Lift],[14],[100],[16],[100],[100],[100],
+[Stack],[1],[95],[9],[95],[95],[95],
+[Door],[46],[65],[17],[80],[64],[64],
+[Can],[3],[100],[0],[90],[90],[89],
+[Bread],[0],[95],[1],[95],[95],[95],
+[Square nut],[9],[100],[1],[100],[100],[100],
+[Round nut],[6],[100],[0],[82],[100],[100],
+[Pot lift],[6],[100],[11],[97],[100],[100],
+[Handover],[3],[83],[8],[77],[77],[77],
+[*Mean (%)*],[*9.8*],[*93.1*],[*7.0*],[*90.7*],[*91.2*],[*91.1*],
+table.hline(stroke:.65pt))]

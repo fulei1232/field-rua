@@ -1,0 +1,13 @@
+#text(size:8.6pt)[#table(columns: (5%,60%,10%,9%,8%,8%), align:(left,left,right,right,right,right,), stroke:none,inset:(x:3pt,y:3.1pt),fill:(x,y)=>if y==0 {rgb("#e8f2ea")} else if calc.even(y) {rgb("#f6f8f6")} else {white},table.hline(stroke:.65pt),
+table.header([*ID*],[*Instruction*],[*Moves*],[*Ticks*],[*Any*],[*Held*]),
+[0],[Open the middle drawer of the cabinet],[4],[184],[No],[*No*],
+[1],[Put the bowl on the stove],[5],[265],[Yes],[Yes],
+[2],[Put the wine bottle on top of the cabinet],[5],[248],[Yes],[Yes],
+[3],[Open the top drawer and put the bowl inside],[10],[571],[Yes],[Yes],
+[4],[Put the bowl on top of the cabinet],[5],[283],[Yes],[Yes],
+[5],[Push the plate to the front of the stove],[12],[591],[No],[*No*],
+[6],[Put the cream cheese in the bowl],[4],[179],[Yes],[Yes],
+[7],[Turn on the stove],[12],[596],[No],[*No*],
+[8],[Put the bowl on the plate],[4],[223],[Yes],[Yes],
+[9],[Put the wine bottle on the rack],[11],[474],[Yes],[*No*],
+table.hline(stroke:.65pt))]

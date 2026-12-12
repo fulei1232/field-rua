@@ -1,0 +1,12 @@
+#text(size:8.9pt)[#table(columns: (1.65fr,.9fr,.7fr,.7fr,.9fr,.9fr,.9fr,1fr), align:(left,right,right,right,right,right,right,right,), stroke:none,inset:(x:3pt,y:4pt),fill:(x,y)=>if y==0 {rgb("#e8f2ea")} else if calc.even(y) {rgb("#f6f8f6")} else {white},table.hline(stroke:.65pt),
+table.header([*Task*],[*Seed*],[*S ID*],[*R ID*],[*S ticks*],[*R ticks*],[*Stale*],[*Refined*]),
+[Lift],[1911],[0],[1],[135],[105],[Pass],[Pass],
+[Stack],[1914],[3],[2],[217],[220],[Pass],[Pass],
+[Door],[1917],[4],[5],[324],[600],[Pass],[*Fail*],
+[Can],[1915],[2],[3],[400],[305],[Pass],[Pass],
+[Bread],[1918],[5],[4],[331],[261],[Pass],[Pass],
+[Square nut],[1912],[1],[0],[345],[584],[Pass],[Pass],
+[Round nut],[1919],[4],[5],[408],[427],[Pass],[Pass],
+[Pot lift],[1916],[3],[2],[148],[180],[Pass],[Pass],
+[Handover],[1913],[0],[1],[383],[279],[Pass],[Pass],
+table.hline(stroke:.65pt))]

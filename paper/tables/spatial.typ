@@ -1,0 +1,13 @@
+#text(size:8.6pt)[#table(columns: (5%,60%,10%,9%,8%,8%), align:(left,left,right,right,right,right,), stroke:none,inset:(x:3pt,y:3.1pt),fill:(x,y)=>if y==0 {rgb("#e8f2ea")} else if calc.even(y) {rgb("#f6f8f6")} else {white},table.hline(stroke:.65pt),
+table.header([*ID*],[*Instruction*],[*Moves*],[*Ticks*],[*Any*],[*Held*]),
+[0],[Pick up the black bowl between the plate and the ramekin and place it on the plate],[4],[177],[Yes],[Yes],
+[1],[Pick up the black bowl next to the ramekin and place it on the plate],[7],[496],[Yes],[Yes],
+[2],[Pick up the black bowl from table center and place it on the plate],[4],[235],[Yes],[Yes],
+[3],[Pick up the black bowl on the cookie box and place it on the plate],[5],[261],[Yes],[Yes],
+[4],[Pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate],[6],[296],[Yes],[Yes],
+[5],[Pick up the black bowl on the ramekin and place it on the plate],[5],[258],[Yes],[Yes],
+[6],[Pick up the black bowl next to the cookie box and place it on the plate],[4],[235],[Yes],[Yes],
+[7],[Pick up the black bowl on the stove and place it on the plate],[5],[284],[Yes],[Yes],
+[8],[Pick up the black bowl next to the plate and place it on the plate],[5],[265],[Yes],[Yes],
+[9],[Pick up the black bowl on the wooden cabinet and place it on the plate],[6],[340],[Yes],[Yes],
+table.hline(stroke:.65pt))]
